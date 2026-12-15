@@ -1,0 +1,15 @@
+.app-shell {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  background: var(--color-bg-canvas);
+}
+
+.app-shell__main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: var(--color-bg-elevated);
+}

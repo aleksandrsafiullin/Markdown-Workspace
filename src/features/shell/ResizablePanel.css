@@ -1,0 +1,47 @@
+.resizable-panel {
+  position: relative;
+  flex-shrink: 0;
+  min-width: 0;
+  /* Leave the sidebar's scrollbars outside the drag target. */
+  padding-inline-end: 6px;
+  border-inline-end: 1px solid var(--color-border-subtle);
+  background: color-mix(in srgb, var(--color-bg-subtle) 72%, var(--color-bg-elevated));
+}
+
+.resizable-panel__handle {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: -7px;
+  width: 14px;
+  z-index: 10;
+  cursor: col-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.resizable-panel__handle::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline: 5px;
+  border-radius: var(--radius-sm);
+}
+
+.resizable-panel__handle:hover::before,
+.resizable-panel__handle[data-resizing="true"]::before {
+  background: var(--color-accent);
+}
+
+.resizable-panel__handle:focus-visible {
+  outline: none;
+}
+
+.resizable-panel__handle:focus-visible::before {
+  background: var(--color-focus-ring);
+}
+
+@media (forced-colors: active) {
+  .resizable-panel__handle:focus-visible::before {
+    outline: 2px solid Highlight;
+  }
+}

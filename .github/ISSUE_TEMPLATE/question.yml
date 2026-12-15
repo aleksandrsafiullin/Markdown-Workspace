@@ -1,0 +1,27 @@
+name: Usage question
+description: Ask how to use Markdown Workspace
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the user documentation first. Never post confidential Markdown, real user documents, credentials, private paths, or unredacted diagnostics.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true

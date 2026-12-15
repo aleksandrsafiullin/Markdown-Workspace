@@ -1,0 +1,130 @@
+.problems-list,
+.problems-list__list,
+.problems-list__item {
+  min-inline-size: 0;
+}
+
+.problems-list__item {
+  padding-block: var(--space-1);
+}
+
+.problems-list__item + .problems-list__item,
+.problems-list__list + .problems-list__unchecked {
+  border-block-start: 1px solid var(--color-border-subtle);
+}
+
+.problems-list__row.link-diagnostics__row {
+  grid-template-columns: minmax(0, 1fr) auto;
+  row-gap: 0.125rem;
+  overflow-wrap: anywhere;
+}
+
+.problems-list__severity {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.problems-list__severity--error {
+  color: color-mix(in srgb, var(--color-danger-border) 75%, var(--color-fg-primary));
+}
+
+.problems-list__severity--warning {
+  color: color-mix(in srgb, var(--color-warning-border) 60%, var(--color-fg-primary));
+}
+
+.problems-list__severity--info,
+.problems-list__line {
+  color: var(--color-fg-secondary);
+}
+
+.problems-list__line {
+  font-size: var(--font-size-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.problems-list__kind,
+.problems-list__item .problems-list__detail {
+  grid-column: 1 / -1;
+}
+
+.problems-list__kind {
+  font-weight: 600;
+}
+
+.problems-list__detail {
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.problems-list__row:focus-visible .problems-list__detail {
+  white-space: normal;
+}
+
+.problems-list__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  align-items: center;
+  padding: 0 var(--space-2) var(--space-1);
+}
+
+.problems-list__suggest,
+.problems-list__feedback {
+  flex: 1 1 8rem;
+  margin: 0;
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+  color: var(--color-fg-secondary);
+  overflow-wrap: anywhere;
+}
+
+.problems-list__feedback {
+  flex: none;
+  padding: var(--space-2);
+  background: var(--color-bg-hover);
+}
+
+.problems-list__apply {
+  max-inline-size: 100%;
+  min-block-size: 1.625rem;
+  font-size: var(--font-size-xs);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-elevated);
+  color: var(--color-fg-primary);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.problems-list__apply:hover:not(:disabled),
+.problems-list__apply:focus-visible:not(:disabled) {
+  background: var(--color-bg-hover);
+}
+
+.problems-list__apply:focus-visible:not(:disabled),
+.problems-list__unchecked > summary:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 1px;
+}
+
+.problems-list__apply:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.problems-list__unchecked > summary {
+  padding: var(--space-2);
+  color: var(--color-fg-secondary);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.problems-list__paths {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

@@ -1,0 +1,1209 @@
+{
+  "shell": {
+    "activityRail": {
+      "label": "活动栏",
+      "explorer": "资源管理器",
+      "search": "搜索",
+      "settings": "设置",
+      "aboutMe": "关于我"
+    },
+    "sidebar": {
+      "title": "资源管理器",
+      "empty": "尚未打开工作区。",
+      "recent": "最近打开的文件",
+      "roots": "工作区根目录",
+      "rootsEmpty": "尚未添加文件夹。",
+      "addFolder": "添加文件夹",
+      "removeRoot": "移除“{{name}}”",
+      "removeRootAction": "移除",
+      "moveRootUp": "上移“{{name}}”",
+      "moveRootDown": "下移“{{name}}”",
+      "rootUnavailable": "不可用",
+      "resize": "调整侧边栏宽度",
+      "autoSize": "按内容调整各区域高度",
+      "resizeSection": "调整“{{name}}”区域的高度",
+      "resizeHint": "拖动或按上下方向键调整高度，按住 Shift 可增大调整幅度。按 Home 或 End 调到最小或最大高度。双击或按 Enter，让所有区域的高度适应内容。",
+      "fileActions": "文件操作",
+      "hide": "隐藏侧边栏",
+      "show": "显示侧边栏"
+    },
+    "fileTree": {
+      "title": "文件",
+      "label": "工作区文件树",
+      "filter": "筛选文件",
+      "filterPlaceholder": "按名称筛选…",
+      "empty": "没有可显示的文件。",
+      "loading": "正在加载…",
+      "error": "无法加载文件夹",
+      "loadMore": "加载更多…",
+      "rootLabel": "工作区根目录“{{name}}”",
+      "folderLabel": "文件夹“{{name}}”",
+      "fileLabel": "文件“{{name}}”",
+      "contextMenu": "文件操作",
+      "newFile": "新建文件",
+      "newFolder": "新建文件夹",
+      "revealInFileManager": "在文件管理器中显示",
+      "rename": "重命名",
+      "move": "移动到…",
+      "duplicate": "创建副本",
+      "trash": "移至废纸篓",
+      "movePrompt": "选择目标文件夹",
+      "trashConfirmTitle": "移至废纸篓？",
+      "trashConfirmMessage": "要将“{{name}}”移至废纸篓吗？",
+      "trashConfirmAction": "移至废纸篓",
+      "trashConfirmCancel": "取消",
+      "renamePrompt": "新名称",
+      "renameConfirm": "重命名",
+      "linkedFile": "文件链接 {{name}}",
+      "linkedFolder": "文件夹链接 {{name}}。请打开原文件夹来浏览其内容。"
+    },
+    "outline": {
+      "title": "大纲",
+      "label": "文档大纲",
+      "empty": "此文档没有标题。",
+      "noDocument": "打开文档即可查看大纲。"
+    },
+    "diagnostics": {
+      "title": "诊断",
+      "label": "链接诊断",
+      "sourceLabel": "源码诊断",
+      "problemsLabel": "问题",
+      "expand": "在浮动面板中打开",
+      "collapse": "停靠到侧边栏",
+      "expandAria": "在浮动面板中打开诊断",
+      "collapseAria": "关闭浮动面板",
+      "empty": "未发现问题。",
+      "noDocument": "打开文档即可查看问题。",
+      "scanning": "正在检查问题…",
+      "paused": "文档较大，已暂停扫描。",
+      "scanNow": "立即扫描",
+      "error": "诊断失败。",
+      "previewError": "预览渲染错误",
+      "line": "第 {{line}} 行",
+      "severityError": "错误",
+      "severityWarning": "警告",
+      "severityInfo": "提示",
+      "apply": "应用",
+      "applyAria": "应用修复：{{title}}",
+      "applyFailed": "无法应用此修复，可能是因为文本已更改。",
+      "rowAria": "{{severity}}。{{kind}}。{{detail}}。第 {{line}} 行",
+      "kindMissing": "目标不存在",
+      "kindOutsideScope": "超出访问范围",
+      "kindCaseMismatch": "大小写不匹配",
+      "kindUnresolvedAnchor": "找不到锚点",
+      "kindInvalidEncoding": "编码无效",
+      "kindMissingReference": "缺少引用",
+      "kindMissingImageRef": "缺少图片引用",
+      "kindLinkMissingParen": "链接缺少 )",
+      "kindLinkMissingBracket": "链接缺少 ]",
+      "kindImageMissingParen": "图片缺少 )",
+      "kindImageMissingBracket": "图片缺少 ]",
+      "kindUnterminatedTitle": "标题未闭合",
+      "kindInvalidAutolink": "自动链接无效",
+      "kindBlockedScheme": "协议已被阻止",
+      "kindUnsafeUrl": "网址不安全",
+      "kindSuspiciousRemote": "远程地址可疑",
+      "kindUnclosedFence": "代码块未闭合",
+      "kindUnclosedComment": "注释未闭合",
+      "kindUnclosedMath": "公式未闭合",
+      "kindHeadingJump": "标题跳级",
+      "kindDuplicateHeading": "标题重复",
+      "kindTrailingWhitespace": "行尾有空白",
+      "kindListIndent": "列表缩进异常",
+      "kindListNumbering": "列表编号异常",
+      "kindUnmatchedBold": "粗体标记不匹配",
+      "kindUnmatchedItalic": "斜体标记不匹配",
+      "kindUnclosedInlineCode": "行内代码未闭合",
+      "kindEmptyHeading": "标题为空",
+      "kindMismatchedHtmlTag": "HTML 标签不匹配",
+      "kindStructureOther": "结构",
+      "kindOther": "链接问题",
+      "kindEmphasis": "强调标记未配对",
+      "kindTableDelimiter": "表格分隔行无效",
+      "kindTableColumns": "表格列数不一致",
+      "kindQuote": "引用中断",
+      "kindDetails": "详情块未闭合",
+      "kindFootnote": "缺少脚注",
+      "kindDuplicateDefinition": "定义重复",
+      "kindHeadingSpace": "标题缺少空格",
+      "unchecked": "未检查的本地链接（{{count}}）",
+      "fix": {
+        "scope": "添加链接目标文件所在的文件夹，即可检查这些链接。",
+        "missing": "请检查文件名和相对路径，或恢复缺失的文件。",
+        "case": "请使文件名的大小写与磁盘上的文件名一致。",
+        "anchor": "请使用现有标题的锚点。",
+        "encoding": "请在每个百分号后使用两位十六进制数。",
+        "reference": "请添加对应的引用定义或更正标签。",
+        "paren": "请补上右圆括号 )。",
+        "bracket": "请补上右方括号 ]。",
+        "title": "请补全链接标题两侧的引号。",
+        "autolink": "请将网址中的空格替换为 %20。",
+        "unsafe": "请移除链接或使用可信的 HTTPS 地址。",
+        "remote": "请将 .invalid 地址替换为真实网址。",
+        "fence": "补全代码块的结束标记",
+        "block": "请在文档末尾闭合此块。",
+        "heading": "请使用下一级标题。",
+        "duplicate": "请为此标题起一个不重复的名称。",
+        "whitespace": "删除多余空格并保留换行。",
+        "indent": "请对齐嵌套的列表项。",
+        "number": "请按顺序继续编号。",
+        "space": "请在标题标记后插入空格。",
+        "inline": "请在行尾补上格式的结束标记。",
+        "emphasis": "请使文本两侧的标记配对。如需直接显示标记，请在标记前添加反斜杠。",
+        "code": "请使代码两侧的反引号配对。",
+        "separator": "请在表头下添加分隔行，例如 | --- | --- |。",
+        "columns": "请使单元格数量与表头行一致。",
+        "quote": "请在行首添加 > 以继续引用。",
+        "html": "请按嵌套顺序配对起始标签和结束标签。",
+        "footnote": "请添加使用相同标签的脚注定义。",
+        "definition": "请重命名或移除重复的定义。",
+        "empty": "请填写标题或移除标题标记。"
+      }
+    },
+    "search": {
+      "title": "搜索",
+      "label": "在工作区中搜索",
+      "query": "搜索内容",
+      "queryPlaceholder": "在工作区中搜索…",
+      "options": "搜索选项",
+      "caseSensitive": "区分大小写",
+      "wholeWord": "全字匹配",
+      "regex": "正则表达式",
+      "glob": "文件名模式",
+      "globPlaceholder": "*.md",
+      "cancel": "取消",
+      "loading": "正在搜索…",
+      "error": "搜索失败。",
+      "noResults": "未找到匹配项。",
+      "prompt": "输入内容即可搜索工作区中的文件。",
+      "results": "搜索结果",
+      "resultCount": "{{count}} 个匹配项",
+      "truncated": "仅显示前 {{limit}} 个匹配项。",
+      "line": "第 {{line}} 行"
+    },
+    "quickOpen": {
+      "title": "快速打开",
+      "label": "快速打开文件",
+      "placeholder": "输入文件名…",
+      "loading": "正在为工作区文件建立索引…",
+      "error": "无法为工作区文件建立索引。",
+      "noResults": "没有匹配的文件。",
+      "truncated": "仅显示部分文件。",
+      "results": "快速打开结果",
+      "close": "关闭快速打开"
+    },
+    "commandPalette": {
+      "title": "命令面板",
+      "label": "执行命令",
+      "placeholder": "输入命令…",
+      "noResults": "没有匹配的命令。",
+      "results": "命令搜索结果",
+      "close": "关闭命令面板",
+      "categories": {
+        "file": "文件",
+        "edit": "编辑",
+        "view": "视图",
+        "navigate": "导航",
+        "format": "格式",
+        "search": "搜索",
+        "window": "窗口",
+        "help": "帮助",
+        "app": "应用"
+      }
+    },
+    "tabs": {
+      "label": "文档标签页",
+      "placeholder": "没有打开的文档",
+      "close": "关闭“{{name}}”",
+      "conflict": "{{name}} — 有冲突",
+      "missing": "{{name}} — 文件不存在"
+    },
+    "toolbar": {
+      "title": "工具栏",
+      "new": "新建",
+      "open": "打开",
+      "save": "保存",
+      "formatting": "格式",
+      "history": "历史记录",
+      "insertAlert": "插入提示框",
+      "formatGroup": {
+        "emphasis": "强调",
+        "headings": "标题",
+        "lists": "列表",
+        "insert": "插入",
+        "blocks": "块",
+        "suite": "更多"
+      },
+      "showUnsavedChanges": "显示未保存的更改",
+      "bold": "粗体",
+      "italic": "斜体",
+      "code": "行内代码",
+      "h1": "一级标题",
+      "h2": "二级标题",
+      "list": "无序列表",
+      "link": "链接"
+    },
+    "content": {
+      "emptyTitle": "欢迎使用 Markdown Workspace",
+      "emptyDescription": "打开文件或文件夹即可开始。",
+      "loading": "正在加载文档…",
+      "readOnly": "此文件为只读。使用“另存为”创建可编辑的副本。"
+    },
+    "statusBar": {
+      "label": "状态",
+      "ready": "就绪",
+      "saved": "已保存",
+      "dirty": "已修改",
+      "readOnly": "只读",
+      "conflict": "有冲突",
+      "missing": "文件不存在",
+      "lineCol": "第 {{line}} 行，第 {{col}} 列",
+      "counts": "{{words}} 个词，{{chars}} 个字符",
+      "countsWithSelection": "{{words}} 个词，{{chars}} 个字符，已选中 {{selection}} 个字符",
+      "encoding": "{{encoding}} · {{newline}}",
+      "theme": "主题：{{theme}}",
+      "problems": "{{count}} 个问题",
+      "paneBoth": "双栏",
+      "paneEditor": "源码",
+      "panePreview": "预览",
+      "largeFile": "大文件",
+      "previewError": "预览出错",
+      "recoveryPending": "等待生成恢复快照",
+      "recoveryProtected": "已生成恢复快照",
+      "recoveryUnavailable": "恢复快照不可用",
+      "unsavedHighlightTruncated": "仅显示部分未保存的更改标记"
+    },
+    "closePrompt": {
+      "title": "保存更改？",
+      "unsaved": "此文档有未保存的更改。",
+      "conflict": "此文档有尚未解决的冲突。",
+      "save": "保存",
+      "review": "查看冲突",
+      "discard": "不保存",
+      "cancel": "取消"
+    }
+  },
+  "help": {
+    "hub": {
+      "title": "帮助",
+      "close": "关闭帮助",
+      "navLabel": "帮助栏目",
+      "sections": {
+        "home": "主题",
+        "shortcuts": "快捷键"
+      },
+      "topics": {
+        "gettingStarted": "快速入门",
+        "gettingStartedDesc": "了解如何打开文件、选择窗格布局、保存文档、打开文件夹和处理外部更改。",
+        "shortcuts": "键盘快捷键",
+        "shortcutsDesc": "查找此平台上的命令及其快捷键。",
+        "privacy": "隐私",
+        "privacyDesc": "了解哪些数据保存在本地，哪些数据绝不会发往设备之外。",
+        "dataSafety": "数据安全与恢复",
+        "dataSafetyDesc": "了解原子保存、冲突处理和崩溃恢复。"
+      },
+      "shortcutSearch": "搜索快捷键",
+      "shortcutSearchPlaceholder": "按名称或按键筛选…",
+      "shortcutNoResults": "没有匹配的快捷键。",
+      "shortcutCount": "{{count}} 个快捷键"
+    },
+    "onboarding": {
+      "title": "欢迎使用 Markdown Workspace",
+      "dismiss": "关闭",
+      "skip": "跳过",
+      "back": "上一步",
+      "next": "下一步",
+      "done": "开始使用",
+      "stepOf": "第 {{current}} 步，共 {{total}} 步",
+      "steps": {
+        "openFile": {
+          "title": "打开 Markdown 文件",
+          "body": "选择“文件”→“打开”或点击工具栏中的“打开”来加载 .md 文件。文件默认以预览方式打开，可直接编辑带格式的文本。如需查看原始 Markdown，请打开源码窗格。"
+        },
+        "switchModes": {
+          "title": "选择窗格布局",
+          "body": "使用“仅显示预览”“显示双栏”或“仅显示源码”（⌘1 / ⌘2 / ⌘3）切换布局。日常写作可使用预览窗格，源码窗格则显示原始 Markdown。"
+        },
+        "save": {
+          "title": "保存文档",
+          "body": "保存时会先核对文件指纹，再以原子方式写入，防止意外覆盖磁盘上的其他更改。"
+        },
+        "openFolder": {
+          "title": "打开文件夹",
+          "body": "将文件夹添加到工作区，即可在侧边栏中逐级浏览文档。"
+        },
+        "externalChanges": {
+          "title": "外部更改",
+          "body": "磁盘上的文件发生变化时，若没有未保存的更改，应用可自动重新加载文件。否则，应用会保留你的编辑并提示你解决冲突。"
+        }
+      }
+    }
+  },
+  "about": {
+    "title": "关于",
+    "close": "关闭",
+    "sections": {
+      "application": "应用"
+    },
+    "productName": "Markdown Workspace",
+    "loading": "正在加载构建信息…",
+    "loadError": "无法加载构建信息。",
+    "desktopOnly": "“关于”仅在桌面应用中可用。",
+    "unknown": "未知",
+    "copyright": "版权所有 © 2026 Aleksandr Safiullin。",
+    "thirdPartyStub": "“第三方声明”中列出了 Markdown Workspace 使用的开源组件。",
+    "thirdPartyOpenFailed": "无法打开第三方声明。",
+    "author": {
+      "dialogTitle": "关于我",
+      "profileLabel": "Aleksandr Safiullin 的个人简介",
+      "contactTitle": "联系我",
+      "invitation": "有建议或新想法？欢迎联系我、关注我的作品，或者来打声招呼。",
+      "appsTitle": "我开发的 iPhone 应用",
+      "appStore": "App Store · iPhone",
+      "linksLabel": "作者个人主页链接",
+      "openFailed": "无法打开作者的链接。",
+      "links": {
+        "github": "GitHub",
+        "linkedin": "LinkedIn",
+        "website": "个人网站",
+        "travelTracker": "Travel & Residency Tracker",
+        "grindpay": "GrindPay: Salary & Expenses"
+      },
+      "bio": "我是 Markdown Workspace 的开发者，也为 iPhone 开发应用。"
+    },
+    "copySuccess": "构建信息已复制到剪贴板。",
+    "copyFailed": "无法复制构建信息。",
+    "fields": {
+      "version": "版本",
+      "gitCommit": "Git 提交",
+      "buildTimeUtc": "构建时间（UTC）",
+      "targetTriple": "目标平台",
+      "updateChannel": "更新通道",
+      "updateStatus": "更新状态"
+    },
+    "actions": {
+      "copyBuildInfo": "复制构建信息",
+      "openThirdPartyNotices": "第三方声明…",
+      "openPrivacy": "隐私与诊断…",
+      "checkUpdates": "检查更新",
+      "installUpdate": "安装并重新启动",
+      "deferUpdate": "稍后更新"
+    },
+    "updater": {
+      "manualBeta": "如需更新测试版，请下载并运行最新的安装程序。",
+      "availableTitle": "新版本 {version} 已发布",
+      "noNotes": "未提供发行说明。",
+      "status": {
+        "idle": "尚未检查",
+        "checking": "正在检查更新…",
+        "upToDate": "当前已是最新版本。",
+        "available": "可更新到 {version}",
+        "installing": "正在下载并安装…",
+        "deferred": "已推迟更新。"
+      },
+      "errors": {
+        "disabled": "已在“设置”→“更新”中关闭检查更新功能。",
+        "browserOnly": "请在桌面应用中检查更新。",
+        "offline": "当前处于离线状态，无法连接到更新服务器。",
+        "network": "网络错误，无法检查更新。",
+        "signature": "签名验证失败，已拒绝更新。当前安装的版本未变。",
+        "malformed": "更新清单格式有误，已拒绝更新。当前安装的版本未变。",
+        "platformMismatch": "没有适用于此平台或架构的更新。",
+        "dirtyBlocked": "安装更新前，请保存或放弃尚未保存的文档。",
+        "cancelled": "已取消更新。",
+        "unknown": "检查更新失败。"
+      }
+    }
+  },
+  "errors": {
+    "startupTitle": "无法启动 Markdown Workspace",
+    "startupDescription": "应用启动失败。详情如下。",
+    "boundaryTitle": "出现问题",
+    "boundaryDescription": "界面遇到意外错误。",
+    "reload": "重新加载应用",
+    "settingsQuarantined": "保存的设置文件无效，已重置设置。",
+    "workspaceDuplicateRoot": "此文件夹已在工作区中。",
+    "workspaceNestedRoot": "此文件夹与现有工作区根目录重叠。",
+    "workspaceInvalidReorder": "无法调整工作区根目录的顺序。",
+    "workspaceInvalidRootId": "工作区根目录 ID 无效。",
+    "workspaceDuplicateRootId": "此工作区根目录 ID 已存在。",
+    "pathAlreadyExists": "此文件夹中已有同名项目。",
+    "crossRootMove": "只能在同一个工作区根目录内移动项目。",
+    "fileOperationFailed": "无法完成文件操作。",
+    "dialogDesktopOnly": "文件对话框仅在桌面应用中可用。",
+    "webOpenTooLarge": "文件过大，无法在浏览器中打开（上限为 32 MB）。",
+    "webDirectoryPickerUnsupported": "此浏览器不支持打开文件夹。请使用 Chrome、Edge 或桌面应用。",
+    "permissionDenied": "你没有权限修改此位置的内容。",
+    "fileNotFound": "找不到文件或文件夹。",
+    "invalidPath": "路径无效。",
+    "outsideAuthorizedScope": "该位置超出已授权的工作区范围。",
+    "unknown": "出现问题。",
+    "readFailed": "无法读取文件。",
+    "writeFailed": "无法写入文件。",
+    "invalidSettings": "设置无效。",
+    "invalidArgument": "请求参数无效。",
+    "watchFailed": "文件监控失败。",
+    "diskChanged": "磁盘上的文件已更改。",
+    "recoveryUnavailable": "用于崩溃恢复的存储空间不可用。",
+    "exportFailed": "无法导出为 HTML。",
+    "unsupportedEncoding": "此文件的文本编码不受支持，或文件内容不是有效的 UTF-8 文本。",
+    "atomicReplaceFailed": "无法安全地保存文件。请重试。",
+    "searchFailed": "无法完成搜索。"
+  },
+  "startupArgs": {
+    "openFailed": "无法打开启动参数指定的文件。",
+    "pathMissing": "找不到启动时指定的路径。",
+    "unsupportedPath": "启动路径未指向 Markdown 文件或文件夹。",
+    "handshakeFailed": "无法从桌面环境接收启动参数。",
+    "workspaceRestoreFailed": "无法恢复工作区文件夹。应用仍会尽可能打开启动时指定的路径。"
+  },
+  "commands": {
+    "unavailable": "“{{label}}”暂不可用。",
+    "fileNew": "新建文件",
+    "fileOpen": "打开…",
+    "fileOpenFolder": "打开文件夹…",
+    "fileSave": "保存",
+    "fileSaveAs": "另存为…",
+    "fileSaveAll": "全部保存",
+    "fileExportHtml": "导出为 HTML…",
+    "filePrint": "打印…",
+    "fileClose": "关闭",
+    "fileReopenClosedTab": "重新打开已关闭的标签页",
+    "fileRevealInOs": "在文件管理器中显示",
+    "saveAllSkippedConflicts": "已跳过 {{count}} 个有冲突的文档。",
+    "reopenClosedTabMissing": "此文件已不可用。",
+    "editUndo": "撤销",
+    "editRedo": "重做",
+    "editCut": "剪切",
+    "editCopy": "复制",
+    "editPaste": "粘贴",
+    "editFind": "查找…",
+    "searchWorkspace": "在工作区中搜索",
+    "quickOpen": "快速打开",
+    "viewToggleSidebar": "显示或隐藏侧边栏",
+    "viewSettings": "设置",
+    "viewToggleEditor": "显示或隐藏源码窗格",
+    "viewTogglePreview": "显示或隐藏预览窗格",
+    "viewToggleUnsavedHighlight": "显示未保存的更改",
+    "viewPanesPreviewOnly": "仅显示预览",
+    "viewPanesBoth": "显示双栏",
+    "viewPanesEditorOnly": "仅显示源码",
+    "viewThemeLight": "浅色主题",
+    "viewThemeDark": "深色主题",
+    "viewThemeSystem": "跟随系统主题",
+    "editorToggleLineWrap": "切换自动换行",
+    "editorToggleLineNumbers": "源码行号",
+    "editorToggleActiveLineHighlight": "切换当前行高亮",
+    "navigateBack": "后退",
+    "navigateForward": "前进",
+    "formatBold": "粗体",
+    "formatItalic": "斜体",
+    "formatStrikethrough": "删除线",
+    "formatInlineCode": "行内代码",
+    "formatFencedCode": "围栏代码块",
+    "formatLink": "插入链接",
+    "formatImage": "插入图片",
+    "formatBlockquote": "引用块",
+    "formatOrderedList": "有序列表",
+    "formatUnorderedList": "无序列表",
+    "formatTaskList": "任务列表",
+    "formatHeading1": "一级标题",
+    "formatHeading2": "二级标题",
+    "formatHeading3": "三级标题",
+    "formatHorizontalRule": "分隔线",
+    "formatTable": "插入表格",
+    "formatInlineMath": "行内公式",
+    "formatDisplayMath": "独立公式",
+    "formatMermaidFence": "Mermaid 图表",
+    "formatFootnote": "插入脚注",
+    "formatHtmlDetails": "插入可折叠的详细信息",
+    "formatSuperscript": "上标",
+    "formatSubscript": "下标",
+    "formatAlertNote": "插入备注框",
+    "formatAlertTip": "插入提示框",
+    "formatAlertImportant": "插入重要事项框",
+    "formatAlertWarning": "插入警告框",
+    "formatAlertCaution": "插入注意事项框",
+    "windowMinimize": "最小化",
+    "windowZoom": "缩放",
+    "workRevealInTree": "在文件树中显示",
+    "helpAbout": "关于 Markdown Workspace",
+    "helpDocumentation": "使用文档",
+    "helpGettingStarted": "快速入门",
+    "commandPalette": "命令面板",
+    "reasons": {
+      "noActiveDocument": "没有活动文档",
+      "conflict": "请先解决冲突",
+      "readOnly": "文档为只读",
+      "nothingBack": "没有可返回的位置",
+      "nothingForward": "没有可前往的位置",
+      "notAvailableYet": "暂不可用",
+      "desktopShellRequired": "仅在桌面应用中可用",
+      "editorFocusRequired": "请先将焦点移到编辑区",
+      "editorNotVisible": "请显示源码窗格进行查找",
+      "formatEditorNotVisible": "此文档较大，请打开源码窗格设置格式",
+      "lastPaneRequired": "至少要保留一个可见窗格",
+      "nothingToSave": "没有需要保存的文档",
+      "nothingToReopen": "没有可重新打开的标签页",
+      "nothingToUndo": "没有可撤销的操作",
+      "nothingToRedo": "没有可重做的操作",
+      "noPathInWorkspace": "当前文件不在工作区文件夹中"
+    },
+    "previewToggleLineNumbers": "预览行号"
+  },
+  "navigate": {
+    "targetMissing": "该位置已不可用。"
+  },
+  "files": {
+    "externalReloaded": "已从磁盘重新加载文件。",
+    "externalReloadFailed": "无法从磁盘重新加载文件。",
+    "externalAckFailed": "已重新加载文件，但无法更新文件监控记录。",
+    "externalConflict": "磁盘上的文件已更改，你也有未保存的更改。",
+    "externalReloadPrompt": "磁盘上的文件已更改。要重新加载还是保留当前版本？",
+    "externalReloadAction": "重新加载",
+    "externalKeepAction": "保留当前版本",
+    "externalDeleted": "磁盘上的文件已删除。你的内容已保留，尚未保存。",
+    "externalMoved": "磁盘上的文件已移动。标签页的路径已更新。",
+    "externalRecreateFailed": "无法在磁盘上重新创建文件。",
+    "externalRecreateIsDirectory": "该路径已存在同名文件夹，无法重新创建文件。",
+    "autosave": {
+      "failedNotification": "无法自动保存“{{name}}”。已暂停此文件的自动保存。请手动保存一次，或关闭并重新开启自动保存。",
+      "diskChangedNotification": "磁盘上的“{{name}}”已更改。已暂停自动保存，请解决冲突。"
+    },
+    "missing": {
+      "banner": "磁盘上找不到此文件。你的内容已保留，尚未保存。",
+      "recreate": "重新创建",
+      "saveAs": "另存为…",
+      "close": "关闭"
+    },
+    "conflict": {
+      "banner": "磁盘上的文件已更改，你也有未保存的更改。请先解决冲突再保存。",
+      "panelLabel": "冲突对比",
+      "base": "基准版本",
+      "local": "本地版本",
+      "disk": "磁盘版本",
+      "pairLocalDisk": "本地与磁盘",
+      "pairLocalBase": "本地与基准",
+      "pairDiskBase": "磁盘与基准",
+      "diskUpdated": "磁盘版本已更新。",
+      "truncated": "仅显示前 20,000 行。",
+      "actionKeepLocal": "保留本地版本",
+      "actionAcceptDisk": "采用磁盘版本",
+      "actionSaveElsewhere": "另存到其他位置…",
+      "actionOpenMerge": "打开合并编辑器",
+      "confirmKeepLocalTitle": "覆盖磁盘上的文件？",
+      "confirmKeepLocalMessage": "将用本地编辑覆盖磁盘上的文件。磁盘版本将丢失。",
+      "confirmKeepLocalAction": "用本地版本覆盖",
+      "confirmAcceptDiskTitle": "放弃本地编辑？",
+      "confirmAcceptDiskMessage": "将放弃本地编辑并载入磁盘版本。本地更改将丢失。",
+      "confirmAcceptDiskAction": "采用磁盘版本",
+      "confirmSaveElsewhereTitle": "另存为其他文件？",
+      "confirmSaveElsewhereMessage": "将本地编辑保存到另一个文件。此标签页会切换到新路径，磁盘上的原文件保持不变。",
+      "confirmSaveElsewhereAction": "选择位置…",
+      "diskChangedBeforeCommit": "磁盘版本再次发生变化。覆盖前请查看最新的冲突。",
+      "overwriteFailed": "无法覆盖磁盘上的文件。",
+      "overwriteFailedDiskChanged": "磁盘上的文件再次发生变化，无法覆盖。",
+      "saveElsewhereFailed": "无法将文件保存到所选位置。",
+      "saveElsewhereSamePath": "请选择其他路径。如需覆盖原文件，请选择“保留本地版本”。",
+      "mergeEditorLabel": "合并编辑器",
+      "mergeBack": "返回对比视图",
+      "mergeApply": "应用到文档",
+      "mergeAutoSummary": "已合并互不重叠的更改（共 {{regions}} 处）。",
+      "mergeConflictsSummary": "有 {{count}} 处冲突需要解决。",
+      "mergeTooLarge": "文档过大，无法合并。请使用对比视图或借助外部工具解决冲突。",
+      "mergeStale": "磁盘版本已更改。已重新计算合并结果。",
+      "mergeDiscardConfirm": "放弃合并时所做的编辑并返回对比视图？",
+      "mergeHunkStatus": "第 {{current}} 处冲突，共 {{total}} 处",
+      "mergeUseLocal": "使用本地版本",
+      "mergeUseDisk": "使用磁盘版本",
+      "mergeUseBase": "使用基准版本",
+      "mergeUseBoth": "同时保留两者",
+      "mergeOutputLabel": "冲突解决结果"
+    },
+    "recovery": {
+      "unavailableBanner": "崩溃恢复功能目前无法保护你的更改。你仍可手动保存。",
+      "unavailableNotification": "无法存储崩溃恢复数据。你仍可手动保存文件。",
+      "startup": {
+        "title": "恢复未保存的内容（{{count}}）",
+        "lead": "发现上次会话留下的快照。请逐项恢复、保存或放弃，再继续。",
+        "empty": "所有恢复项均已处理。继续即可打开工作区。",
+        "untitled": "未命名",
+        "generation": {
+          "current": "当前版本",
+          "previous": "上一版本"
+        },
+        "restore": "恢复",
+        "saveAs": "另存为…",
+        "discard": "放弃",
+        "continue": "继续",
+        "discardConfirmTitle": "永久放弃恢复的内容？",
+        "discardConfirmMessage": "此快照将被删除，且无法找回。",
+        "discardConfirmAction": "永久放弃",
+        "corrupt": "此快照已损坏或不可用，可将其放弃。",
+        "readFailed": "无法读取此快照。",
+        "restoreFailed": "无法恢复此快照。快照已保留，可稍后重试。",
+        "saveAsFailed": "无法将此快照保存到磁盘。",
+        "deleteFailed": "无法删除此快照。",
+        "pathUnavailable": "原文件路径不可用，已恢复为未命名文档。"
+      }
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "theme": {
+      "system": "跟随系统",
+      "light": "浅色",
+      "dark": "深色"
+    },
+    "search": {
+      "label": "搜索设置",
+      "placeholder": "筛选设置…",
+      "noResults": "没有匹配的设置。"
+    },
+    "categories": {
+      "label": "设置类别",
+      "general": "常规",
+      "appearance": "外观",
+      "editor": "编辑器",
+      "preview": "预览",
+      "files": "文件与恢复",
+      "privacy": "隐私",
+      "updates": "更新",
+      "advanced": "高级"
+    },
+    "groups": {
+      "language": "语言",
+      "languageHelper": "选择界面语言，或跟随操作系统。",
+      "appearance": "主题与动画",
+      "appearanceHelper": "调整应用和预览的外观。",
+      "editor": "编辑器",
+      "editorHelper": "设置 Markdown 编辑器的默认行为。",
+      "preview": "预览",
+      "previewHelper": "设置 Markdown 预览如何显示本地内容。",
+      "externalChanges": "外部更改",
+      "externalChangesHelper": "选择如何处理磁盘上的文件更改。",
+      "imageAssets": "图片资源",
+      "imageAssetsHelper": "指定粘贴或拖入的图片相对于当前文档的存放位置。",
+      "autosave": "自动保存",
+      "autosaveHelper": "可选择在停止编辑一段时间后将更改写回原文件。",
+      "recovery": "恢复",
+      "recoveryHelper": "崩溃恢复快照与设置分开存储。",
+      "privacy": "隐私与帮助",
+      "privacyHelper": "了解本地优先的默认设置并查看应用内隐私说明。",
+      "updates": "软件更新",
+      "updatesHelper": "可选择检查是否有带签名的新版本。",
+      "advanced": "高级",
+      "advancedHelper": "实验性功能和高级选项。"
+    },
+    "fields": {
+      "locale": {
+        "label": "语言",
+        "description": "选择界面语言。默认跟随设备语言，若不支持该语言，则使用英语。此设置不影响文档内容。"
+      },
+      "appTheme": {
+        "label": "应用主题",
+        "description": "界面可使用浅色、深色或跟随系统，默认跟随系统。此设置不影响预览主题。"
+      },
+      "previewTheme": {
+        "label": "预览主题",
+        "description": "设置 Markdown 预览样式。默认使用“阅读”，也可选择排版更紧凑的“技术文档”。此设置独立于应用主题。"
+      },
+      "reducedMotion": {
+        "label": "减少动态效果",
+        "description": "减少不必要的动画。默认跟随操作系统设置。"
+      },
+      "paneOrder": {
+        "label": "窗格顺序",
+        "description": "设置同时显示源码与预览时的窗格排列顺序。默认顺序为“编辑器 | 预览”。"
+      },
+      "fontFamily": {
+        "label": "字体",
+        "description": "Markdown 编辑器使用的等宽字体，默认为系统等宽字体。预览正文字体可单独设置。"
+      },
+      "fontSizePx": {
+        "label": "字号（像素）",
+        "description": "编辑器中的文字大小，默认为 14 像素。此设置不影响预览字号。"
+      },
+      "lineWrapping": {
+        "label": "自动换行",
+        "description": "在编辑器中自动折行显示长行，默认开启。可单独为大文件强制开启。"
+      },
+      "lineNumbers": {
+        "label": "行号",
+        "description": "在编辑器侧边显示行号，默认开启。可单独为大文件隐藏行号。"
+      },
+      "tabSize": {
+        "label": "制表符宽度",
+        "description": "每个制表位占用的列数，可选 2、4 或 8 列，默认为 2 列。使用空格缩进时也采用此宽度。"
+      },
+      "indentWithTabs": {
+        "label": "用制表符缩进",
+        "description": "缩进时插入制表符。默认关闭，使用空格缩进。制表符宽度设置仍然有效。"
+      },
+      "highlightActiveLine": {
+        "label": "高亮当前行",
+        "description": "高亮显示光标所在行，默认开启。可单独为大文件关闭。"
+      },
+      "largeFileOverrides": {
+        "label": "大文件",
+        "description": "文档超过 100,000 个字符时采用以下设置。隐藏行号、关闭当前行高亮和强制换行三项默认均开启。"
+      },
+      "lfoDisableLineNumbers": {
+        "label": "大文件隐藏行号",
+        "description": "仅在文档超过 100,000 个字符时隐藏编辑器行号。默认开启，不影响常规行号设置。"
+      },
+      "lfoDisableActiveLine": {
+        "label": "大文件关闭当前行高亮",
+        "description": "仅在文档超过 100,000 个字符时关闭当前行高亮。默认开启。"
+      },
+      "lfoForceWrap": {
+        "label": "大文件强制换行",
+        "description": "仅在文档超过 100,000 个字符时强制编辑器自动换行。默认开启。"
+      },
+      "remoteImagePolicy": {
+        "label": "远程图片",
+        "description": "默认选择“询问”。点击占位符，可在本次会话中允许加载单张图片或本文档中的所有远程图片。选择“阻止”会始终拦截远程图片，无法单独放行。选择“允许”会加载远程 HTTPS 图片。此设置不更改已保存的 Markdown。"
+      },
+      "syncScroll": {
+        "label": "同步滚动源码与预览",
+        "description": "使编辑器与预览的滚动位置保持一致。默认开启，不会合并或改写文档内容。"
+      },
+      "showFrontMatter": {
+        "label": "预览中显示文首元数据",
+        "description": "关闭后，预览会略过 --- 标记之间的 YAML，避免按 Markdown 解析。没有单独的 YAML/TOML 预览窗格。此选项默认开启，不更改文件。"
+      },
+      "previewLineNumbers": {
+        "label": "预览中显示行号",
+        "description": "默认关闭。仅影响预览窗格，不影响编辑器中的行号。"
+      },
+      "previewFontSizePx": {
+        "label": "预览字号（像素）",
+        "description": "Markdown 预览中的正文大小，默认为 16 像素。此设置不影响编辑器。"
+      },
+      "previewFontFamily": {
+        "label": "预览字体",
+        "description": "预览正文使用的字体，默认为系统无衬线字体。代码块始终使用等宽字体。"
+      },
+      "cleanExternalChange": {
+        "label": "本地未修改时如何处理外部更改",
+        "description": "如果没有未保存的更改，磁盘上的文件发生变化时可自动重新加载（默认）或先询问。应用绝不会自动放弃未保存的更改。"
+      },
+      "autosaveOriginal": {
+        "label": "自动保存到原文件",
+        "description": "默认关闭。停止编辑一段时间后，只有已保存过、有未保存更改、可写且无冲突的文件才会写回原处。未命名的文件不会自动保存。"
+      },
+      "autosaveIdleMs": {
+        "label": "自动保存等待时间（毫秒）",
+        "description": "停止编辑后，等候多久才对符合条件的文档执行自动保存。默认为 30000 毫秒（30 秒）。关闭自动保存时此设置无效。"
+      },
+      "preserveLineEndings": {
+        "label": "保留换行符",
+        "description": "保存时保留每个文件原有的 LF 或 CRLF 换行符。默认开启。"
+      },
+      "imageAssetsRelativeDir": {
+        "label": "图片资源文件夹（相对于文档）",
+        "description": "粘贴或拖入的图片会存入文档所在目录的子文件夹（默认为 assets），以便使用相对链接。绝对路径、包含 .. 的路径等无效值会重置为 assets。"
+      },
+      "recoveryEnabled": {
+        "label": "恢复快照",
+        "description": "在本地为未保存的更改保留崩溃恢复副本。快照与设置和会话数据分开存放。默认开启。"
+      },
+      "recoveryIdleMs": {
+        "label": "生成快照等待时间（毫秒）",
+        "description": "有未保存的更改时，停止编辑多久后写入恢复快照。默认为 2000 毫秒。关闭恢复功能时此设置无效。"
+      },
+      "recoveryRetentionDays": {
+        "label": "恢复快照保留期（天）",
+        "description": "删除超过指定天数的恢复快照。默认为 14 天。不会更改设置或已打开的文档。"
+      },
+      "automaticChecks": {
+        "label": "自动检查更新",
+        "description": "联网时自动检查是否有带签名的新版本。默认关闭。关闭后不会在后台联网检查，仍可通过“关于”→“检查更新”手动检查。"
+      },
+      "updateChannel": {
+        "label": "更新通道",
+        "description": "仅提供稳定版通道。"
+      },
+      "customCss": {
+        "label": "自定义预览 CSS",
+        "description": "本地 CSS 仅用于 Markdown 预览。禁止远程导入、url() 和可执行代码。上限为 64 KiB。"
+      }
+    },
+    "customCss": {
+      "disabledNotice": "自定义 CSS 存在安全风险或格式错误，已停用。请修正规则或选择“重置此类别”。",
+      "errors": {
+        "oversize": "自定义 CSS 超出 64 KiB 的大小限制。",
+        "import": "不允许使用 @import。",
+        "url": "自定义预览 CSS 中不允许使用远程资源函数（url()、image-set()、src()）。",
+        "expression": "不允许使用 CSS expression()。",
+        "behavior": "不允许使用 CSS behavior 属性。",
+        "mozBinding": "不允许使用 -moz-binding。",
+        "javascript": "自定义 CSS 中不允许使用 javascript:。",
+        "globalSelector": "不允许使用 html、body、:root 和 * 选择器，在 :is() 或 :where() 中也不例外。"
+      }
+    },
+    "options": {
+      "locale": {
+        "system": "跟随系统",
+        "en": "英语",
+        "ru": "俄语",
+        "ar": "阿拉伯语",
+        "es": "西班牙语",
+        "fr": "法语",
+        "zh": "简体中文"
+      },
+      "previewTheme": {
+        "reading": "阅读",
+        "technical": "技术文档"
+      },
+      "reducedMotion": {
+        "system": "跟随系统",
+        "on": "开启",
+        "off": "关闭"
+      },
+      "paneOrder": {
+        "editorPreview": "编辑器 | 预览",
+        "previewEditor": "预览 | 编辑器"
+      },
+      "fontFamily": {
+        "systemMono": "系统等宽字体",
+        "platformMono": "平台等宽字体"
+      },
+      "previewFontFamily": {
+        "systemSans": "系统无衬线字体",
+        "serif": "衬线字体",
+        "systemMono": "系统等宽字体"
+      },
+      "remoteImagePolicy": {
+        "block": "阻止",
+        "ask": "询问",
+        "allow": "允许"
+      },
+      "cleanExternalChange": {
+        "autoReload": "自动重新加载",
+        "prompt": "询问我"
+      },
+      "updateChannel": {
+        "stable": "稳定版"
+      }
+    },
+    "files": {
+      "clearRecovery": {
+        "label": "清除所有恢复数据",
+        "description": "确认后永久删除恢复快照。不会更改设置或已打开的文档。",
+        "confirmTitle": "清除所有恢复数据？",
+        "confirmMessage": "所有恢复快照都将被删除，此操作无法撤销。不会更改设置或已打开的文档。",
+        "confirmAction": "清除恢复数据",
+        "success": "已清除恢复数据。"
+      }
+    },
+    "privacy": {
+      "helpPrivacy": "隐私政策",
+      "helpPrivacyDescription": "打开应用内的隐私政策。不会更改设置或发送数据。",
+      "helpDataSafety": "数据安全与恢复",
+      "helpDataSafetyDescription": "打开应用内的数据安全与恢复说明。不会更改设置或恢复数据。",
+      "openLogs": {
+        "label": "打开日志文件夹",
+        "description": "在文件管理器中显示本地诊断日志目录。不会上传文件或更改文档。",
+        "success": "已打开日志文件夹。"
+      },
+      "clearLogs": {
+        "label": "清除日志",
+        "description": "确认后仅删除允许清除的诊断日志（app.jsonl 及其轮转归档）。不会更改设置、恢复数据或文档。",
+        "confirmTitle": "清除诊断日志？",
+        "confirmMessage": "将删除允许清除的日志文件（app.jsonl 及其轮转归档）。文档、设置和恢复数据不受影响。",
+        "confirmAction": "清除日志",
+        "success": "已清除 {{count}} 个日志文件。"
+      },
+      "diagnosticsExport": "导出诊断信息…",
+      "diagnosticsExportDescription": "将构建信息、平台、脱敏的配置摘要和可选日志打包为 ZIP 文件。由你选择保存位置，不会上传任何内容。压缩包不含文档、恢复快照或会话数据。",
+      "diagnosticsExportTitle": "导出诊断信息",
+      "diagnosticsPreviewLoading": "正在加载预览…",
+      "diagnosticsIncluded": "默认包含",
+      "diagnosticsExcluded": "始终排除",
+      "diagnosticsLogFiles": "日志文件",
+      "diagnosticsIncludeLogs": "包含日志",
+      "diagnosticsExportConfirm": "保存诊断包…",
+      "diagnosticsCancel": "取消",
+      "diagnosticsExportSuccess": "已保存诊断包。",
+      "diagnosticsExportFailed": "无法导出诊断信息。",
+      "diagnosticsDesktopOnly": "诊断操作仅在桌面应用中可用。",
+      "bundle": {
+        "optionalLogs": "logs/（可选）",
+        "destination": "应用数据文件夹中的目标路径",
+        "contents": "文档内容",
+        "queries": "搜索词",
+        "snippets": "搜索结果及文本片段",
+        "paths": "完整的个人文件路径",
+        "css": "自定义 CSS 源码",
+        "buffers": "会话缓冲区"
+      }
+    },
+    "reset": {
+      "section": "重置此类别",
+      "sectionDescription": "确认后将此类别的设置恢复为默认值。会话、恢复快照和已打开的文档不受影响。",
+      "all": "重置所有设置",
+      "allDescription": "确认后将所有设置恢复为默认值。会话、恢复快照和已打开的文档不受影响。",
+      "sectionTitle": "重置“{{section}}”？",
+      "sectionMessage": "将此类别的设置恢复为默认值。其他设置保持不变，会话和恢复数据不受影响。",
+      "allTitle": "重置所有设置？",
+      "allMessage": "将所有设置恢复为默认值。会话、恢复快照和已打开的文档不受影响。",
+      "confirm": "重置",
+      "cancel": "取消"
+    },
+    "quarantine": {
+      "banner": "已保存的设置无效，当前使用安全的默认值。重置所有设置即可清除此警告。",
+      "resetAll": "重置所有设置",
+      "resetAllHelpLabel": "重置所有设置（警告横幅）",
+      "resetAllDescription": "已用安全的默认值替换无效设置。确认重置所有设置后，此警告将消失。会话和恢复数据不受影响。"
+    },
+    "validation": {
+      "rangeHint": "允许范围为 {{min}}–{{max}}。",
+      "clamped": "数值已调整为 {{value}}（允许范围为 {{min}}–{{max}}）。",
+      "invalidNumber": "请输入有效的数字。"
+    },
+    "help": {
+      "close": "关闭",
+      "loading": "正在加载…",
+      "loadError": "无法加载此文章。",
+      "aboutField": "设置说明：{{label}}",
+      "aboutThisSetting": "关于此设置"
+    },
+    "errors": {
+      "saveFailed": "无法保存设置。",
+      "resetFailed": "无法重置设置。",
+      "clearRecoveryFailed": "无法清除恢复数据。"
+    }
+  },
+  "editor": {
+    "label": "Markdown 源码",
+    "imagePaste": {
+      "confirmTitle": "插入粘贴的图片？",
+      "confirmMessage": "将图片复制到文档所在目录下的 {{relativeDir}}/ 文件夹，并插入 Markdown 图片链接。",
+      "confirmInsert": "插入",
+      "confirmCancel": "取消",
+      "needsSavedDocument": "请先保存文档，以便在文档所在目录下存放图片。",
+      "unsupportedFormat": "不支持此图片格式。请使用 PNG、JPEG、GIF 或 WebP。",
+      "tooLarge": "图片过大（上限为 16 MiB）。",
+      "writeFailed": "无法保存图片文件。",
+      "rollbackFailed": "插入失败，且无法删除已保存的图片。资源文件夹中可能仍有此文件。",
+      "onlyFirstImage": "仅插入了第一张图片。",
+      "desktopOnly": "仅桌面应用支持粘贴或拖入图片。"
+    },
+    "search": {
+      "find": "查找",
+      "replaceWith": "替换为",
+      "next": "下一个",
+      "previous": "上一个",
+      "all": "全部",
+      "matchCase": "区分大小写",
+      "regexp": "正则表达式",
+      "wholeWord": "全字匹配",
+      "replace": "替换",
+      "replaceAll": "全部替换",
+      "close": "关闭",
+      "currentMatch": "当前匹配项",
+      "onLine": "所在行",
+      "replacedOne": "已替换第 $ 行的匹配项",
+      "replacedMany": "已替换 $ 个匹配项",
+      "goToLine": "跳转到行",
+      "go": "跳转"
+    }
+  },
+  "documentFind": {
+    "title": "在文档中查找",
+    "hint": "输入要查找的内容",
+    "noResults": "没有结果",
+    "count": "{{current}} / {{total}}",
+    "countLimited": "{{current}} / {{total}}+（前 {{total}} 个匹配项）",
+    "matchCase": "区分大小写",
+    "previous": "上一个匹配项（Shift+Enter）",
+    "next": "下一个匹配项（Enter）",
+    "close": "关闭查找（Esc）"
+  },
+  "preview": {
+    "title": "预览",
+    "loading": "正在渲染预览…",
+    "error": "无法渲染预览。",
+    "paneVisibility": {
+      "label": "窗格显示设置",
+      "editor": "源码窗格",
+      "preview": "预览窗格",
+      "lastPaneRequired": "至少要保留一个可见窗格"
+    },
+    "split": {
+      "resize": "调整源码与预览窗格的大小"
+    },
+    "code": {
+      "copy": "复制",
+      "copied": "已复制",
+      "copyAria": "将代码复制到剪贴板",
+      "copiedAria": "代码已复制到剪贴板"
+    },
+    "mermaid": {
+      "loading": "正在渲染图表…",
+      "error": "无法渲染图表。",
+      "label": "mermaid",
+      "copy": "复制",
+      "copied": "已复制",
+      "copyAria": "将图表复制为图片",
+      "copiedAria": "图表已复制到剪贴板",
+      "save": "保存",
+      "saveAria": "将图表保存为 SVG",
+      "saveDialogTitle": "保存图表",
+      "copyFailed": "无法复制图表。",
+      "saveFailed": "无法保存图表。"
+    },
+    "media": {
+      "saveFailed": "无法保存媒体文件。",
+      "saveNotWired": "当前版本不支持保存媒体文件。",
+      "tooLarge": "媒体文件过大（上限为 16 MiB）。",
+      "invalidExtension": "请选择与图片格式相符的文件扩展名。",
+      "unsupportedFormat": "不支持此媒体格式。",
+      "writeFailed": "无法写入媒体文件。"
+    },
+    "svg": {
+      "invalid": "无法显示 SVG。",
+      "blocked": "出于安全考虑，已阻止显示此 SVG。"
+    },
+    "alert": {
+      "note": "备注",
+      "tip": "提示",
+      "important": "重要",
+      "warning": "警告",
+      "caution": "注意"
+    },
+    "link": {
+      "blocked": "链接已被阻止"
+    },
+    "image": {
+      "remoteBlocked": "已根据设置阻止加载远程图片",
+      "unblockThis": "允许加载此图片",
+      "unblockThisAria": "允许加载此图片",
+      "unblockAll": "允许加载本文档中的所有远程图片",
+      "unblockAllAria": "允许加载本文档中的所有远程图片",
+      "missing": "图片不可用",
+      "copy": "复制",
+      "copied": "已复制",
+      "copyAria": "复制图片",
+      "copiedAria": "图片已复制到剪贴板",
+      "save": "保存",
+      "saveAria": "保存图片",
+      "saveDialogTitle": "保存图片",
+      "copyFailed": "无法复制图片。",
+      "saveFailed": "无法保存图片。"
+    },
+    "editing": {
+      "blockLabel": "编辑预览文本",
+      "useSource": "请在同一个段落、标题、列表项或表格单元格内选择文本。文档未更改。",
+      "openSource": "打开源码",
+      "dismiss": "关闭",
+      "append": "添加段落",
+      "startWriting": "开始写作",
+      "newParagraph": "新段落",
+      "largeDocument": "此文档较大，请在源码中编辑。你仍可查看预览。"
+    }
+  },
+  "notifications": {
+    "dismiss": "关闭"
+  },
+  "export": {
+    "html": {
+      "title": "导出为 HTML",
+      "pageTitle": "页面标题",
+      "theme": "主题",
+      "themeReading": "阅读",
+      "themeTechnical": "技术文档",
+      "assetMode": "图片",
+      "assetPortable": "嵌入文件",
+      "assetLinked": "通过链接引用",
+      "assetOmit": "省略",
+      "includeFrontMatter": "包含文首元数据",
+      "includeSourceFilename": "包含源文件名",
+      "includeExportDate": "包含导出日期",
+      "includeCustomCss": "包含自定义 CSS",
+      "cancel": "取消",
+      "export": "导出",
+      "exporting": "正在导出…",
+      "success": "已导出 HTML。",
+      "successWithWarnings": "已导出 HTML，有 {{count}} 条警告：{{detail}}",
+      "imageOmitted": "已省略图片",
+      "errors": {
+        "invalidExtension": "请选择扩展名为 .html 或 .htm 的目标文件。",
+        "sameAsSource": "导出的 HTML 不能覆盖已打开的 Markdown 文件。",
+        "desktopOnly": "仅桌面应用支持导出 HTML。"
+      },
+      "warnings": {
+        "imageOmittedNoDocumentPath": "文档没有路径，已省略一张图片。",
+        "imageOmittedUnsupportedType": "图片类型不受支持，已省略一张图片。",
+        "imageOmittedUnauthorized": "未获授权或无法解析，已省略一张图片。",
+        "imageOmittedTooLarge": "图片过大，已省略一张图片。",
+        "imageOmittedBudgetExceeded": "超出嵌入大小限制，已省略一张图片。",
+        "imageOmittedCopyLimit": "达到复制上限，已省略一张图片。",
+        "remoteImageOmitted": "已省略一张远程图片。",
+        "remoteImageOmittedAskPolicy": "远程图片设为“询问”，已省略一张远程图片。",
+        "customCssExcluded": "自定义 CSS 未通过验证，已排除。",
+        "mermaidRenderFailed": "无法渲染一幅 Mermaid 图表。",
+        "codeHighlightUnavailable": "无法使用代码高亮。",
+        "assetCopyFailed": "有一项资源复制失败。",
+        "katexFontsUnavailable": "KaTeX 字体不可用，已改用系统字体。"
+      }
+    }
+  },
+  "print": {
+    "title": "打印",
+    "pageTitle": "页面标题",
+    "theme": "主题",
+    "themeReading": "阅读",
+    "themeTechnical": "技术文档",
+    "pageSize": "纸张大小",
+    "pageSizeA4": "A4",
+    "pageSizeLetter": "美式信纸（Letter）",
+    "pageSizeLegal": "美式法律用纸（Legal）",
+    "margins": "页边距",
+    "marginsDefault": "默认（20 毫米）",
+    "marginsNarrow": "窄（10 毫米）",
+    "marginsModerate": "适中（15 毫米）",
+    "marginsWide": "宽（25 毫米）",
+    "includeFrontMatter": "包含文首元数据",
+    "includeSourceFilename": "包含源文件名",
+    "includePrintDate": "包含打印日期",
+    "includeCustomCss": "包含自定义 CSS",
+    "saveAsPdfHint": "在系统打印对话框中选择“存储为 PDF”即可创建 PDF 文件。",
+    "cancel": "取消",
+    "print": "打印…",
+    "preparing": "正在准备…",
+    "warningsTitle": "准备完毕，有 {{count}} 条警告：",
+    "footer": {
+      "source": "来源：",
+      "printedAt": "打印时间："
+    },
+    "errors": {
+      "prepareFailed": "打印准备失败。",
+      "printUnavailable": "此窗口无法打开打印对话框。请将文档导出为 HTML，然后在浏览器中打印。"
+    }
+  },
+  "nativeMenu": {
+    "file": "文件",
+    "edit": "编辑",
+    "view": "视图",
+    "navigate": "导航",
+    "window": "窗口",
+    "help": "帮助",
+    "selectAll": "全选",
+    "services": "服务",
+    "hide": "隐藏 Markdown Workspace",
+    "hideOthers": "隐藏其他应用",
+    "showAll": "全部显示",
+    "quit": "退出 Markdown Workspace",
+    "fullscreen": "切换全屏模式",
+    "bringAllToFront": "全部移到最前",
+    "exit": "退出"
+  },
+  "nativeDialog": {
+    "markdownFiles": "Markdown 文件",
+    "confirmFolder": "将“{{name}}”添加到此工作区吗？",
+    "selectedFolder": "所选文件夹",
+    "allFiles": "所有文件"
+  }
+}

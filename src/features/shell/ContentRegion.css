@@ -1,0 +1,81 @@
+.content-region {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  /* Flex child must shrink; panes (editor/preview) own their own scroll.
+     overflow:auto here made ONE outer scrollbar and stretched both panes
+     to full document height — sync co-align looked broken (user “один скрол”). */
+  min-height: 0;
+  overflow: hidden;
+  background: var(--color-bg-canvas);
+}
+
+.content-region__empty {
+  display: grid;
+  place-content: center;
+  flex: 1;
+  min-height: 0;
+  padding: clamp(0.75rem, 4vw, var(--space-8));
+  overflow: auto;
+  overflow-wrap: anywhere;
+  text-align: center;
+  gap: var(--space-3);
+}
+
+.content-region__empty h1 {
+  margin: 0;
+  font-size: var(--font-size-xl);
+}
+
+.content-region__empty p {
+  margin: 0;
+  color: var(--color-fg-secondary);
+}
+
+.content-region__workspace {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.content-region__editor {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.content-region__banner {
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-bg-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  color: var(--color-fg-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.content-region__document-host {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.content-region__document-host[hidden] {
+  display: none !important;
+}
+
+.content-region__actions {
+  margin-block-start: var(--space-3);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: center;
+}
+
+.content-region__actions .ui-button {
+  padding-block: var(--space-2);
+  border-radius: var(--radius-md);
+}

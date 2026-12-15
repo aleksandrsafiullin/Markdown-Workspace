@@ -1,0 +1,128 @@
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-bg-canvas: #f7f7f8;
+  --color-bg-subtle: #efeff1;
+  --color-bg-elevated: #ffffff;
+  --color-bg-rail: #ececef;
+  --color-fg-primary: #1a1a1e;
+  --color-fg-secondary: #5c5c66;
+  --color-fg-muted: #8a8a96;
+  --color-bg-hover: color-mix(
+    in srgb,
+    var(--color-fg-primary) 6%,
+    var(--color-bg-elevated)
+  );
+  --color-bg-selected: color-mix(
+    in srgb,
+    var(--color-accent) 16%,
+    var(--color-bg-elevated)
+  );
+  --color-border-subtle: #d8d8de;
+  --color-border-strong: #b8b8c2;
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-fg: #ffffff;
+  --color-focus-ring: #2563eb;
+  --color-danger-border: #dc2626;
+  --color-warning-border: #d97706;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Canvas sits below chrome; elevated/rail lift with stronger borders. */
+  --color-bg-canvas: #0e0e10;
+  --color-bg-subtle: #16161a;
+  --color-bg-elevated: #26262e;
+  --color-bg-rail: #121216;
+  --color-fg-primary: #f3f3f5;
+  --color-fg-secondary: #b4b4be;
+  --color-fg-muted: #8a8a96;
+  --color-bg-hover: color-mix(
+    in srgb,
+    var(--color-fg-primary) 10%,
+    var(--color-bg-elevated)
+  );
+  --color-bg-selected: color-mix(
+    in srgb,
+    var(--color-accent) 22%,
+    var(--color-bg-elevated)
+  );
+  --color-border-subtle: #3e3e48;
+  --color-border-strong: #565662;
+  --color-accent: #3b82f6;
+  --color-accent-hover: #60a5fa;
+  --color-accent-fg: #0b1220;
+  --color-focus-ring: #60a5fa;
+  --color-danger-border: #f87171;
+  --color-warning-border: #fbbf24;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --color-bg-canvas: #0e0e10;
+    --color-bg-subtle: #16161a;
+    --color-bg-elevated: #26262e;
+    --color-bg-rail: #121216;
+    --color-fg-primary: #f3f3f5;
+    --color-fg-secondary: #b4b4be;
+    --color-fg-muted: #8a8a96;
+    --color-bg-hover: color-mix(
+      in srgb,
+      var(--color-fg-primary) 10%,
+      var(--color-bg-elevated)
+    );
+    --color-bg-selected: color-mix(
+      in srgb,
+      var(--color-accent) 22%,
+      var(--color-bg-elevated)
+    );
+    --color-border-subtle: #3e3e48;
+    --color-border-strong: #565662;
+    --color-accent: #3b82f6;
+    --color-accent-hover: #60a5fa;
+    --color-accent-fg: #0b1220;
+    --color-focus-ring: #60a5fa;
+    --color-danger-border: #f87171;
+    --color-warning-border: #fbbf24;
+  }
+}
+
+/* Dialogs and secondary panels share the active theme with the shell. */
+:root {
+  --color-bg: var(--color-bg-canvas);
+  --color-bg-primary: var(--color-bg-canvas);
+  --color-bg-active: var(--color-bg-selected);
+  --color-bg-muted: var(--color-bg-subtle);
+  --color-surface: var(--color-bg-elevated);
+  --color-surface-muted: var(--color-bg-subtle);
+  --color-surface-raised: var(--color-bg-elevated);
+  --color-text: var(--color-fg-primary);
+  --color-text-muted: var(--color-fg-secondary);
+  --color-muted: var(--color-fg-secondary);
+  --color-focus: var(--color-focus-ring);
+  --color-border: var(--color-border-subtle);
+  --color-accent-subtle: var(--color-bg-selected);
+  --color-fg-link: var(--color-accent-hover);
+  --color-border-warning: var(--color-warning-border);
+  --color-bg-warning-subtle: color-mix(
+    in srgb,
+    var(--color-warning-border) 10%,
+    var(--color-bg-elevated)
+  );
+  --color-fg-warning: color-mix(
+    in srgb,
+    var(--color-warning-border) 55%,
+    var(--color-fg-primary)
+  );
+  --color-danger: color-mix(
+    in srgb,
+    var(--color-danger-border) 75%,
+    var(--color-fg-primary)
+  );
+  --color-fg-danger: var(--color-danger);
+}

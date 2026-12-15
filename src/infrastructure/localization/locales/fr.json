@@ -1,0 +1,1209 @@
+{
+  "shell": {
+    "activityRail": {
+      "label": "Activité",
+      "explorer": "Explorateur",
+      "search": "Rechercher",
+      "settings": "Paramètres",
+      "aboutMe": "À propos de moi"
+    },
+    "sidebar": {
+      "title": "Explorateur",
+      "empty": "Aucun espace de travail ouvert.",
+      "recent": "Fichiers récents",
+      "roots": "Dossiers racines",
+      "rootsEmpty": "Aucun dossier ajouté.",
+      "addFolder": "Ajouter un dossier",
+      "removeRoot": "Retirer {{name}}",
+      "removeRootAction": "Retirer",
+      "moveRootUp": "Monter {{name}}",
+      "moveRootDown": "Descendre {{name}}",
+      "rootUnavailable": "Indisponible",
+      "resize": "Redimensionner la barre latérale",
+      "autoSize": "Adapter les sections au contenu",
+      "resizeSection": "Redimensionner la section {{name}}",
+      "resizeHint": "Faites glisser la séparation ou utilisez les flèches haut et bas (avec Maj pour aller plus vite), Début ou Fin. Pour ajuster toutes les sections au contenu, double-cliquez ou appuyez sur Entrée.",
+      "fileActions": "Actions sur les fichiers",
+      "hide": "Masquer la barre latérale",
+      "show": "Afficher la barre latérale"
+    },
+    "fileTree": {
+      "title": "Fichiers",
+      "label": "Arborescence de l’espace de travail",
+      "filter": "Filtrer les fichiers",
+      "filterPlaceholder": "Filtrer par nom…",
+      "empty": "Aucun fichier à afficher.",
+      "loading": "Chargement…",
+      "error": "Impossible de charger le dossier",
+      "loadMore": "Afficher la suite…",
+      "rootLabel": "Dossier racine {{name}}",
+      "folderLabel": "Dossier {{name}}",
+      "fileLabel": "Fichier {{name}}",
+      "contextMenu": "Actions sur les fichiers",
+      "newFile": "Nouveau fichier",
+      "newFolder": "Nouveau dossier",
+      "revealInFileManager": "Afficher dans le gestionnaire de fichiers",
+      "rename": "Renommer",
+      "move": "Déplacer…",
+      "duplicate": "Dupliquer",
+      "trash": "Mettre à la corbeille",
+      "movePrompt": "Choisir le dossier de destination",
+      "trashConfirmTitle": "Mettre à la corbeille ?",
+      "trashConfirmMessage": "Mettre « {{name}} » à la corbeille ?",
+      "trashConfirmAction": "Mettre à la corbeille",
+      "trashConfirmCancel": "Annuler",
+      "renamePrompt": "Nouveau nom",
+      "renameConfirm": "Renommer",
+      "linkedFile": "Lien vers le fichier {{name}}",
+      "linkedFolder": "Lien vers le dossier {{name}}. Ouvrez le dossier d’origine pour le parcourir."
+    },
+    "outline": {
+      "title": "Plan",
+      "label": "Plan du document",
+      "empty": "Ce document ne contient aucun titre.",
+      "noDocument": "Ouvrez un document pour voir son plan."
+    },
+    "diagnostics": {
+      "title": "Diagnostics",
+      "label": "Diagnostic des liens",
+      "sourceLabel": "Diagnostic du texte source",
+      "problemsLabel": "Problèmes",
+      "expand": "Ouvrir dans un volet flottant",
+      "collapse": "Ancrer dans la barre latérale",
+      "expandAria": "Afficher les diagnostics dans un volet flottant",
+      "collapseAria": "Fermer le panneau flottant",
+      "empty": "Aucun problème.",
+      "noDocument": "Ouvrez un document pour voir les problèmes.",
+      "scanning": "Vérification en cours…",
+      "paused": "La vérification est suspendue pour les documents volumineux.",
+      "scanNow": "Vérifier maintenant",
+      "error": "Échec du diagnostic.",
+      "previewError": "Erreur d’affichage de l’aperçu",
+      "line": "L. {{line}}",
+      "severityError": "Erreur",
+      "severityWarning": "Avertissement",
+      "severityInfo": "Info",
+      "apply": "Appliquer",
+      "applyAria": "Appliquer la correction « {{title}} »",
+      "applyFailed": "Impossible d’appliquer cette correction. Le texte a peut-être changé.",
+      "rowAria": "{{severity}}. {{kind}}. {{detail}}. Ligne {{line}}",
+      "kindMissing": "Cible introuvable",
+      "kindOutsideScope": "Hors périmètre",
+      "kindCaseMismatch": "Casse incorrecte",
+      "kindUnresolvedAnchor": "Ancre introuvable",
+      "kindInvalidEncoding": "Encodage incorrect",
+      "kindMissingReference": "Référence manquante",
+      "kindMissingImageRef": "Référence d’image manquante",
+      "kindLinkMissingParen": "Lien sans )",
+      "kindLinkMissingBracket": "Lien sans ]",
+      "kindImageMissingParen": "Image sans )",
+      "kindImageMissingBracket": "Image sans ]",
+      "kindUnterminatedTitle": "Titre non fermé",
+      "kindInvalidAutolink": "Lien automatique non valide",
+      "kindBlockedScheme": "Protocole bloqué",
+      "kindUnsafeUrl": "URL dangereuse",
+      "kindSuspiciousRemote": "Ressource distante suspecte",
+      "kindUnclosedFence": "Bloc de code non fermé",
+      "kindUnclosedComment": "Commentaire non fermé",
+      "kindUnclosedMath": "Formule non fermée",
+      "kindHeadingJump": "Saut de niveau de titre",
+      "kindDuplicateHeading": "Titre en double",
+      "kindTrailingWhitespace": "Espaces en fin de ligne",
+      "kindListIndent": "Retrait de liste",
+      "kindListNumbering": "Numérotation de liste",
+      "kindUnmatchedBold": "Marque de gras isolée",
+      "kindUnmatchedItalic": "Marque d’italique isolée",
+      "kindUnclosedInlineCode": "Code en ligne non fermé",
+      "kindEmptyHeading": "Titre vide",
+      "kindMismatchedHtmlTag": "Balise HTML mal appariée",
+      "kindStructureOther": "Structure",
+      "kindOther": "Problème de lien",
+      "kindEmphasis": "Marques d’emphase non appariées",
+      "kindTableDelimiter": "Séparateur de tableau incorrect",
+      "kindTableColumns": "Nombre de colonnes variable",
+      "kindQuote": "Citation interrompue",
+      "kindDetails": "Section dépliable non fermée",
+      "kindFootnote": "Note de bas de page manquante",
+      "kindDuplicateDefinition": "Définition en double",
+      "kindHeadingSpace": "Espace manquant dans le titre",
+      "unchecked": "Liens locaux non vérifiés ({{count}})",
+      "fix": {
+        "scope": "Pour vérifier les liens, ajoutez le dossier contenant les fichiers auxquels ils renvoient.",
+        "missing": "Vérifiez le nom du fichier et son chemin relatif ou restaurez le fichier manquant.",
+        "case": "Respectez les majuscules et minuscules du nom du fichier sur le disque.",
+        "anchor": "Utilisez l’ancre d’un titre existant.",
+        "encoding": "Ajoutez deux chiffres hexadécimaux après chaque signe de pourcentage.",
+        "reference": "Ajoutez la définition de la référence ou corrigez son libellé.",
+        "paren": "Insérez une parenthèse fermante.",
+        "bracket": "Insérez un crochet fermant.",
+        "title": "Fermez les guillemets autour du titre du lien.",
+        "autolink": "Remplacez les espaces de l’URL par %20.",
+        "unsafe": "Supprimez le lien ou utilisez une adresse HTTPS fiable.",
+        "remote": "Remplacez l’adresse en .invalid par une URL réelle.",
+        "fence": "Fermer le bloc de code",
+        "block": "Fermez le bloc à la fin du document.",
+        "heading": "Utilisez le niveau de titre suivant.",
+        "duplicate": "Donnez un nom unique à ce titre.",
+        "whitespace": "Supprimez les espaces superflus en conservant les sauts de ligne.",
+        "indent": "Alignez l’élément de la liste imbriquée.",
+        "number": "Poursuivez la numérotation dans l’ordre.",
+        "space": "Ajoutez un espace après les marques de titre.",
+        "inline": "Fermez les marques de mise en forme en fin de ligne.",
+        "emphasis": "Faites correspondre les marques des deux côtés du texte. Pour les afficher telles quelles, faites-les précéder d’une barre oblique inverse.",
+        "code": "Faites correspondre les accents graves de part et d’autre du code.",
+        "separator": "Ajoutez un séparateur tel que | --- | --- | sous l’en-tête.",
+        "columns": "Utilisez le même nombre de cellules que dans la ligne d’en-tête.",
+        "quote": "Commencez la ligne par > pour poursuivre la citation.",
+        "html": "Fermez les balises dans l’ordre inverse de leur ouverture.",
+        "footnote": "Ajoutez une définition de note de bas de page portant le même libellé.",
+        "definition": "Renommez la définition en double ou supprimez-la.",
+        "empty": "Saisissez un titre ou supprimez ses marques."
+      }
+    },
+    "search": {
+      "title": "Rechercher",
+      "label": "Rechercher dans l’espace de travail",
+      "query": "Texte à rechercher",
+      "queryPlaceholder": "Rechercher dans l’espace de travail…",
+      "options": "Options de recherche",
+      "caseSensitive": "Respecter la casse",
+      "wholeWord": "Mot entier",
+      "regex": "Expression régulière",
+      "glob": "Motif de nom de fichier",
+      "globPlaceholder": "*.md",
+      "cancel": "Annuler",
+      "loading": "Recherche en cours…",
+      "error": "Échec de la recherche.",
+      "noResults": "Aucun résultat.",
+      "prompt": "Saisissez du texte pour le rechercher dans tous les fichiers de l’espace de travail.",
+      "results": "Résultats de recherche",
+      "resultCount": "Résultats : {{count}}",
+      "truncated": "Seuls les {{limit}} premiers résultats sont affichés.",
+      "line": "Ligne {{line}}"
+    },
+    "quickOpen": {
+      "title": "Ouverture rapide",
+      "label": "Ouvrir rapidement un fichier",
+      "placeholder": "Saisissez un nom de fichier…",
+      "loading": "Indexation des fichiers de l’espace de travail…",
+      "error": "Impossible d’indexer les fichiers de l’espace de travail.",
+      "noResults": "Aucun fichier correspondant.",
+      "truncated": "La liste des fichiers est incomplète.",
+      "results": "Résultats de l’ouverture rapide",
+      "close": "Fermer l’ouverture rapide"
+    },
+    "commandPalette": {
+      "title": "Palette de commandes",
+      "label": "Exécuter une commande",
+      "placeholder": "Saisissez une commande…",
+      "noResults": "Aucune commande correspondante.",
+      "results": "Commandes trouvées",
+      "close": "Fermer la palette de commandes",
+      "categories": {
+        "file": "Fichier",
+        "edit": "Édition",
+        "view": "Affichage",
+        "navigate": "Navigation",
+        "format": "Mise en forme",
+        "search": "Recherche",
+        "window": "Fenêtre",
+        "help": "Aide",
+        "app": "Application"
+      }
+    },
+    "tabs": {
+      "label": "Onglets des documents",
+      "placeholder": "Aucun document ouvert",
+      "close": "Fermer {{name}}",
+      "conflict": "{{name}} — conflit",
+      "missing": "{{name}} — introuvable"
+    },
+    "toolbar": {
+      "title": "Barre d’outils",
+      "new": "Nouveau",
+      "open": "Ouvrir",
+      "save": "Enregistrer",
+      "formatting": "Mise en forme",
+      "history": "Historique",
+      "insertAlert": "Insérer une alerte",
+      "formatGroup": {
+        "emphasis": "Emphase",
+        "headings": "Titres",
+        "lists": "Listes",
+        "insert": "Insérer",
+        "blocks": "Blocs",
+        "suite": "Autres"
+      },
+      "showUnsavedChanges": "Afficher les modifications non enregistrées",
+      "bold": "Gras",
+      "italic": "Italique",
+      "code": "Code en ligne",
+      "h1": "Titre 1",
+      "h2": "Titre 2",
+      "list": "Liste à puces",
+      "link": "Lien"
+    },
+    "content": {
+      "emptyTitle": "Bienvenue dans Markdown Workspace",
+      "emptyDescription": "Ouvrez un fichier ou un dossier pour commencer.",
+      "loading": "Chargement des documents…",
+      "readOnly": "Ce fichier est en lecture seule. Choisissez « Enregistrer sous » pour créer une copie modifiable."
+    },
+    "statusBar": {
+      "label": "État",
+      "ready": "Prêt",
+      "saved": "Enregistré",
+      "dirty": "Modifié",
+      "readOnly": "Lecture seule",
+      "conflict": "Conflit",
+      "missing": "Introuvable",
+      "lineCol": "L. {{line}}, col. {{col}}",
+      "counts": "Mots : {{words}}, caractères : {{chars}}",
+      "countsWithSelection": "Mots : {{words}}, caractères : {{chars}}, sélection : {{selection}}",
+      "encoding": "{{encoding}} · {{newline}}",
+      "theme": "Thème : {{theme}}",
+      "problems": "Problèmes : {{count}}",
+      "paneBoth": "Deux volets",
+      "paneEditor": "Source",
+      "panePreview": "Aperçu",
+      "largeFile": "Fichier volumineux",
+      "previewError": "Erreur d’aperçu",
+      "recoveryPending": "Récupération en attente",
+      "recoveryProtected": "Récupération possible",
+      "recoveryUnavailable": "Récupération indisponible",
+      "unsavedHighlightTruncated": "Marqueurs des modifications non enregistrées tronqués"
+    },
+    "closePrompt": {
+      "title": "Enregistrer les modifications ?",
+      "unsaved": "Ce document contient des modifications non enregistrées.",
+      "conflict": "Ce document présente un conflit non résolu.",
+      "save": "Enregistrer",
+      "review": "Examiner le conflit",
+      "discard": "Ne pas enregistrer",
+      "cancel": "Annuler"
+    }
+  },
+  "help": {
+    "hub": {
+      "title": "Aide",
+      "close": "Fermer l’aide",
+      "navLabel": "Rubriques d’aide",
+      "sections": {
+        "home": "Rubriques",
+        "shortcuts": "Raccourcis"
+      },
+      "topics": {
+        "gettingStarted": "Premiers pas",
+        "gettingStartedDesc": "Ouvrez un fichier, disposez les volets, enregistrez votre travail, ouvrez un dossier et gérez les modifications externes.",
+        "shortcuts": "Raccourcis clavier",
+        "shortcutsDesc": "Recherchez les commandes et leurs raccourcis pour votre système.",
+        "privacy": "Confidentialité",
+        "privacyDesc": "Découvrez comment vos données restent sur votre appareil.",
+        "dataSafety": "Sécurité et récupération des données",
+        "dataSafetyDesc": "Enregistrement atomique, gestion des conflits et récupération après un arrêt accidentel."
+      },
+      "shortcutSearch": "Rechercher un raccourci",
+      "shortcutSearchPlaceholder": "Filtrer par nom ou par touche…",
+      "shortcutNoResults": "Aucun raccourci correspondant.",
+      "shortcutCount": "Raccourcis : {{count}}"
+    },
+    "onboarding": {
+      "title": "Bienvenue dans Markdown Workspace",
+      "dismiss": "Fermer",
+      "skip": "Passer",
+      "back": "Précédent",
+      "next": "Suivant",
+      "done": "Commencer",
+      "stepOf": "Étape {{current}} sur {{total}}",
+      "steps": {
+        "openFile": {
+          "title": "Ouvrir un fichier Markdown",
+          "body": "Choisissez Fichier → Ouvrir ou cliquez sur Ouvrir dans la barre d’outils pour charger un fichier .md. Vous pouvez modifier le texte directement dans l’aperçu. Pour voir le balisage Markdown, ouvrez le volet Source."
+        },
+        "switchModes": {
+          "title": "Choisir la disposition des volets",
+          "body": "Choisissez Aperçu seul, Deux volets ou Source seule (⌘1 / ⌘2 / ⌘3). Rédigez dans l’aperçu et consultez le balisage Markdown dans le volet Source."
+        },
+        "save": {
+          "title": "Enregistrer votre travail",
+          "body": "L’enregistrement est atomique. L’application vérifie l’empreinte du fichier pour éviter d’écraser des modifications imprévues sur le disque."
+        },
+        "openFolder": {
+          "title": "Ouvrir un dossier",
+          "body": "Ajoutez un dossier à l’espace de travail pour parcourir la documentation dans la barre latérale."
+        },
+        "externalChanges": {
+          "title": "Modifications externes",
+          "body": "Si un fichier change sur le disque, il peut être rechargé automatiquement. Si vous avez des modifications non enregistrées, elles sont conservées et l’application vous invite à résoudre le conflit."
+        }
+      }
+    }
+  },
+  "about": {
+    "title": "À propos",
+    "close": "Fermer",
+    "sections": {
+      "application": "Application"
+    },
+    "productName": "Markdown Workspace",
+    "loading": "Chargement des informations de compilation…",
+    "loadError": "Impossible de charger les informations de compilation.",
+    "desktopOnly": "La rubrique « À propos » est réservée à l’application de bureau.",
+    "unknown": "Inconnu",
+    "copyright": "© 2026 Aleksandr Safiullin.",
+    "thirdPartyStub": "Les mentions légales des tiers répertorient les composants libres utilisés par Markdown Workspace.",
+    "thirdPartyOpenFailed": "Impossible d’ouvrir les mentions légales des tiers.",
+    "author": {
+      "dialogTitle": "À propos de moi",
+      "profileLabel": "Profil d’Aleksandr Safiullin",
+      "contactTitle": "Restons en contact",
+      "invitation": "Une remarque, une idée ? Écrivez-moi, suivez mes projets ou dites-moi simplement bonjour.",
+      "appsTitle": "Mes applications pour iPhone",
+      "appStore": "App Store · iPhone",
+      "linksLabel": "Liens du profil de l’auteur",
+      "openFailed": "Impossible d’ouvrir le lien de l’auteur.",
+      "links": {
+        "github": "GitHub",
+        "linkedin": "LinkedIn",
+        "website": "Site web",
+        "travelTracker": "Travel & Residency Tracker",
+        "grindpay": "GrindPay: Salary & Expenses"
+      },
+      "bio": "J’ai créé Markdown Workspace. Je développe aussi des applications pour iPhone."
+    },
+    "copySuccess": "Informations de compilation copiées dans le presse-papiers.",
+    "copyFailed": "Impossible de copier les informations de compilation.",
+    "fields": {
+      "version": "Version",
+      "gitCommit": "Commit Git",
+      "buildTimeUtc": "Date de compilation (UTC)",
+      "targetTriple": "Cible",
+      "updateChannel": "Canal de mise à jour",
+      "updateStatus": "État des mises à jour"
+    },
+    "actions": {
+      "copyBuildInfo": "Copier les informations de compilation",
+      "openThirdPartyNotices": "Mentions légales des tiers…",
+      "openPrivacy": "Confidentialité et diagnostics…",
+      "checkUpdates": "Rechercher des mises à jour",
+      "installUpdate": "Installer et redémarrer",
+      "deferUpdate": "Plus tard"
+    },
+    "updater": {
+      "manualBeta": "Pour mettre à jour la version bêta, téléchargez et lancez le dernier programme d’installation.",
+      "availableTitle": "La version {version} est disponible",
+      "noNotes": "Aucune note de version.",
+      "status": {
+        "idle": "Aucune vérification pour le moment",
+        "checking": "Recherche de mises à jour…",
+        "upToDate": "Votre application est à jour.",
+        "available": "Mise à jour {version} disponible",
+        "installing": "Téléchargement et installation…",
+        "deferred": "Mise à jour reportée."
+      },
+      "errors": {
+        "disabled": "La recherche de mises à jour est désactivée dans Paramètres → Mises à jour.",
+        "browserOnly": "La recherche de mises à jour nécessite l’application de bureau.",
+        "offline": "Impossible de joindre le serveur de mise à jour. Vous êtes hors ligne.",
+        "network": "Une erreur réseau a interrompu la recherche de mises à jour.",
+        "signature": "La signature de la mise à jour n’a pas pu être vérifiée. La version installée reste inchangée.",
+        "malformed": "Le manifeste de la mise à jour est incorrect. La version installée reste inchangée.",
+        "platformMismatch": "Aucune mise à jour compatible avec ce système ou cette architecture.",
+        "dirtyBlocked": "Enregistrez ou abandonnez les modifications en cours avant d’installer la mise à jour.",
+        "cancelled": "Mise à jour annulée.",
+        "unknown": "Échec de la recherche de mises à jour."
+      }
+    }
+  },
+  "errors": {
+    "startupTitle": "Impossible de démarrer Markdown Workspace",
+    "startupDescription": "Le démarrage de l’application a échoué. Consultez les détails ci-dessous.",
+    "boundaryTitle": "Une erreur s’est produite",
+    "boundaryDescription": "L’interface a rencontré une erreur inattendue.",
+    "reload": "Recharger l’application",
+    "settingsQuarantined": "Les paramètres ont été réinitialisés, car leur fichier était incorrect.",
+    "workspaceDuplicateRoot": "Ce dossier figure déjà dans l’espace de travail.",
+    "workspaceNestedRoot": "Ce dossier contient un dossier racine existant ou en fait partie.",
+    "workspaceInvalidReorder": "Impossible de réorganiser les dossiers racines de l’espace de travail.",
+    "workspaceInvalidRootId": "L’identifiant du dossier racine est incorrect.",
+    "workspaceDuplicateRootId": "Cet identifiant de dossier racine existe déjà.",
+    "pathAlreadyExists": "Ce nom est déjà utilisé dans ce dossier.",
+    "crossRootMove": "Seuls les déplacements au sein d’un même dossier racine sont autorisés.",
+    "fileOperationFailed": "Impossible de terminer l’opération sur le fichier.",
+    "dialogDesktopOnly": "Les boîtes de dialogue de fichiers nécessitent l’application de bureau.",
+    "webOpenTooLarge": "Ce fichier dépasse la taille maximale de 32 Mo pour une ouverture dans le navigateur.",
+    "webDirectoryPickerUnsupported": "Ce navigateur ne peut pas ouvrir de dossiers. Essayez Chrome, Edge ou l’application de bureau.",
+    "permissionDenied": "Vous n’avez pas l’autorisation de modifier cet emplacement.",
+    "fileNotFound": "Fichier ou dossier introuvable.",
+    "invalidPath": "Le chemin est incorrect.",
+    "outsideAuthorizedScope": "Cet emplacement se trouve hors de l’espace de travail autorisé.",
+    "unknown": "Une erreur s’est produite.",
+    "readFailed": "Impossible de lire le fichier.",
+    "writeFailed": "Impossible d’écrire dans le fichier.",
+    "invalidSettings": "Les paramètres sont incorrects.",
+    "invalidArgument": "Les arguments de la requête sont incorrects.",
+    "watchFailed": "Échec de la surveillance du fichier.",
+    "diskChanged": "Le fichier a changé sur le disque.",
+    "recoveryUnavailable": "L’espace de stockage de récupération après incident est indisponible.",
+    "exportFailed": "Impossible de terminer l’exportation HTML.",
+    "unsupportedEncoding": "Ce fichier utilise un encodage non pris en charge ou contient des données UTF-8 incorrectes.",
+    "atomicReplaceFailed": "Impossible d’enregistrer le fichier en toute sécurité. Réessayez.",
+    "searchFailed": "Impossible de terminer la recherche."
+  },
+  "startupArgs": {
+    "openFailed": "Impossible d’ouvrir le fichier indiqué au démarrage.",
+    "pathMissing": "Chemin de démarrage introuvable.",
+    "unsupportedPath": "Le chemin de démarrage ne désigne ni un fichier Markdown ni un dossier.",
+    "handshakeFailed": "Impossible de recevoir les paramètres de lancement de l’application de bureau.",
+    "workspaceRestoreFailed": "Impossible de restaurer les dossiers de l’espace de travail. Les chemins indiqués au démarrage seront utilisés dans la mesure du possible."
+  },
+  "commands": {
+    "unavailable": "« {{label}} » n’est pas encore disponible.",
+    "fileNew": "Nouveau fichier",
+    "fileOpen": "Ouvrir…",
+    "fileOpenFolder": "Ouvrir un dossier…",
+    "fileSave": "Enregistrer",
+    "fileSaveAs": "Enregistrer sous…",
+    "fileSaveAll": "Tout enregistrer",
+    "fileExportHtml": "Exporter au format HTML…",
+    "filePrint": "Imprimer…",
+    "fileClose": "Fermer",
+    "fileReopenClosedTab": "Rouvrir l’onglet fermé",
+    "fileRevealInOs": "Afficher dans le gestionnaire de fichiers",
+    "saveAllSkippedConflicts": "Documents ignorés en raison d’un conflit : {{count}}.",
+    "reopenClosedTabMissing": "Ce fichier n’est plus disponible.",
+    "editUndo": "Annuler",
+    "editRedo": "Rétablir",
+    "editCut": "Couper",
+    "editCopy": "Copier",
+    "editPaste": "Coller",
+    "editFind": "Rechercher…",
+    "searchWorkspace": "Rechercher dans l’espace de travail",
+    "quickOpen": "Ouverture rapide",
+    "viewToggleSidebar": "Afficher ou masquer la barre latérale",
+    "viewSettings": "Paramètres",
+    "viewToggleEditor": "Afficher ou masquer le volet Source",
+    "viewTogglePreview": "Afficher ou masquer le volet Aperçu",
+    "viewToggleUnsavedHighlight": "Afficher les modifications non enregistrées",
+    "viewPanesPreviewOnly": "Aperçu seul",
+    "viewPanesBoth": "Deux volets",
+    "viewPanesEditorOnly": "Source seule",
+    "viewThemeLight": "Thème clair",
+    "viewThemeDark": "Thème sombre",
+    "viewThemeSystem": "Thème du système",
+    "editorToggleLineWrap": "Activer ou désactiver le retour à la ligne",
+    "editorToggleLineNumbers": "Numéros de ligne du code source",
+    "editorToggleActiveLineHighlight": "Activer ou désactiver le surlignage de la ligne active",
+    "navigateBack": "Précédent",
+    "navigateForward": "Suivant",
+    "formatBold": "Gras",
+    "formatItalic": "Italique",
+    "formatStrikethrough": "Barré",
+    "formatInlineCode": "Code en ligne",
+    "formatFencedCode": "Bloc de code",
+    "formatLink": "Insérer un lien",
+    "formatImage": "Insérer une image",
+    "formatBlockquote": "Citation",
+    "formatOrderedList": "Liste numérotée",
+    "formatUnorderedList": "Liste à puces",
+    "formatTaskList": "Liste de tâches",
+    "formatHeading1": "Titre 1",
+    "formatHeading2": "Titre 2",
+    "formatHeading3": "Titre 3",
+    "formatHorizontalRule": "Ligne horizontale",
+    "formatTable": "Insérer un tableau",
+    "formatInlineMath": "Formule en ligne",
+    "formatDisplayMath": "Formule en bloc",
+    "formatMermaidFence": "Diagramme Mermaid",
+    "formatFootnote": "Insérer une note de bas de page",
+    "formatHtmlDetails": "Insérer une section dépliable",
+    "formatSuperscript": "Exposant",
+    "formatSubscript": "Indice",
+    "formatAlertNote": "Insérer une note",
+    "formatAlertTip": "Insérer une astuce",
+    "formatAlertImportant": "Insérer une remarque importante",
+    "formatAlertWarning": "Insérer un avertissement",
+    "formatAlertCaution": "Insérer une mise en garde",
+    "windowMinimize": "Réduire",
+    "windowZoom": "Zoom",
+    "workRevealInTree": "Afficher dans l’arborescence",
+    "helpAbout": "À propos de Markdown Workspace",
+    "helpDocumentation": "Documentation",
+    "helpGettingStarted": "Premiers pas",
+    "commandPalette": "Palette de commandes",
+    "reasons": {
+      "noActiveDocument": "Aucun document actif",
+      "conflict": "Résolvez d’abord le conflit",
+      "readOnly": "Document en lecture seule",
+      "nothingBack": "Aucun emplacement précédent",
+      "nothingForward": "Aucun emplacement suivant",
+      "notAvailableYet": "Pas encore disponible",
+      "desktopShellRequired": "Disponible uniquement dans l’application de bureau",
+      "editorFocusRequired": "Placez le curseur dans une zone de rédaction",
+      "editorNotVisible": "Affichez le volet Source pour lancer la recherche",
+      "formatEditorNotVisible": "Ouvrez le volet Source pour mettre en forme ce document volumineux",
+      "lastPaneRequired": "Au moins un volet doit rester visible",
+      "nothingToSave": "Aucune modification à enregistrer",
+      "nothingToReopen": "Aucun onglet fermé à rouvrir",
+      "nothingToUndo": "Rien à annuler",
+      "nothingToRedo": "Rien à rétablir",
+      "noPathInWorkspace": "Le fichier actif ne se trouve dans aucun dossier de l’espace de travail"
+    },
+    "previewToggleLineNumbers": "Numéros de ligne de l’aperçu"
+  },
+  "navigate": {
+    "targetMissing": "Cet emplacement n’est plus disponible."
+  },
+  "files": {
+    "externalReloaded": "Fichier rechargé depuis le disque.",
+    "externalReloadFailed": "Impossible de recharger le fichier depuis le disque.",
+    "externalAckFailed": "Fichier rechargé. Le journal de surveillance n’a pas pu être mis à jour.",
+    "externalConflict": "Ce fichier a changé sur le disque. Vous avez des modifications non enregistrées.",
+    "externalReloadPrompt": "Ce fichier a changé sur le disque. Voulez-vous le recharger ou conserver la version actuelle ?",
+    "externalReloadAction": "Recharger",
+    "externalKeepAction": "Conserver la version actuelle",
+    "externalDeleted": "Ce fichier a été supprimé du disque. Son contenu est conservé comme document non enregistré.",
+    "externalMoved": "Ce fichier a été déplacé sur le disque. Le chemin de l’onglet a été mis à jour.",
+    "externalRecreateFailed": "Impossible de recréer le fichier sur le disque.",
+    "externalRecreateIsDirectory": "Un dossier existe déjà à cet emplacement. Impossible d’y recréer le fichier.",
+    "autosave": {
+      "failedNotification": "Échec de l’enregistrement automatique de « {{name}} ». Pour réactiver cette fonction, enregistrez le fichier manuellement ou désactivez puis réactivez l’enregistrement automatique.",
+      "diskChangedNotification": "« {{name}} » a changé sur le disque. L’enregistrement automatique est suspendu. Résolvez le conflit."
+    },
+    "missing": {
+      "banner": "Ce fichier est introuvable sur le disque. Son contenu est conservé comme document non enregistré.",
+      "recreate": "Recréer",
+      "saveAs": "Enregistrer sous…",
+      "close": "Fermer"
+    },
+    "conflict": {
+      "banner": "Ce fichier a changé sur le disque et vous avez des modifications non enregistrées. Résolvez le conflit avant d’enregistrer.",
+      "panelLabel": "Comparaison des versions en conflit",
+      "base": "Base",
+      "local": "Locale",
+      "disk": "Disque",
+      "pairLocalDisk": "Locale et disque",
+      "pairLocalBase": "Locale et base",
+      "pairDiskBase": "Disque et base",
+      "diskUpdated": "Version sur le disque mise à jour.",
+      "truncated": "Seules les 20 000 premières lignes sont affichées.",
+      "actionKeepLocal": "Garder la version locale",
+      "actionAcceptDisk": "Accepter la version du disque",
+      "actionSaveElsewhere": "Enregistrer ailleurs…",
+      "actionOpenMerge": "Ouvrir l’éditeur de fusion",
+      "confirmKeepLocalTitle": "Écraser le fichier sur le disque ?",
+      "confirmKeepLocalMessage": "Votre version locale remplacera le fichier sur le disque. La version sur le disque sera perdue.",
+      "confirmKeepLocalAction": "Écraser avec la version locale",
+      "confirmAcceptDiskTitle": "Abandonner les modifications locales ?",
+      "confirmAcceptDiskMessage": "La version du disque remplacera la version locale. Vos modifications locales seront perdues.",
+      "confirmAcceptDiskAction": "Accepter la version du disque",
+      "confirmSaveElsewhereTitle": "Enregistrer dans un autre fichier ?",
+      "confirmSaveElsewhereMessage": "Vos modifications locales seront enregistrées dans un autre fichier. Cet onglet affichera le nouveau fichier. L’original restera intact.",
+      "confirmSaveElsewhereAction": "Choisir un emplacement…",
+      "diskChangedBeforeCommit": "La version sur le disque a encore changé. Réexaminez le conflit avant de l’écraser.",
+      "overwriteFailed": "Impossible d’écraser le fichier sur le disque.",
+      "overwriteFailedDiskChanged": "Impossible d’écraser le fichier, car il a encore changé sur le disque.",
+      "saveElsewhereFailed": "Impossible d’enregistrer le fichier à l’emplacement choisi.",
+      "saveElsewhereSamePath": "Choisissez un autre chemin. Pour écraser le fichier d’origine, utilisez « Garder la version locale ».",
+      "mergeEditorLabel": "Éditeur de fusion",
+      "mergeBack": "Revenir à la comparaison",
+      "mergeApply": "Appliquer au document",
+      "mergeAutoSummary": "Les modifications sans chevauchement ont été fusionnées (zones concernées : {{regions}}).",
+      "mergeConflictsSummary": "Zones de conflit à résoudre : {{count}}.",
+      "mergeTooLarge": "Ce document est trop volumineux pour la fusion. Comparez les versions ou utilisez un outil externe.",
+      "mergeStale": "La version sur le disque a changé. La fusion a été recalculée.",
+      "mergeDiscardConfirm": "Abandonner les modifications de la fusion et revenir à la comparaison ?",
+      "mergeHunkStatus": "Conflit {{current}} sur {{total}}",
+      "mergeUseLocal": "Version locale",
+      "mergeUseDisk": "Version du disque",
+      "mergeUseBase": "Version de base",
+      "mergeUseBoth": "Les deux versions",
+      "mergeOutputLabel": "Résultat de la résolution"
+    },
+    "recovery": {
+      "unavailableBanner": "Vos modifications ne sont pas protégées en cas d’arrêt accidentel. Vous pouvez toujours les enregistrer manuellement.",
+      "unavailableNotification": "Échec du stockage des copies de récupération. Vous pouvez toujours enregistrer vos fichiers manuellement.",
+      "startup": {
+        "title": "Récupérer les documents non enregistrés ({{count}})",
+        "lead": "Ces copies proviennent d’une session précédente. Pour continuer, restaurez, enregistrez ou supprimez chacune d’elles.",
+        "empty": "Toutes les copies ont été traitées. Continuez pour ouvrir votre espace de travail.",
+        "untitled": "Sans titre",
+        "generation": {
+          "current": "Actuelle",
+          "previous": "Précédente"
+        },
+        "restore": "Restaurer",
+        "saveAs": "Enregistrer sous…",
+        "discard": "Supprimer",
+        "continue": "Continuer",
+        "discardConfirmTitle": "Supprimer définitivement le travail récupéré ?",
+        "discardConfirmMessage": "Cette copie sera supprimée sans possibilité de récupération.",
+        "discardConfirmAction": "Supprimer définitivement",
+        "corrupt": "Cette copie est endommagée ou indisponible. Vous pouvez la supprimer.",
+        "readFailed": "Impossible de lire cette copie.",
+        "restoreFailed": "Impossible de restaurer cette copie. Elle est conservée pour une nouvelle tentative.",
+        "saveAsFailed": "Impossible d’enregistrer cette copie sur le disque.",
+        "deleteFailed": "Impossible de supprimer cette copie.",
+        "pathUnavailable": "Le chemin d’origine est indisponible. Le document a été restauré sous le nom « Sans titre »."
+      }
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "theme": {
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "search": {
+      "label": "Rechercher dans les paramètres",
+      "placeholder": "Filtrer les paramètres…",
+      "noResults": "Aucun paramètre correspondant."
+    },
+    "categories": {
+      "label": "Catégories de paramètres",
+      "general": "Général",
+      "appearance": "Apparence",
+      "editor": "Éditeur",
+      "preview": "Aperçu",
+      "files": "Fichiers et récupération",
+      "privacy": "Confidentialité",
+      "updates": "Mises à jour",
+      "advanced": "Avancé"
+    },
+    "groups": {
+      "language": "Langue",
+      "languageHelper": "Choisissez la langue de l’interface ou utilisez celle du système.",
+      "appearance": "Thème et animations",
+      "appearanceHelper": "Personnalisez l’apparence de l’application et de l’aperçu.",
+      "editor": "Éditeur",
+      "editorHelper": "Réglages par défaut de l’éditeur Markdown.",
+      "preview": "Aperçu",
+      "previewHelper": "Affichage du contenu local dans l’aperçu Markdown.",
+      "externalChanges": "Modifications externes",
+      "externalChangesHelper": "Comportement lorsqu’un fichier change sur le disque.",
+      "imageAssets": "Images",
+      "imageAssetsHelper": "Emplacement des images collées ou déposées, par rapport au document ouvert.",
+      "autosave": "Enregistrement automatique",
+      "autosaveHelper": "Enregistrez le fichier d’origine après une période d’inactivité.",
+      "recovery": "Récupération",
+      "recoveryHelper": "Les copies de récupération sont conservées séparément des paramètres.",
+      "privacy": "Confidentialité et aide",
+      "privacyHelper": "Stockage local par défaut et aide sur la confidentialité.",
+      "updates": "Mises à jour de l’application",
+      "updatesHelper": "Recherche facultative de versions signées.",
+      "advanced": "Avancé",
+      "advancedHelper": "Options expérimentales ou destinées aux utilisateurs avertis."
+    },
+    "fields": {
+      "locale": {
+        "label": "Langue",
+        "description": "Seule la langue de l’interface change. Le contenu des documents reste intact. Par défaut, l’application utilise la langue du système si elle est disponible, sinon l’anglais."
+      },
+      "appTheme": {
+        "label": "Thème de l’application",
+        "description": "Choisissez un thème clair ou sombre pour l’interface. Par défaut, elle suit le système. Le thème de l’aperçu se règle séparément."
+      },
+      "previewTheme": {
+        "label": "Thème de l’aperçu",
+        "description": "Le thème Lecture s’applique par défaut à l’aperçu Markdown. Le thème Technique est plus compact. Ce réglage est indépendant du thème de l’application."
+      },
+      "reducedMotion": {
+        "label": "Réduire les animations",
+        "description": "Limite les animations non essentielles. Par défaut, l’application suit le réglage du système."
+      },
+      "paneOrder": {
+        "label": "Ordre des volets",
+        "description": "Ordre des volets dans le sens de lecture quand les deux sont visibles. Par défaut, l’éditeur précède l’aperçu."
+      },
+      "fontFamily": {
+        "label": "Police",
+        "description": "Police à chasse fixe de l’éditeur Markdown. Par défaut, il utilise celle du système. La police de l’aperçu se règle séparément."
+      },
+      "fontSizePx": {
+        "label": "Taille de police (px)",
+        "description": "Taille du texte de l’éditeur, fixée à 14 px par défaut. La taille de l’aperçu reste inchangée."
+      },
+      "lineWrapping": {
+        "label": "Retour à la ligne automatique",
+        "description": "Répartit les longues lignes sur plusieurs lignes d’affichage dans l’éditeur. Activé par défaut. Un réglage distinct permet de l’imposer aux fichiers volumineux."
+      },
+      "lineNumbers": {
+        "label": "Numéros de ligne",
+        "description": "Affiche les numéros de ligne en marge de l’éditeur. Activé par défaut. Ils peuvent être masqués pour les fichiers volumineux."
+      },
+      "tabSize": {
+        "label": "Largeur de tabulation",
+        "description": "Nombre de colonnes par tabulation (2, 4 ou 8), fixé à 2 par défaut. Détermine aussi la largeur des retraits en espaces."
+      },
+      "indentWithTabs": {
+        "label": "Indenter avec des tabulations",
+        "description": "Utilise des tabulations pour les retraits. Par défaut, l’éditeur insère des espaces. La largeur de tabulation s’applique dans les deux cas."
+      },
+      "highlightActiveLine": {
+        "label": "Surligner la ligne active",
+        "description": "Met en évidence la ligne du curseur. Activé par défaut. Le surlignage peut être désactivé pour les fichiers volumineux."
+      },
+      "largeFileOverrides": {
+        "label": "Fichiers volumineux",
+        "description": "Ces réglages s’appliquent au-delà de 100 000 caractères. Par défaut, les numéros de ligne sont masqués, la ligne active n’est plus surlignée et le retour à la ligne est imposé."
+      },
+      "lfoDisableLineNumbers": {
+        "label": "Masquer les numéros de ligne des fichiers volumineux",
+        "description": "Masque les numéros de ligne de l’éditeur uniquement au-delà de 100 000 caractères. Activé par défaut. Le réglage habituel reste inchangé."
+      },
+      "lfoDisableActiveLine": {
+        "label": "Ne pas surligner la ligne active des fichiers volumineux",
+        "description": "Désactive le surlignage de la ligne active uniquement au-delà de 100 000 caractères. Activé par défaut."
+      },
+      "lfoForceWrap": {
+        "label": "Forcer le retour à la ligne des fichiers volumineux",
+        "description": "Impose le retour à la ligne dans l’éditeur uniquement au-delà de 100 000 caractères. Activé par défaut."
+      },
+      "remoteImagePolicy": {
+        "label": "Images distantes",
+        "description": "Par défaut, « Demander » vous propose de débloquer une image ou toutes les images distantes du document pour la session. « Bloquer » interdit le déblocage. « Autoriser » charge les images distantes en HTTPS. Le fichier Markdown reste intact."
+      },
+      "syncScroll": {
+        "label": "Synchroniser le défilement de l’éditeur et de l’aperçu",
+        "description": "Aligne les positions de défilement des deux volets. Activé par défaut. Le contenu reste intact."
+      },
+      "showFrontMatter": {
+        "label": "Afficher les métadonnées dans l’aperçu",
+        "description": "Désactivez cette option pour masquer le YAML entre les délimiteurs --- et éviter son interprétation en Markdown. Il n’y a pas de volet YAML ou TOML distinct. Activé par défaut. Le fichier reste intact."
+      },
+      "previewLineNumbers": {
+        "label": "Afficher les numéros de ligne dans l’aperçu",
+        "description": "Désactivé par défaut. Cette option agit uniquement sur la marge de l’aperçu. Les numéros de ligne de l’éditeur restent inchangés."
+      },
+      "previewFontSizePx": {
+        "label": "Taille de police de l’aperçu (px)",
+        "description": "Taille du texte courant de l’aperçu Markdown, fixée à 16 px par défaut. L’éditeur reste inchangé."
+      },
+      "previewFontFamily": {
+        "label": "Police de l’aperçu",
+        "description": "Police du texte courant de l’aperçu. Par défaut, l’application utilise la police sans empattement du système. Les blocs de code restent en chasse fixe."
+      },
+      "cleanExternalChange": {
+        "label": "Fichiers sans modifications locales",
+        "description": "Quand un fichier change sur le disque, le recharger automatiquement (par défaut) ou demander confirmation. Les modifications locales sont toujours conservées."
+      },
+      "autosaveOriginal": {
+        "label": "Enregistrement automatique dans le fichier d’origine",
+        "description": "Désactivé par défaut. Après une période d’inactivité, enregistre les modifications si le fichier a déjà été enregistré, reste modifiable et ne présente aucun conflit. Les documents sans titre sont exclus."
+      },
+      "autosaveIdleMs": {
+        "label": "Délai d’enregistrement automatique (ms)",
+        "description": "Durée d’inactivité avant l’enregistrement automatique d’un fichier admissible. Le délai par défaut est de 30 000 ms (30 secondes). Sans effet si la fonction est désactivée."
+      },
+      "preserveLineEndings": {
+        "label": "Conserver les fins de ligne",
+        "description": "Conserve les fins de ligne d’origine de chaque fichier (LF ou CRLF) lors de l’enregistrement. Activé par défaut."
+      },
+      "imageAssetsRelativeDir": {
+        "label": "Dossier des images (relatif au document)",
+        "description": "Les images collées ou déposées sont stockées dans un dossier à côté du document pour conserver des liens relatifs. Le dossier par défaut, assets, est rétabli si le chemin est incorrect (absolu, .., etc.)."
+      },
+      "recoveryEnabled": {
+        "label": "Copies de récupération",
+        "description": "Conserve localement des copies des modifications non enregistrées en cas d’arrêt accidentel. Ces copies sont distinctes des paramètres et de la session. Activé par défaut."
+      },
+      "recoveryIdleMs": {
+        "label": "Délai de récupération (ms)",
+        "description": "Durée d’inactivité avant la création d’une copie des modifications non enregistrées. Le délai par défaut est de 2 000 ms. Sans effet si la récupération est désactivée."
+      },
+      "recoveryRetentionDays": {
+        "label": "Durée de conservation des copies (jours)",
+        "description": "Supprime les copies de récupération au-delà de ce délai, fixé à 14 jours par défaut. Les paramètres et les documents ouverts restent inchangés."
+      },
+      "automaticChecks": {
+        "label": "Rechercher automatiquement les mises à jour",
+        "description": "Recherche les versions signées lorsque vous êtes en ligne. Désactivé par défaut pour éviter les requêtes en arrière-plan. La recherche manuelle reste disponible dans À propos → Rechercher des mises à jour."
+      },
+      "updateChannel": {
+        "label": "Canal de mise à jour",
+        "description": "Seul le canal stable est disponible."
+      },
+      "customCss": {
+        "label": "CSS personnalisé de l’aperçu",
+        "description": "CSS local appliqué uniquement à l’aperçu Markdown. Les importations distantes, url() et les instructions exécutables sont bloquées. Taille maximale de 64 Kio."
+      }
+    },
+    "customCss": {
+      "disabledNotice": "Le CSS personnalisé a été désactivé, car il est incorrect ou dangereux. Corrigez les règles ou cliquez sur « Réinitialiser la section ».",
+      "errors": {
+        "oversize": "Le CSS personnalisé dépasse la limite de 64 Kio.",
+        "import": "La règle @import est interdite.",
+        "url": "Les fonctions de ressources distantes (url(), image-set(), src()) sont interdites dans le CSS personnalisé de l’aperçu.",
+        "expression": "La fonction CSS expression() est interdite.",
+        "behavior": "La propriété CSS behavior est interdite.",
+        "mozBinding": "La propriété -moz-binding est interdite.",
+        "javascript": "Le protocole javascript: est interdit dans le CSS personnalisé.",
+        "globalSelector": "Les sélecteurs html, body, :root et * sont interdits, y compris dans :is() et :where()."
+      }
+    },
+    "options": {
+      "locale": {
+        "system": "Langue du système",
+        "en": "Anglais",
+        "ru": "Russe",
+        "ar": "Arabe",
+        "es": "Espagnol",
+        "fr": "Français",
+        "zh": "Chinois (simplifié)"
+      },
+      "previewTheme": {
+        "reading": "Lecture",
+        "technical": "Technique"
+      },
+      "reducedMotion": {
+        "system": "Système",
+        "on": "Activé",
+        "off": "Désactivé"
+      },
+      "paneOrder": {
+        "editorPreview": "Éditeur | Aperçu",
+        "previewEditor": "Aperçu | Éditeur"
+      },
+      "fontFamily": {
+        "systemMono": "Chasse fixe du système",
+        "platformMono": "Chasse fixe de la plateforme"
+      },
+      "previewFontFamily": {
+        "systemSans": "Sans empattement du système",
+        "serif": "Avec empattement",
+        "systemMono": "Chasse fixe du système"
+      },
+      "remoteImagePolicy": {
+        "block": "Bloquer",
+        "ask": "Demander",
+        "allow": "Autoriser"
+      },
+      "cleanExternalChange": {
+        "autoReload": "Recharger automatiquement",
+        "prompt": "Me demander"
+      },
+      "updateChannel": {
+        "stable": "Stable"
+      }
+    },
+    "files": {
+      "clearRecovery": {
+        "label": "Effacer les données de récupération",
+        "description": "Supprime définitivement les copies de récupération après confirmation. Les paramètres et les documents ouverts restent inchangés.",
+        "confirmTitle": "Effacer toutes les données de récupération ?",
+        "confirmMessage": "Toutes les copies de récupération seront supprimées définitivement. Les paramètres et les documents ouverts resteront inchangés.",
+        "confirmAction": "Effacer les données de récupération",
+        "success": "Données de récupération effacées."
+      }
+    },
+    "privacy": {
+      "helpPrivacy": "Politique de confidentialité",
+      "helpPrivacyDescription": "Ouvre la politique de confidentialité de l’application. Aucun paramètre ne change et aucune donnée n’est envoyée.",
+      "helpDataSafety": "Sécurité et récupération des données",
+      "helpDataSafetyDescription": "Ouvre l’article sur la sécurité et la récupération des données. Les paramètres et les données de récupération restent inchangés.",
+      "openLogs": {
+        "label": "Ouvrir le dossier des journaux",
+        "description": "Affiche le dossier local des journaux de diagnostic dans le gestionnaire de fichiers. Aucun fichier n’est transmis ou modifié.",
+        "success": "Dossier des journaux ouvert."
+      },
+      "clearLogs": {
+        "label": "Effacer les journaux",
+        "description": "Supprime après confirmation les journaux de diagnostic autorisés (app.jsonl et ses archives). Les paramètres, les données de récupération et les documents restent intacts.",
+        "confirmTitle": "Effacer les journaux de diagnostic ?",
+        "confirmMessage": "Les journaux autorisés (app.jsonl et ses archives) seront supprimés. Vos documents, paramètres et données de récupération resteront intacts.",
+        "confirmAction": "Effacer les journaux",
+        "success": "Journaux supprimés : {{count}}."
+      },
+      "diagnosticsExport": "Exporter les diagnostics…",
+      "diagnosticsExportDescription": "Crée une archive ZIP contenant des informations sur la compilation et le système, un résumé de la configuration sans données sensibles et, si vous le souhaitez, les journaux. Vous choisissez l’emplacement. Rien n’est envoyé. Les documents, les copies de récupération et les données de session sont exclus.",
+      "diagnosticsExportTitle": "Exporter les diagnostics",
+      "diagnosticsPreviewLoading": "Chargement de l’aperçu…",
+      "diagnosticsIncluded": "Inclus par défaut",
+      "diagnosticsExcluded": "Toujours exclus",
+      "diagnosticsLogFiles": "Fichiers journaux",
+      "diagnosticsIncludeLogs": "Inclure les journaux",
+      "diagnosticsExportConfirm": "Enregistrer l’archive…",
+      "diagnosticsCancel": "Annuler",
+      "diagnosticsExportSuccess": "Archive de diagnostic enregistrée.",
+      "diagnosticsExportFailed": "Impossible d’exporter les diagnostics.",
+      "diagnosticsDesktopOnly": "Les actions de diagnostic nécessitent l’application de bureau.",
+      "bundle": {
+        "optionalLogs": "logs/ (facultatif)",
+        "destination": "Destinations dans le dossier de données de l’application",
+        "contents": "Contenu des documents",
+        "queries": "Requêtes de recherche",
+        "snippets": "Résultats de recherche et extraits",
+        "paths": "Chemins personnels complets",
+        "css": "Code CSS personnalisé",
+        "buffers": "Tampons de session"
+      }
+    },
+    "reset": {
+      "section": "Réinitialiser la section",
+      "sectionDescription": "Rétablit les valeurs par défaut de cette section après confirmation. La session, les copies de récupération et les documents ouverts restent intacts.",
+      "all": "Réinitialiser tous les paramètres",
+      "allDescription": "Rétablit toutes les valeurs par défaut après confirmation. La session, les copies de récupération et les documents ouverts restent intacts.",
+      "sectionTitle": "Réinitialiser « {{section}} » ?",
+      "sectionMessage": "Cette section reprendra ses valeurs par défaut. Les autres paramètres, la session et les données de récupération resteront intacts.",
+      "allTitle": "Réinitialiser tous les paramètres ?",
+      "allMessage": "Tous les paramètres reprendront leurs valeurs par défaut. La session, les copies de récupération et les documents ouverts resteront intacts.",
+      "confirm": "Réinitialiser",
+      "cancel": "Annuler"
+    },
+    "quarantine": {
+      "banner": "Les paramètres enregistrés étaient incorrects. L’application utilise les valeurs par défaut. Réinitialisez tous les paramètres pour effacer cet avertissement.",
+      "resetAll": "Réinitialiser tous les paramètres",
+      "resetAllHelpLabel": "Réinitialiser tous les paramètres (bandeau d’avertissement)",
+      "resetAllDescription": "Les paramètres incorrects ont été remplacés par des valeurs sûres. La réinitialisation complète effacera cet avertissement après confirmation. La session et les données de récupération resteront intactes."
+    },
+    "validation": {
+      "rangeHint": "Valeur admise entre {{min}} et {{max}}.",
+      "clamped": "Valeur ajustée à {{value}} (entre {{min}} et {{max}}).",
+      "invalidNumber": "Saisissez un nombre valide."
+    },
+    "help": {
+      "close": "Fermer",
+      "loading": "Chargement…",
+      "loadError": "Impossible de charger cet article.",
+      "aboutField": "À propos de « {{label}} »",
+      "aboutThisSetting": "À propos de ce paramètre"
+    },
+    "errors": {
+      "saveFailed": "Impossible d’enregistrer les paramètres.",
+      "resetFailed": "Impossible de réinitialiser les paramètres.",
+      "clearRecoveryFailed": "Impossible d’effacer les données de récupération."
+    }
+  },
+  "editor": {
+    "label": "Source Markdown",
+    "imagePaste": {
+      "confirmTitle": "Insérer l’image collée ?",
+      "confirmMessage": "L’image sera copiée dans {{relativeDir}}/ à côté de ce document et un lien Markdown vers l’image sera inséré.",
+      "confirmInsert": "Insérer",
+      "confirmCancel": "Annuler",
+      "needsSavedDocument": "Enregistrez d’abord le document pour pouvoir stocker les images à côté de celui-ci.",
+      "unsupportedFormat": "Format d’image non pris en charge. Utilisez PNG, JPEG, GIF ou WebP.",
+      "tooLarge": "L’image dépasse la taille maximale de 16 Mio.",
+      "writeFailed": "Impossible d’enregistrer le fichier image.",
+      "rollbackFailed": "L’insertion a échoué et l’image enregistrée n’a pas pu être supprimée. Un fichier peut subsister dans le dossier des images.",
+      "onlyFirstImage": "Seule la première image a été insérée.",
+      "desktopOnly": "Le collage et le glisser-déposer d’images nécessitent l’application de bureau."
+    },
+    "search": {
+      "find": "Rechercher",
+      "replaceWith": "Remplacer par",
+      "next": "Suivant",
+      "previous": "Précédent",
+      "all": "Tout",
+      "matchCase": "Respecter la casse",
+      "regexp": "Expression régulière",
+      "wholeWord": "Mots entiers",
+      "replace": "Remplacer",
+      "replaceAll": "Tout remplacer",
+      "close": "Fermer",
+      "currentMatch": "Résultat actuel",
+      "onLine": "à la ligne",
+      "replacedOne": "Occurrence remplacée à la ligne $",
+      "replacedMany": "Remplacement de $ occurrences",
+      "goToLine": "Aller à la ligne",
+      "go": "Aller"
+    }
+  },
+  "documentFind": {
+    "title": "Rechercher dans le document",
+    "hint": "Saisissez le texte à rechercher",
+    "noResults": "Aucun résultat",
+    "count": "{{current}} / {{total}}",
+    "countLimited": "{{current}} / {{total}}+ ({{total}} premiers résultats)",
+    "matchCase": "Respecter la casse",
+    "previous": "Résultat précédent (Maj+Entrée)",
+    "next": "Résultat suivant (Entrée)",
+    "close": "Fermer la recherche (Échap)"
+  },
+  "preview": {
+    "title": "Aperçu",
+    "loading": "Préparation de l’aperçu…",
+    "error": "Impossible d’afficher l’aperçu.",
+    "paneVisibility": {
+      "label": "Visibilité des volets",
+      "editor": "Volet Source",
+      "preview": "Volet Aperçu",
+      "lastPaneRequired": "Au moins un volet doit rester visible"
+    },
+    "split": {
+      "resize": "Redimensionner les volets Source et Aperçu"
+    },
+    "code": {
+      "copy": "Copier",
+      "copied": "Copié",
+      "copyAria": "Copier le code dans le presse-papiers",
+      "copiedAria": "Code copié dans le presse-papiers"
+    },
+    "mermaid": {
+      "loading": "Préparation du diagramme…",
+      "error": "Impossible d’afficher le diagramme.",
+      "label": "Mermaid",
+      "copy": "Copier",
+      "copied": "Copié",
+      "copyAria": "Copier le diagramme sous forme d’image",
+      "copiedAria": "Diagramme copié dans le presse-papiers",
+      "save": "Enregistrer",
+      "saveAria": "Enregistrer le diagramme au format SVG",
+      "saveDialogTitle": "Enregistrer le diagramme",
+      "copyFailed": "Impossible de copier le diagramme.",
+      "saveFailed": "Impossible d’enregistrer le diagramme."
+    },
+    "media": {
+      "saveFailed": "Impossible d’enregistrer le média.",
+      "saveNotWired": "L’enregistrement des médias est indisponible dans cette version.",
+      "tooLarge": "Le média dépasse la taille maximale de 16 Mio.",
+      "invalidExtension": "Choisissez un fichier de destination dont l’extension correspond au format de l’image.",
+      "unsupportedFormat": "Format de média non pris en charge.",
+      "writeFailed": "Impossible d’écrire le fichier multimédia."
+    },
+    "svg": {
+      "invalid": "Impossible d’afficher le SVG.",
+      "blocked": "Le SVG a été bloqué pour des raisons de sécurité."
+    },
+    "alert": {
+      "note": "Note",
+      "tip": "Astuce",
+      "important": "Important",
+      "warning": "Avertissement",
+      "caution": "Mise en garde"
+    },
+    "link": {
+      "blocked": "Lien bloqué"
+    },
+    "image": {
+      "remoteBlocked": "Image distante bloquée par vos paramètres",
+      "unblockThis": "Débloquer cette image",
+      "unblockThisAria": "Débloquer cette image",
+      "unblockAll": "Débloquer toutes les images distantes du document",
+      "unblockAllAria": "Débloquer toutes les images distantes du document",
+      "missing": "Image indisponible",
+      "copy": "Copier",
+      "copied": "Copiée",
+      "copyAria": "Copier l’image",
+      "copiedAria": "Image copiée dans le presse-papiers",
+      "save": "Enregistrer",
+      "saveAria": "Enregistrer l’image",
+      "saveDialogTitle": "Enregistrer l’image",
+      "copyFailed": "Impossible de copier l’image.",
+      "saveFailed": "Impossible d’enregistrer l’image."
+    },
+    "editing": {
+      "blockLabel": "Modifier le texte de l’aperçu",
+      "useSource": "Limitez la sélection à un paragraphe, à un titre, à un élément de liste ou à une cellule du tableau. Le texte reste intact.",
+      "openSource": "Ouvrir la source",
+      "dismiss": "Fermer",
+      "append": "Ajouter un paragraphe",
+      "startWriting": "Commencer à écrire",
+      "newParagraph": "Nouveau paragraphe",
+      "largeDocument": "Modifiez ce document volumineux dans le volet Source. L’aperçu reste disponible."
+    }
+  },
+  "notifications": {
+    "dismiss": "Fermer"
+  },
+  "export": {
+    "html": {
+      "title": "Exporter au format HTML",
+      "pageTitle": "Titre de la page",
+      "theme": "Thème",
+      "themeReading": "Lecture",
+      "themeTechnical": "Technique",
+      "assetMode": "Images",
+      "assetPortable": "Intégrées",
+      "assetLinked": "Liées",
+      "assetOmit": "Exclues",
+      "includeFrontMatter": "Inclure les métadonnées",
+      "includeSourceFilename": "Inclure le nom du fichier source",
+      "includeExportDate": "Inclure la date d’exportation",
+      "includeCustomCss": "Inclure le CSS personnalisé",
+      "cancel": "Annuler",
+      "export": "Exporter",
+      "exporting": "Exportation en cours…",
+      "success": "Exportation HTML terminée.",
+      "successWithWarnings": "Exportation HTML terminée. Avertissements ({{count}}) : {{detail}}",
+      "imageOmitted": "Image omise",
+      "errors": {
+        "invalidExtension": "Choisissez un fichier de destination .html ou .htm.",
+        "sameAsSource": "L’exportation HTML ne peut pas écraser le fichier Markdown ouvert.",
+        "desktopOnly": "L’exportation HTML nécessite l’application de bureau."
+      },
+      "warnings": {
+        "imageOmittedNoDocumentPath": "Une image a été omise (chemin du document inconnu).",
+        "imageOmittedUnsupportedType": "Une image a été omise (format non pris en charge).",
+        "imageOmittedUnauthorized": "Une image a été omise (accès refusé ou image introuvable).",
+        "imageOmittedTooLarge": "Une image a été omise (taille excessive).",
+        "imageOmittedBudgetExceeded": "Une image a été omise (limite de taille des images intégrées atteinte).",
+        "imageOmittedCopyLimit": "Une image a été omise (limite de copie atteinte).",
+        "remoteImageOmitted": "Une image distante a été omise.",
+        "remoteImageOmittedAskPolicy": "Une image distante a été omise (autorisation requise).",
+        "customCssExcluded": "Le CSS personnalisé a été exclu (échec de la validation).",
+        "mermaidRenderFailed": "Impossible d’afficher un diagramme Mermaid.",
+        "codeHighlightUnavailable": "La coloration syntaxique du code était indisponible.",
+        "assetCopyFailed": "Échec de la copie d’une ressource.",
+        "katexFontsUnavailable": "Les polices du système ont remplacé les polices KaTeX."
+      }
+    }
+  },
+  "print": {
+    "title": "Imprimer",
+    "pageTitle": "Titre de la page",
+    "theme": "Thème",
+    "themeReading": "Lecture",
+    "themeTechnical": "Technique",
+    "pageSize": "Format du papier",
+    "pageSizeA4": "A4",
+    "pageSizeLetter": "Lettre US",
+    "pageSizeLegal": "Légal US",
+    "margins": "Marges",
+    "marginsDefault": "Par défaut (20 mm)",
+    "marginsNarrow": "Étroites (10 mm)",
+    "marginsModerate": "Modérées (15 mm)",
+    "marginsWide": "Larges (25 mm)",
+    "includeFrontMatter": "Inclure les métadonnées",
+    "includeSourceFilename": "Inclure le nom du fichier source",
+    "includePrintDate": "Inclure la date d’impression",
+    "includeCustomCss": "Inclure le CSS personnalisé",
+    "saveAsPdfHint": "Pour créer un PDF, choisissez « Enregistrer au format PDF » dans la boîte de dialogue d’impression du système.",
+    "cancel": "Annuler",
+    "print": "Imprimer…",
+    "preparing": "Préparation…",
+    "warningsTitle": "Avertissements à la préparation ({{count}})",
+    "footer": {
+      "source": "Source :",
+      "printedAt": "Imprimé le"
+    },
+    "errors": {
+      "prepareFailed": "Impossible de préparer le document pour l’impression.",
+      "printUnavailable": "Impossible d’ouvrir la boîte de dialogue d’impression dans cette fenêtre. Exportez le document au format HTML et imprimez-le depuis votre navigateur."
+    }
+  },
+  "nativeMenu": {
+    "file": "Fichier",
+    "edit": "Édition",
+    "view": "Affichage",
+    "navigate": "Navigation",
+    "window": "Fenêtre",
+    "help": "Aide",
+    "selectAll": "Tout sélectionner",
+    "services": "Services",
+    "hide": "Masquer Markdown Workspace",
+    "hideOthers": "Masquer les autres",
+    "showAll": "Tout afficher",
+    "quit": "Quitter Markdown Workspace",
+    "fullscreen": "Activer ou quitter le plein écran",
+    "bringAllToFront": "Tout ramener au premier plan",
+    "exit": "Quitter"
+  },
+  "nativeDialog": {
+    "markdownFiles": "Fichiers Markdown",
+    "confirmFolder": "Ajouter « {{name}} » à cet espace de travail ?",
+    "selectedFolder": "le dossier sélectionné",
+    "allFiles": "Tous les fichiers"
+  }
+}

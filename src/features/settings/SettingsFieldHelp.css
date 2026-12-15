@@ -1,0 +1,31 @@
+.settings-field-help {
+  flex-shrink: 0;
+}
+
+.settings-field-help__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  padding: 0;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 999px;
+  background: var(--color-bg-elevated);
+  color: var(--color-fg-secondary);
+  font: inherit;
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.settings-field-help__button:hover {
+  color: var(--color-fg-primary);
+  border-color: var(--color-fg-secondary);
+}
+
+.settings-field-help__button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}

@@ -1,0 +1,250 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+  min-height: var(--shell-toolbar-height);
+  padding: var(--space-1) var(--space-2);
+  border-bottom: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-elevated);
+}
+
+.toolbar__title {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-fg-primary);
+}
+
+.toolbar .ui-button {
+  min-height: var(--shell-status-height);
+  padding: 0 var(--space-2);
+  font-size: var(--font-size-xs);
+}
+
+.toolbar .ui-button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+/* SHELLUX-02 — Undo/Redo cluster (left of format toolkit; does not overflow) */
+.toolbar__history {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex-shrink: 0;
+}
+
+.toolbar__history-separator {
+  display: inline-block;
+  width: 1px;
+  height: 1.25rem;
+  margin: 0 var(--space-1);
+  background: var(--color-border-subtle);
+}
+
+.toolbar__history-button.ui-icon-button {
+  width: 1.75rem;
+  height: 1.75rem;
+  color: var(--color-fg-secondary);
+}
+
+.toolbar__history-button.ui-icon-button svg {
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.toolbar__history-button.ui-icon-button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+/* FMT-04 formatting toolkit — additive only */
+.toolbar__format {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+  flex: 1 1 auto;
+  justify-content: flex-start;
+  overflow: visible;
+  flex-wrap: nowrap;
+}
+
+.toolbar__format--wrap {
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+/* W2: zero-box host clips the expanded measure row so it cannot grow scrollWidth */
+.toolbar__format-measure-host {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.toolbar__format--measure {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+  flex-wrap: nowrap;
+  flex: none;
+  width: max-content;
+  min-width: max-content;
+  max-width: none;
+}
+
+.toolbar__format-button.ui-icon-button svg {
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.toolbar__format-group {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex-shrink: 0;
+}
+
+.toolbar__format-separator {
+  display: inline-block;
+  width: 1px;
+  height: 1.25rem;
+  margin: 0 var(--space-1);
+  background: var(--color-border-subtle);
+}
+
+.toolbar__format-button.ui-icon-button {
+  width: 1.75rem;
+  height: 1.75rem;
+  color: var(--color-fg-secondary);
+}
+
+.toolbar__format-button.ui-icon-button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+.toolbar__heading-glyph {
+  font-family: -apple-system, "SF Pro Text", system-ui, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: currentColor;
+}
+
+.toolbar__format-alert,
+.toolbar__format-menu-host {
+  position: relative;
+  display: inline-flex;
+}
+
+.toolbar__format-alert-menu,
+.toolbar__format-menu {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  z-index: 30;
+  min-width: 11rem;
+  padding: 0.25rem;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 0.375rem;
+  background: var(--color-bg-elevated);
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--color-fg-primary) 12%, transparent);
+}
+
+.toolbar__format-alert-menu,
+.toolbar__format-menu--align-end {
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+}
+
+.toolbar__format-menu--align-start {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+
+.toolbar__format-alert-menu-item,
+.toolbar__format-menu-item {
+  display: block;
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  border: none;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--color-fg-primary);
+  font: inherit;
+  font-size: var(--font-size-xs);
+  text-align: start;
+  cursor: pointer;
+}
+
+.toolbar__format-alert-menu-item:hover,
+.toolbar__format-menu-item:hover {
+  background: color-mix(in srgb, var(--color-fg-primary) 8%, transparent);
+}
+
+.toolbar__format-alert-menu-item:focus-visible,
+.toolbar__format-menu-item:focus-visible {
+  background: color-mix(in srgb, var(--color-fg-primary) 8%, transparent);
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.toolbar__format-alert-menu-item:disabled,
+.toolbar__format-menu-item:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* UCHG-03 — Show unsaved changes toggle (sibling after formatting toolkit) */
+.toolbar__view {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  border-inline-start: 1px solid var(--color-border-subtle);
+  padding-inline-start: var(--space-2);
+  flex-shrink: 0;
+}
+.toolbar__line-numbers.ui-icon-button,
+.toolbar__unsaved-highlight.ui-icon-button {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+  color: var(--color-fg-secondary);
+}
+
+.toolbar__unsaved-highlight.ui-icon-button svg {
+  width: 20px;
+  height: 20px;
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.toolbar__unsaved-highlight.ui-icon-button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  z-index: 1;
+}
+
+.toolbar__history:dir(rtl) svg,
+.toolbar__format:dir(rtl)
+  :is(.lucide-list, .lucide-list-ordered, .lucide-list-checks, .lucide-quote) {
+  transform: scaleX(-1);
+}
+.toolbar__format-menu,
+.toolbar__format-alert-menu {
+  max-width: calc(100vw - 1rem);
+  max-height: min(70vh, 28rem);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}

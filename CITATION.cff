@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Markdown Workspace"
+abstract: "Local-first desktop Markdown editor and reader for macOS and Windows."
+version: "0.1.0-beta.1"
+license: "Apache-2.0"
+repository-code: "https://github.com/aleksandrsafiullin/Markdown-Workspace"
+authors:
+  - family-names: "Safiullin"
+    given-names: "Aleksandr"
+    website: "https://safiullin.pro/"

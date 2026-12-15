@@ -1,0 +1,5 @@
+jobs:
+  source-build:
+    steps:
+      - name: Compile the desktop source without bundling or signing
+        run: pnpm release:build --no-bundle

@@ -1,0 +1,8 @@
+jobs:
+  source-build:
+    steps:
+      - name: Compile the desktop source without bundling or signing
+        env:
+          MW_GIT_COMMIT: ${{ github.sha }}
+          MW_UPDATE_CHANNEL: beta
+        run: pnpm release:build --no-bundle

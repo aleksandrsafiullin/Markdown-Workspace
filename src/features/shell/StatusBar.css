@@ -1,0 +1,53 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+  padding-block: var(--space-1);
+  line-height: 1.5;
+  min-height: var(--shell-status-height);
+  padding-inline: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-subtle);
+  font-size: var(--font-size-xs);
+  color: var(--color-fg-secondary);
+}
+
+.status-bar__spacer {
+  flex: 1;
+}
+
+.status-bar__muted {
+  color: var(--color-fg-secondary);
+}
+
+.status-bar__chip {
+  overflow-wrap: anywhere;
+}
+
+.status-bar__diagnostics {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.status-bar__diagnostics:hover {
+  color: var(--color-fg-primary);
+  text-decoration: underline;
+}
+
+.status-bar__diagnostics:focus-visible {
+  color: var(--color-fg-primary);
+  text-decoration: underline;
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.status-bar > :not(.sr-only) {
+  max-width: 100%;
+}

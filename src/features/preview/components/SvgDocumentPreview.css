@@ -1,0 +1,36 @@
+.svg-document-preview {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  padding: var(--space-6);
+  background: var(--color-bg-canvas);
+}
+
+.svg-document-preview--loading {
+  color: var(--color-fg-muted, #6b7280);
+}
+
+.svg-document-preview--error {
+  color: var(--color-danger, #b91c1c);
+}
+
+.svg-document-preview__error {
+  margin: 0;
+  padding: var(--space-4);
+  color: var(--color-danger, #b91c1c);
+}
+
+.svg-document-preview__graphic {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 3rem;
+  max-width: 100%;
+}
+
+.svg-document-preview__graphic svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}

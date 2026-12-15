@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>#a{fill:red}&lt;/style&gt;&lt;img src="x" onerror="alert(1)"&gt;</style>
+  <style><![CDATA[#b{fill:blue}</style><script>alert(2)</script>]]></style>
+  <text style="fill:red;&lt;/text&gt;&lt;script&gt;alert(3)&lt;/script&gt;">label</text>
+  <a xlink:href="java&#10;script:alert(4)">tab</a>
+  <use xlink:href="#marker-1" />
+  <rect width="10" height="10" fill="red" />
+</svg>

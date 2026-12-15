@@ -1,0 +1,20 @@
+{
+  "subscriptionId": "open-files-1",
+  "events": [
+    {
+      "subscriptionId": "open-files-1",
+      "path": "/workspace/notes/a.md",
+      "outcome": "externalChange",
+      "fingerprint": {
+        "byteLength": 12,
+        "modifiedAtMs": 1700000000000,
+        "contentHash": "abcdef0123456789"
+      },
+      "observedAtMs": 1700000000100,
+      "readStatus": "ok",
+      "sourceKinds": ["modified"],
+      "previousPath": null,
+      "candidatePath": null
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+.help-hub {
+  position: fixed;
+  inset: 0;
+  z-index: 1150;
+  display: grid;
+  place-items: center;
+}
+
+.help-hub__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgb(0 0 0 / 35%);
+  cursor: default;
+}
+
+.help-hub__panel {
+  position: relative;
+  width: min(40rem, calc(100vw - 2rem));
+  max-height: min(85vh, 36rem);
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-md, 0.5rem);
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e4e4e7);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 15%);
+  overflow: hidden;
+}
+
+.help-hub__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--color-border-subtle, #e4e4e7);
+}
+
+.help-hub__header h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.help-hub__nav {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--color-border-subtle, #e4e4e7);
+}
+
+.help-hub__nav-item {
+  border: 0;
+  border-radius: var(--radius-sm, 0.375rem);
+  background: transparent;
+  color: var(--color-text, #18181b);
+  font: inherit;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.help-hub__nav-item:hover {
+  background: var(--color-surface-muted, #f4f4f5);
+}
+
+.help-hub__nav-item--active {
+  background: var(--color-surface-muted, #f4f4f5);
+  font-weight: 600;
+}
+
+.help-hub__nav-item:focus-visible {
+  outline: 2px solid var(--color-focus, #2563eb);
+  outline-offset: 2px;
+}
+
+.help-hub__body {
+  flex: 1;
+  overflow: auto;
+  padding: 0.75rem 1rem 1rem;
+}
+
+.help-hub__topics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.help-hub__topic {
+  width: 100%;
+  text-align: start;
+  border: 1px solid var(--color-border, #e4e4e7);
+  border-radius: var(--radius-sm, 0.375rem);
+  background: var(--color-surface, #fff);
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.help-hub__topic:hover {
+  background: var(--color-surface-muted, #f4f4f5);
+}
+
+.help-hub__topic:focus-visible {
+  outline: 2px solid var(--color-focus, #2563eb);
+  outline-offset: 2px;
+}
+
+.help-hub__topic-title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.help-hub__topic-desc {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--color-text-muted, #71717a);
+  line-height: 1.4;
+}
+
+.help-hub__shortcuts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 16rem;
+}
+
+.help-hub__search-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.help-hub__search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-border, #e4e4e7);
+  border-radius: var(--radius-sm, 0.375rem);
+  font: inherit;
+  background: var(--color-surface, #fff);
+}
+
+.help-hub__search:focus {
+  outline: 2px solid var(--color-focus, #2563eb);
+  outline-offset: 1px;
+}
+
+.help-hub__shortcut-status {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted, #71717a);
+}
+
+.help-hub__shortcut-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.help-hub__shortcut-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.35rem;
+  border-bottom: 1px solid var(--color-border-subtle, #f4f4f5);
+}
+
+.help-hub__shortcut-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.help-hub__shortcut-label {
+  font-weight: 500;
+}
+
+.help-hub__shortcut-category {
+  font-size: 0.75rem;
+  color: var(--color-text-muted, #71717a);
+}
+
+.help-hub__shortcut-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+}
+
+.help-hub__shortcut-keys kbd {
+  font: inherit;
+  font-size: 0.8125rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--color-border, #e4e4e7);
+  background: var(--color-surface-muted, #f4f4f5);
+  white-space: nowrap;
+}

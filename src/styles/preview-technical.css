@@ -1,0 +1,37 @@
+.preview-pane--technical .preview-document {
+  font-family: var(--preview-font-family, var(--font-family-sans));
+  /* Denser than reading (~sm/md) while tracking preview.fontSizePx base. */
+  font-size: calc(var(--preview-font-size, 1rem) * 0.875);
+  line-height: 1.6;
+}
+
+.preview-pane--technical .preview-document pre,
+.preview-pane--technical .preview-document code {
+  font-family: var(--font-family-mono);
+}
+
+.preview-pane--technical .preview-document table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.preview-pane--technical .preview-document th,
+.preview-pane--technical .preview-document td {
+  border: 1px solid var(--color-border, #e4e4e7);
+  padding: 0.35rem 0.5rem;
+  white-space: nowrap;
+}
+
+.preview-pane--technical .preview-document .table-wrapper {
+  overflow-x: auto;
+}
+
+.preview-pane--technical .preview-document h1,
+.preview-pane--technical .preview-document h2,
+.preview-pane--technical .preview-document h3,
+.preview-pane--technical .preview-document h4 {
+  font-family: var(--font-family-mono);
+  letter-spacing: -0.01em;
+}

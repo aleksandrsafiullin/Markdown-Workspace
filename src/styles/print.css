@@ -1,0 +1,142 @@
+/*
+ * Print surface CSS (P8-02 / FR-EXPORT-004, FR-PREV-017).
+ *
+ * The printable tree lives in `.mw-print`, portaled to `document.body` as a sibling of
+ * `#root` (never a descendant of `#root` / `.app-shell`), so hiding the application
+ * chrome for `@media print` cannot hide the document itself.
+ *
+ * Page geometry (`size` / `margin`) is NOT declared here: it comes exclusively from the
+ * dynamic `<style id="mw-print-page">` rule the print host injects when options change.
+ * Theme and typography come from the injected `<style id="mw-print-export-styles">`
+ * export stylesheets applied to the nested `article.mw-export`.
+ */
+
+/* Screen: the portal must intersect the viewport so the user sees the preview. */
+.mw-print {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  overflow: auto;
+  background: #fff;
+  color: #18181b;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.mw-print > .mw-export {
+  background: #fff;
+  box-shadow: 0 2px 16px rgb(0 0 0 / 12%);
+  border-radius: 4px;
+}
+
+/* Print options chrome sits above the document layer (and is hidden when printing). */
+.mw-print-chrome {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.mw-print-chrome > * {
+  pointer-events: auto;
+}
+
+/*
+ * Hidden print fallback frame (see `print-invoke.ts`). It must keep a rendered layout box
+ * — `display: none` / `visibility: hidden` frames are not printable — so it is collapsed
+ * to 0×0 in the bottom corner instead.
+ */
+.mw-print-fallback-frame {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border: 0;
+}
+
+@media print {
+  /*
+   * `#root` — not only `.app-shell` — because the print portal is outside `#root`.
+   * `.mw-print-chrome` stays under `#root` but is listed explicitly so a future move
+   * of the chrome cannot leak controls into the printed page.
+   */
+  #root,
+  .app-shell,
+  .mw-print-chrome {
+    display: none !important;
+  }
+
+  .mw-print {
+    position: static;
+    inset: auto;
+    z-index: auto;
+    overflow: visible;
+    padding: 0;
+    background: #fff;
+  }
+
+  .mw-print > .mw-export {
+    box-shadow: none;
+    border-radius: 0;
+    max-width: none;
+    padding: 0;
+  }
+
+  /* FR-PREV-017 — break avoidance. */
+  .mw-print h1,
+  .mw-print h2,
+  .mw-print h3,
+  .mw-print h4,
+  .mw-print h5,
+  .mw-print h6 {
+    break-after: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+  }
+
+  .mw-print p,
+  .mw-print li,
+  .mw-print blockquote {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .mw-print pre,
+  .mw-print figure,
+  .mw-print img,
+  .mw-print svg,
+  .mw-print .mermaid-block,
+  .mw-print .katex-display {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    max-width: 100%;
+  }
+
+  .mw-print table {
+    break-inside: auto;
+    display: table;
+    overflow: visible;
+    width: 100%;
+  }
+
+  .mw-print thead {
+    display: table-header-group;
+  }
+
+  .mw-print tr,
+  .mw-print th,
+  .mw-print td {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .mw-print a {
+    text-decoration: underline;
+  }
+
+  .mw-print .mw-export__footer {
+    break-inside: avoid;
+  }
+}

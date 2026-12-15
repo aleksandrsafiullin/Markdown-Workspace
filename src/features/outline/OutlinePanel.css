@@ -1,0 +1,79 @@
+.outline-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}
+
+.outline-panel__viewport {
+  overflow: auto;
+  min-height: 0;
+  max-height: 16rem;
+}
+
+.outline-panel__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.outline-panel__item {
+  margin: 0;
+}
+
+.outline-panel__button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  /* Tighter depth indent (~0.625rem) so titles keep more ellipsis room */
+  padding: 0.125rem var(--space-1);
+  padding-inline-start: calc(var(--space-1) + var(--outline-depth, 0) * 0.625rem);
+  min-height: 1.5rem;
+  border: none;
+  background: transparent;
+  color: var(--color-fg-primary);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  line-height: 1.25;
+  text-align: start;
+}
+
+.outline-panel__button:hover {
+  background: var(--color-bg-hover);
+}
+
+.outline-panel__button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 1px;
+}
+
+.outline-panel__button--active {
+  background: var(--color-bg-hover);
+  font-weight: 600;
+}
+
+.outline-panel__level {
+  flex-shrink: 0;
+  font-size: 0.625rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-fg-secondary);
+  min-width: 1.125rem;
+  letter-spacing: -0.02em;
+}
+
+.outline-panel__text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.outline-panel__empty {
+  margin: 0;
+  padding: var(--space-1) 0;
+  color: var(--color-fg-secondary);
+  font-size: 0.75rem;
+  line-height: 1.35;
+}

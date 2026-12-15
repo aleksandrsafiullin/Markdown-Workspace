@@ -1,0 +1,1209 @@
+{
+  "shell": {
+    "activityRail": {
+      "label": "Activity",
+      "explorer": "Explorer",
+      "search": "Search",
+      "settings": "Settings",
+      "aboutMe": "About me"
+    },
+    "sidebar": {
+      "title": "Explorer",
+      "empty": "No workspace open yet.",
+      "recent": "Recent files",
+      "roots": "Workspace roots",
+      "rootsEmpty": "No folders added yet.",
+      "addFolder": "Add folder",
+      "removeRoot": "Remove {{name}}",
+      "removeRootAction": "Remove",
+      "moveRootUp": "Move {{name}} up",
+      "moveRootDown": "Move {{name}} down",
+      "rootUnavailable": "Unavailable",
+      "resize": "Resize sidebar",
+      "autoSize": "Fit sections to content",
+      "resizeSection": "Resize {{name}} section",
+      "resizeHint": "Drag to resize. Use Up/Down arrows (Shift for larger steps), Home or End. Double-click or press Enter to fit all sections to content.",
+      "fileActions": "File actions",
+      "hide": "Hide sidebar",
+      "show": "Show sidebar"
+    },
+    "fileTree": {
+      "title": "Files",
+      "label": "Workspace file tree",
+      "filter": "Filter files",
+      "filterPlaceholder": "Filter by name…",
+      "empty": "No files to show.",
+      "loading": "Loading…",
+      "error": "Could not load folder",
+      "loadMore": "Load more…",
+      "rootLabel": "Workspace root {{name}}",
+      "folderLabel": "Folder {{name}}",
+      "fileLabel": "File {{name}}",
+      "contextMenu": "File actions",
+      "newFile": "New file",
+      "newFolder": "New folder",
+      "revealInFileManager": "Reveal in File Manager",
+      "rename": "Rename",
+      "move": "Move…",
+      "duplicate": "Duplicate",
+      "trash": "Move to Trash",
+      "movePrompt": "Choose destination folder",
+      "trashConfirmTitle": "Move to Trash?",
+      "trashConfirmMessage": "Move \"{{name}}\" to the Trash?",
+      "trashConfirmAction": "Move to Trash",
+      "trashConfirmCancel": "Cancel",
+      "renamePrompt": "New name",
+      "renameConfirm": "Rename",
+      "linkedFile": "File link {{name}}",
+      "linkedFolder": "Folder link {{name}}. Open the original folder to browse it."
+    },
+    "outline": {
+      "title": "Outline",
+      "label": "Document outline",
+      "empty": "No headings in this document.",
+      "noDocument": "Open a document to see its outline."
+    },
+    "diagnostics": {
+      "title": "Diagnostics",
+      "label": "Link diagnostics",
+      "sourceLabel": "Source diagnostics",
+      "problemsLabel": "Problems",
+      "expand": "Open in floating panel",
+      "collapse": "Dock in sidebar",
+      "expandAria": "Expand diagnostics into a floating panel",
+      "collapseAria": "Close floating panel",
+      "empty": "No problems.",
+      "noDocument": "Open a document to see problems.",
+      "scanning": "Checking problems…",
+      "paused": "Problem scan paused for large documents.",
+      "scanNow": "Scan now",
+      "error": "Problem diagnostics failed.",
+      "previewError": "Preview render error",
+      "line": "Ln {{line}}",
+      "severityError": "Error",
+      "severityWarning": "Warning",
+      "severityInfo": "Info",
+      "apply": "Apply",
+      "applyAria": "Apply fix: {{title}}",
+      "applyFailed": "Could not apply fix — it may no longer apply to the current text.",
+      "rowAria": "{{severity}}. {{kind}}. {{detail}}. Line {{line}}",
+      "kindMissing": "Missing",
+      "kindOutsideScope": "Outside scope",
+      "kindCaseMismatch": "Case mismatch",
+      "kindUnresolvedAnchor": "Unresolved anchor",
+      "kindInvalidEncoding": "Invalid encoding",
+      "kindMissingReference": "Missing reference",
+      "kindMissingImageRef": "Missing image reference",
+      "kindLinkMissingParen": "Link missing )",
+      "kindLinkMissingBracket": "Link missing ]",
+      "kindImageMissingParen": "Image missing )",
+      "kindImageMissingBracket": "Image missing ]",
+      "kindUnterminatedTitle": "Unterminated title",
+      "kindInvalidAutolink": "Invalid autolink",
+      "kindBlockedScheme": "Blocked scheme",
+      "kindUnsafeUrl": "Unsafe URL",
+      "kindSuspiciousRemote": "Suspicious remote",
+      "kindUnclosedFence": "Unclosed fence",
+      "kindUnclosedComment": "Unclosed comment",
+      "kindUnclosedMath": "Unclosed math",
+      "kindHeadingJump": "Heading jump",
+      "kindDuplicateHeading": "Duplicate heading",
+      "kindTrailingWhitespace": "Trailing whitespace",
+      "kindListIndent": "List indent",
+      "kindListNumbering": "List numbering",
+      "kindUnmatchedBold": "Unmatched bold",
+      "kindUnmatchedItalic": "Unmatched italic",
+      "kindUnclosedInlineCode": "Unclosed inline code",
+      "kindEmptyHeading": "Empty heading",
+      "kindMismatchedHtmlTag": "Mismatched HTML tag",
+      "kindStructureOther": "Structure",
+      "kindOther": "Link issue",
+      "kindEmphasis": "Unpaired emphasis marks",
+      "kindTableDelimiter": "Invalid table separator",
+      "kindTableColumns": "Uneven table columns",
+      "kindQuote": "Interrupted quote",
+      "kindDetails": "Unclosed details block",
+      "kindFootnote": "Missing footnote",
+      "kindDuplicateDefinition": "Duplicate definition",
+      "kindHeadingSpace": "Missing heading space",
+      "unchecked": "Unchecked local links ({{count}})",
+      "fix": {
+        "scope": "Add the folder containing the linked files to check them.",
+        "missing": "Check the file name and relative path, or restore the missing file.",
+        "case": "Match the capitalization of the file name on disk.",
+        "anchor": "Use the anchor of an existing heading.",
+        "encoding": "Use two hexadecimal digits after each percent sign.",
+        "reference": "Add a matching reference definition or correct the label.",
+        "paren": "Insert a closing parenthesis.",
+        "bracket": "Insert a closing square bracket.",
+        "title": "Close the quotation marks around the link title.",
+        "autolink": "Replace spaces in the URL with %20.",
+        "unsafe": "Remove the link or use a trusted HTTPS address.",
+        "remote": "Replace the .invalid address with a real URL.",
+        "fence": "Close fenced code block",
+        "block": "Close the block at the end of the document.",
+        "heading": "Use the next heading level.",
+        "duplicate": "Give this heading a unique name.",
+        "whitespace": "Trim extra whitespace and preserve line breaks.",
+        "indent": "Align the nested list item.",
+        "number": "Continue the numbering in sequence.",
+        "space": "Insert a space after the heading marks.",
+        "inline": "Close the formatting at the end of the line.",
+        "emphasis": "Match the marks on both sides of the text or escape literal marks with a backslash.",
+        "code": "Match the backticks on both sides of the code.",
+        "separator": "Use a separator such as | --- | --- | under the header.",
+        "columns": "Match the number of cells in the header row.",
+        "quote": "Start the line with > to continue the quote.",
+        "html": "Match opening and closing tags in nesting order.",
+        "footnote": "Add a footnote definition with the same label.",
+        "definition": "Rename or remove the duplicate definition.",
+        "empty": "Add a heading title or remove the heading marks."
+      }
+    },
+    "search": {
+      "title": "Search",
+      "label": "Workspace search",
+      "query": "Search query",
+      "queryPlaceholder": "Search in workspace…",
+      "options": "Search options",
+      "caseSensitive": "Match case",
+      "wholeWord": "Whole word",
+      "regex": "Regex",
+      "glob": "File pattern",
+      "globPlaceholder": "*.md",
+      "cancel": "Cancel",
+      "loading": "Searching…",
+      "error": "Search failed.",
+      "noResults": "No matches found.",
+      "prompt": "Type to search across workspace files.",
+      "results": "Search results",
+      "resultCount": "{{count}} matches",
+      "truncated": "Showing the first {{limit}} matches.",
+      "line": "Line {{line}}"
+    },
+    "quickOpen": {
+      "title": "Quick Open",
+      "label": "Quick open file",
+      "placeholder": "Type a file name…",
+      "loading": "Indexing workspace files…",
+      "error": "Could not index workspace files.",
+      "noResults": "No matching files.",
+      "truncated": "File list was truncated.",
+      "results": "Quick open results",
+      "close": "Close quick open"
+    },
+    "commandPalette": {
+      "title": "Command Palette",
+      "label": "Run a command",
+      "placeholder": "Type a command…",
+      "noResults": "No matching commands.",
+      "results": "Command results",
+      "close": "Close command palette",
+      "categories": {
+        "file": "File",
+        "edit": "Edit",
+        "view": "View",
+        "navigate": "Navigate",
+        "format": "Format",
+        "search": "Search",
+        "window": "Window",
+        "help": "Help",
+        "app": "App"
+      }
+    },
+    "tabs": {
+      "label": "Document tabs",
+      "placeholder": "No documents open",
+      "close": "Close {{name}}",
+      "conflict": "{{name}} — conflict",
+      "missing": "{{name}} — missing"
+    },
+    "toolbar": {
+      "title": "Toolbar",
+      "new": "New",
+      "open": "Open",
+      "save": "Save",
+      "formatting": "Formatting",
+      "history": "History",
+      "insertAlert": "Insert Alert",
+      "formatGroup": {
+        "emphasis": "Emphasis",
+        "headings": "Headings",
+        "lists": "Lists",
+        "insert": "Insert",
+        "blocks": "Blocks",
+        "suite": "Extra"
+      },
+      "showUnsavedChanges": "Show unsaved changes",
+      "bold": "Bold",
+      "italic": "Italic",
+      "code": "Inline code",
+      "h1": "Heading 1",
+      "h2": "Heading 2",
+      "list": "Bullet list",
+      "link": "Link"
+    },
+    "content": {
+      "emptyTitle": "Welcome to Markdown Workspace",
+      "emptyDescription": "Open a file or folder to get started.",
+      "loading": "Loading documents…",
+      "readOnly": "This file is read-only. Use Save As to create an editable copy."
+    },
+    "statusBar": {
+      "label": "Status",
+      "ready": "Ready",
+      "saved": "Saved",
+      "dirty": "Modified",
+      "readOnly": "Read-only",
+      "conflict": "Conflict",
+      "missing": "Missing",
+      "lineCol": "Ln {{line}}, Col {{col}}",
+      "counts": "Words {{words}} · Characters {{chars}}",
+      "countsWithSelection": "Words {{words}} · Characters {{chars}} · {{selection}} selected",
+      "encoding": "{{encoding}} · {{newline}}",
+      "theme": "Theme: {{theme}}",
+      "problems": "Problems ({{count}})",
+      "paneBoth": "Both",
+      "paneEditor": "Source",
+      "panePreview": "Preview",
+      "largeFile": "Large file",
+      "previewError": "Preview error",
+      "recoveryPending": "Recovery pending",
+      "recoveryProtected": "Recovery protected",
+      "recoveryUnavailable": "Recovery unavailable",
+      "unsavedHighlightTruncated": "Unsaved change markers truncated"
+    },
+    "closePrompt": {
+      "title": "Save changes?",
+      "unsaved": "This document has unsaved changes.",
+      "conflict": "This document has an unresolved conflict.",
+      "save": "Save",
+      "review": "Review conflict",
+      "discard": "Don't Save",
+      "cancel": "Cancel"
+    }
+  },
+  "help": {
+    "hub": {
+      "title": "Help",
+      "close": "Close help",
+      "navLabel": "Help sections",
+      "sections": {
+        "home": "Topics",
+        "shortcuts": "Shortcuts"
+      },
+      "topics": {
+        "gettingStarted": "Getting started",
+        "gettingStartedDesc": "Open a file, choose a pane layout, save, open a folder, and handle external changes.",
+        "shortcuts": "Keyboard shortcuts",
+        "shortcutsDesc": "Searchable list of commands and their shortcuts for this platform.",
+        "privacy": "Privacy",
+        "privacyDesc": "What stays local and what never leaves your machine.",
+        "dataSafety": "Data safety and recovery",
+        "dataSafetyDesc": "Atomic saves, conflicts, and crash recovery."
+      },
+      "shortcutSearch": "Search shortcuts",
+      "shortcutSearchPlaceholder": "Filter by name or key…",
+      "shortcutNoResults": "No matching shortcuts.",
+      "shortcutCount": "{{count}} shortcuts"
+    },
+    "onboarding": {
+      "title": "Welcome to Markdown Workspace",
+      "dismiss": "Close",
+      "skip": "Skip",
+      "back": "Back",
+      "next": "Next",
+      "done": "Get started",
+      "stepOf": "Step {{current}} of {{total}}",
+      "steps": {
+        "openFile": {
+          "title": "Open a Markdown file",
+          "body": "Use File → Open or the Open toolbar button to load a .md file. It opens in the rendered document, where you can edit text directly. Open Source when you need raw Markdown."
+        },
+        "switchModes": {
+          "title": "Choose a pane layout",
+          "body": "Use Show Preview Only, Show Both Panes, or Show Source Only (⌘1 / ⌘2 / ⌘3). Preview is the normal writing surface; Source shows raw Markdown."
+        },
+        "save": {
+          "title": "Save your work",
+          "body": "Save writes atomically with a fingerprint check so you do not overwrite unexpected disk changes."
+        },
+        "openFolder": {
+          "title": "Open a folder",
+          "body": "Add a workspace folder to browse documentation trees in the sidebar."
+        },
+        "externalChanges": {
+          "title": "External changes",
+          "body": "If a file changes on disk, clean buffers can reload automatically. Dirty buffers keep your edits and ask you to resolve conflicts."
+        }
+      }
+    }
+  },
+  "about": {
+    "title": "About",
+    "close": "Close",
+    "sections": {
+      "application": "Application"
+    },
+    "productName": "Markdown Workspace",
+    "loading": "Loading build information…",
+    "loadError": "Could not load build information.",
+    "desktopOnly": "About is available in the desktop app only.",
+    "unknown": "Unknown",
+    "copyright": "Copyright 2026 Aleksandr Safiullin.",
+    "thirdPartyStub": "Open-source components used by Markdown Workspace are listed in Third-party notices.",
+    "thirdPartyOpenFailed": "Could not open third-party notices.",
+    "author": {
+      "dialogTitle": "About me",
+      "profileLabel": "Aleksandr Safiullin profile",
+      "contactTitle": "Let's connect",
+      "invitation": "Have feedback or an idea? Get in touch, follow my work, or just say hello.",
+      "appsTitle": "My iPhone apps",
+      "appStore": "App Store · iPhone",
+      "linksLabel": "Author profile links",
+      "openFailed": "Could not open the author link.",
+      "links": {
+        "github": "GitHub",
+        "linkedin": "LinkedIn",
+        "website": "Website",
+        "travelTracker": "Travel & Residency Tracker",
+        "grindpay": "GrindPay: Salary & Expenses"
+      },
+      "bio": "I'm the developer of Markdown Workspace. I also build apps for iPhone."
+    },
+    "copySuccess": "Build info copied to clipboard.",
+    "copyFailed": "Could not copy build info.",
+    "fields": {
+      "version": "Version",
+      "gitCommit": "Git commit",
+      "buildTimeUtc": "Build time (UTC)",
+      "targetTriple": "Target",
+      "updateChannel": "Update channel",
+      "updateStatus": "Update status"
+    },
+    "actions": {
+      "copyBuildInfo": "Copy build info",
+      "openThirdPartyNotices": "Third-party notices…",
+      "openPrivacy": "Privacy & diagnostics…",
+      "checkUpdates": "Check for updates",
+      "installUpdate": "Install and restart",
+      "deferUpdate": "Defer"
+    },
+    "updater": {
+      "manualBeta": "Install beta updates manually using the latest installer.",
+      "availableTitle": "Version {version} is available",
+      "noNotes": "No release notes provided.",
+      "status": {
+        "idle": "Not checked yet",
+        "checking": "Checking for updates…",
+        "upToDate": "You are up to date.",
+        "available": "Update {version} available",
+        "installing": "Downloading and installing…",
+        "deferred": "Update deferred."
+      },
+      "errors": {
+        "disabled": "Update checks are disabled in Settings → Updates.",
+        "browserOnly": "Update checks require the desktop app.",
+        "offline": "Could not reach the update server (offline).",
+        "network": "Update check failed due to a network error.",
+        "signature": "Update rejected: signature verification failed. Your current install is unchanged.",
+        "malformed": "Update rejected: the update manifest is malformed. Your current install is unchanged.",
+        "platformMismatch": "No compatible update for this platform or architecture.",
+        "dirtyBlocked": "Save or discard unsaved documents before installing the update.",
+        "cancelled": "Update cancelled.",
+        "unknown": "Update check failed."
+      }
+    }
+  },
+  "errors": {
+    "startupTitle": "Unable to start Markdown Workspace",
+    "startupDescription": "The application failed during startup. Details are shown below.",
+    "boundaryTitle": "Something went wrong",
+    "boundaryDescription": "The interface encountered an unexpected error.",
+    "reload": "Reload application",
+    "settingsQuarantined": "Settings were reset because the saved file was invalid.",
+    "workspaceDuplicateRoot": "This folder is already in the workspace.",
+    "workspaceNestedRoot": "This folder overlaps an existing workspace root.",
+    "workspaceInvalidReorder": "Workspace roots could not be reordered.",
+    "workspaceInvalidRootId": "Workspace root id is invalid.",
+    "workspaceDuplicateRootId": "This workspace root id already exists.",
+    "pathAlreadyExists": "That name is already in use in this folder.",
+    "crossRootMove": "Items can only be moved within the same workspace root.",
+    "fileOperationFailed": "The file operation could not be completed.",
+    "dialogDesktopOnly": "File dialogs require the desktop app.",
+    "webOpenTooLarge": "This file is too large to open in the browser (maximum 32 MB).",
+    "webDirectoryPickerUnsupported": "This browser cannot open folders. Try Chrome or Edge, or use the desktop app.",
+    "permissionDenied": "You do not have permission to change this location.",
+    "fileNotFound": "The file or folder could not be found.",
+    "invalidPath": "The path is not valid.",
+    "outsideAuthorizedScope": "That location is outside the authorized workspace.",
+    "unknown": "Something went wrong.",
+    "readFailed": "The file could not be read.",
+    "writeFailed": "The file could not be written.",
+    "invalidSettings": "Settings are invalid.",
+    "invalidArgument": "The request arguments are not valid.",
+    "watchFailed": "File watching failed.",
+    "diskChanged": "The file changed on disk.",
+    "recoveryUnavailable": "Crash recovery storage is unavailable.",
+    "exportFailed": "The HTML export could not be completed.",
+    "unsupportedEncoding": "This file uses an unsupported text encoding or is not valid UTF-8.",
+    "atomicReplaceFailed": "The file could not be saved safely. Try again.",
+    "searchFailed": "Search could not be completed."
+  },
+  "startupArgs": {
+    "openFailed": "Could not open the file from the launch arguments.",
+    "pathMissing": "The launch path could not be found.",
+    "unsupportedPath": "That launch path is not a Markdown file or folder.",
+    "handshakeFailed": "Could not receive launch arguments from the desktop shell.",
+    "workspaceRestoreFailed": "Workspace folders could not be restored. Launch paths will still be applied when possible."
+  },
+  "commands": {
+    "unavailable": "{{label}} is not yet available.",
+    "fileNew": "New File",
+    "fileOpen": "Open…",
+    "fileOpenFolder": "Open Folder…",
+    "fileSave": "Save",
+    "fileSaveAs": "Save As…",
+    "fileSaveAll": "Save All",
+    "fileExportHtml": "Export as HTML…",
+    "filePrint": "Print…",
+    "fileClose": "Close",
+    "fileReopenClosedTab": "Reopen Closed Tab",
+    "fileRevealInOs": "Reveal in File Manager",
+    "saveAllSkippedConflicts": "Skipped {{count}} conflicted document(s).",
+    "reopenClosedTabMissing": "That file is no longer available.",
+    "editUndo": "Undo",
+    "editRedo": "Redo",
+    "editCut": "Cut",
+    "editCopy": "Copy",
+    "editPaste": "Paste",
+    "editFind": "Find…",
+    "searchWorkspace": "Search in Workspace",
+    "quickOpen": "Quick Open",
+    "viewToggleSidebar": "Toggle Sidebar",
+    "viewSettings": "Settings",
+    "viewToggleEditor": "Toggle Source Pane",
+    "viewTogglePreview": "Toggle Preview Pane",
+    "viewToggleUnsavedHighlight": "Show unsaved changes",
+    "viewPanesPreviewOnly": "Show Preview Only",
+    "viewPanesBoth": "Show Both Panes",
+    "viewPanesEditorOnly": "Show Source Only",
+    "viewThemeLight": "Light Theme",
+    "viewThemeDark": "Dark Theme",
+    "viewThemeSystem": "System Theme",
+    "editorToggleLineWrap": "Toggle Line Wrap",
+    "editorToggleLineNumbers": "Source line numbers",
+    "editorToggleActiveLineHighlight": "Toggle Active Line Highlight",
+    "navigateBack": "Back",
+    "navigateForward": "Forward",
+    "formatBold": "Bold",
+    "formatItalic": "Italic",
+    "formatStrikethrough": "Strikethrough",
+    "formatInlineCode": "Inline Code",
+    "formatFencedCode": "Fenced Code Block",
+    "formatLink": "Insert Link",
+    "formatImage": "Insert Image",
+    "formatBlockquote": "Blockquote",
+    "formatOrderedList": "Ordered List",
+    "formatUnorderedList": "Unordered List",
+    "formatTaskList": "Task List",
+    "formatHeading1": "Heading 1",
+    "formatHeading2": "Heading 2",
+    "formatHeading3": "Heading 3",
+    "formatHorizontalRule": "Horizontal Rule",
+    "formatTable": "Insert Table",
+    "formatInlineMath": "Inline Math",
+    "formatDisplayMath": "Display Math",
+    "formatMermaidFence": "Mermaid Diagram",
+    "formatFootnote": "Insert Footnote",
+    "formatHtmlDetails": "Insert Details",
+    "formatSuperscript": "Superscript",
+    "formatSubscript": "Subscript",
+    "formatAlertNote": "Insert Note Alert",
+    "formatAlertTip": "Insert Tip Alert",
+    "formatAlertImportant": "Insert Important Alert",
+    "formatAlertWarning": "Insert Warning Alert",
+    "formatAlertCaution": "Insert Caution Alert",
+    "windowMinimize": "Minimize",
+    "windowZoom": "Zoom",
+    "workRevealInTree": "Reveal in Tree",
+    "helpAbout": "About Markdown Workspace",
+    "helpDocumentation": "Documentation",
+    "helpGettingStarted": "Getting Started",
+    "commandPalette": "Command Palette",
+    "reasons": {
+      "noActiveDocument": "No active document",
+      "conflict": "Resolve conflict first",
+      "readOnly": "Document is read-only",
+      "nothingBack": "Nothing to go back to",
+      "nothingForward": "Nothing to go forward to",
+      "notAvailableYet": "Not available yet",
+      "desktopShellRequired": "Available in the desktop app only",
+      "editorFocusRequired": "Writing surface required",
+      "editorNotVisible": "Show the source pane to find",
+      "formatEditorNotVisible": "Open Source to format this large document",
+      "lastPaneRequired": "At least one pane must stay visible",
+      "nothingToSave": "No dirty documents to save",
+      "nothingToReopen": "No closed tabs to reopen",
+      "nothingToUndo": "Nothing to undo",
+      "nothingToRedo": "Nothing to redo",
+      "noPathInWorkspace": "Active file is not inside a workspace folder"
+    },
+    "previewToggleLineNumbers": "Preview line numbers"
+  },
+  "navigate": {
+    "targetMissing": "That location is no longer available."
+  },
+  "files": {
+    "externalReloaded": "File reloaded from disk.",
+    "externalReloadFailed": "Could not reload the file from disk.",
+    "externalAckFailed": "File reloaded, but the watcher ledger could not be updated.",
+    "externalConflict": "This file changed on disk while you have unsaved edits.",
+    "externalReloadPrompt": "This file changed on disk. Reload or keep your current version?",
+    "externalReloadAction": "Reload",
+    "externalKeepAction": "Keep current",
+    "externalDeleted": "This file was deleted on disk. Your content is retained as unsaved.",
+    "externalMoved": "This file was moved on disk. The tab path was updated.",
+    "externalRecreateFailed": "Could not recreate the file on disk.",
+    "externalRecreateIsDirectory": "Cannot recreate: a folder exists at that path.",
+    "autosave": {
+      "failedNotification": "Autosave could not write \"{{name}}\". Autosave paused for this file until you save successfully, or turn autosave off and on again.",
+      "diskChangedNotification": "\"{{name}}\" changed on disk. Autosave paused; resolve the conflict."
+    },
+    "missing": {
+      "banner": "This file is missing on disk. Your content is retained as unsaved.",
+      "recreate": "Recreate",
+      "saveAs": "Save As…",
+      "close": "Close"
+    },
+    "conflict": {
+      "banner": "This file changed on disk while you have unsaved edits. Resolve the conflict before saving.",
+      "panelLabel": "Conflict comparison",
+      "base": "Base",
+      "local": "Local",
+      "disk": "Disk",
+      "pairLocalDisk": "Local vs Disk",
+      "pairLocalBase": "Local vs Base",
+      "pairDiskBase": "Disk vs Base",
+      "diskUpdated": "Disk version updated.",
+      "truncated": "Showing the first 20,000 lines only.",
+      "actionKeepLocal": "Keep local",
+      "actionAcceptDisk": "Accept disk",
+      "actionSaveElsewhere": "Save elsewhere…",
+      "actionOpenMerge": "Open merge",
+      "confirmKeepLocalTitle": "Overwrite file on disk?",
+      "confirmKeepLocalMessage": "Overwrite the file on disk with your local edits. The disk version will be lost.",
+      "confirmKeepLocalAction": "Overwrite with local",
+      "confirmAcceptDiskTitle": "Discard local edits?",
+      "confirmAcceptDiskMessage": "Discard your local edits and load the disk version. Local changes will be lost.",
+      "confirmAcceptDiskAction": "Accept disk",
+      "confirmSaveElsewhereTitle": "Save to a different file?",
+      "confirmSaveElsewhereMessage": "Save your local edits to a different file. This tab will switch to the new path; the original file on disk stays as-is.",
+      "confirmSaveElsewhereAction": "Choose location…",
+      "diskChangedBeforeCommit": "The disk version changed again. Review the updated conflict before overwriting.",
+      "overwriteFailed": "Could not overwrite the file on disk.",
+      "overwriteFailedDiskChanged": "Could not overwrite: the file changed on disk again.",
+      "saveElsewhereFailed": "Could not save the file to the chosen location.",
+      "saveElsewhereSamePath": "Choose a different path. To overwrite the original file, use Keep local.",
+      "mergeEditorLabel": "Merge editor",
+      "mergeBack": "Back to comparison",
+      "mergeApply": "Apply to document",
+      "mergeAutoSummary": "Non-overlapping changes were combined ({{regions}} regions).",
+      "mergeConflictsSummary": "{{count}} conflicting regions need resolution.",
+      "mergeTooLarge": "Document is too large to merge. Use comparison or resolve externally.",
+      "mergeStale": "Disk version changed. Merge recalculated.",
+      "mergeDiscardConfirm": "Discard merge edits and return to comparison?",
+      "mergeHunkStatus": "Conflict {{current}} of {{total}}",
+      "mergeUseLocal": "Use local",
+      "mergeUseDisk": "Use disk",
+      "mergeUseBase": "Use base",
+      "mergeUseBoth": "Use both",
+      "mergeOutputLabel": "Resolved output"
+    },
+    "recovery": {
+      "unavailableBanner": "Crash recovery is not protecting edits. Explicit save still works.",
+      "unavailableNotification": "Crash recovery storage failed. Your files can still be saved explicitly.",
+      "startup": {
+        "title": "Recover unsaved work ({{count}})",
+        "lead": "These snapshots were found from a previous session. Restore, save, or discard each item before continuing.",
+        "empty": "All recovery items resolved. Continue to open your workspace.",
+        "untitled": "Untitled",
+        "generation": {
+          "current": "Current",
+          "previous": "Previous"
+        },
+        "restore": "Restore",
+        "saveAs": "Save As…",
+        "discard": "Discard",
+        "continue": "Continue",
+        "discardConfirmTitle": "Discard recovered work permanently?",
+        "discardConfirmMessage": "This snapshot will be deleted and cannot be recovered.",
+        "discardConfirmAction": "Discard permanently",
+        "corrupt": "This snapshot is corrupt or unavailable. You can discard it.",
+        "readFailed": "Could not read this snapshot.",
+        "restoreFailed": "Could not restore this snapshot. It was kept for retry.",
+        "saveAsFailed": "Could not save this snapshot to disk.",
+        "deleteFailed": "Could not delete this snapshot.",
+        "pathUnavailable": "Original file path is unavailable. Restored as Untitled."
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "search": {
+      "label": "Search settings",
+      "placeholder": "Filter settings…",
+      "noResults": "No matching settings."
+    },
+    "categories": {
+      "label": "Settings categories",
+      "general": "General",
+      "appearance": "Appearance",
+      "editor": "Editor",
+      "preview": "Preview",
+      "files": "Files and Recovery",
+      "privacy": "Privacy",
+      "updates": "Updates",
+      "advanced": "Advanced"
+    },
+    "groups": {
+      "language": "Language",
+      "languageHelper": "Choose the interface language, or follow the operating system.",
+      "appearance": "Theme and motion",
+      "appearanceHelper": "Control app and preview appearance.",
+      "editor": "Editor",
+      "editorHelper": "Defaults for the Markdown editor.",
+      "preview": "Preview",
+      "previewHelper": "How Markdown previews render local content.",
+      "externalChanges": "External changes",
+      "externalChangesHelper": "What happens when a file changes on disk.",
+      "imageAssets": "Image assets",
+      "imageAssetsHelper": "Where pasted or dropped images are stored relative to the open document.",
+      "autosave": "Autosave",
+      "autosaveHelper": "Optional writes back to the original file after idle time.",
+      "recovery": "Recovery",
+      "recoveryHelper": "Crash-recovery snapshots are separate from settings.",
+      "privacy": "Privacy and help",
+      "privacyHelper": "Local-first defaults and in-app privacy documentation.",
+      "updates": "Software updates",
+      "updatesHelper": "Optional checks for signed releases.",
+      "advanced": "Advanced",
+      "advancedHelper": "Experimental or power-user options."
+    },
+    "fields": {
+      "locale": {
+        "label": "Language",
+        "description": "Choose the interface language. System default follows your device and uses English if the language is unavailable. Documents are unchanged."
+      },
+      "appTheme": {
+        "label": "App theme",
+        "description": "Light, dark, or follow the OS for app chrome. Default: System. Does not change the preview theme."
+      },
+      "previewTheme": {
+        "label": "Preview theme",
+        "description": "How the Markdown preview is styled. Reading is the default; Technical is denser. Independent of the app theme."
+      },
+      "reducedMotion": {
+        "label": "Reduced motion",
+        "description": "Limit non-essential animation. System follows the OS preference. Default: System."
+      },
+      "paneOrder": {
+        "label": "Pane order",
+        "description": "Left-to-right order when editor and preview are both visible. Default: Editor | Preview."
+      },
+      "fontFamily": {
+        "label": "Font family",
+        "description": "Monospace used in the Markdown editor. Default: System monospace. Preview body type is set separately."
+      },
+      "fontSizePx": {
+        "label": "Font size (px)",
+        "description": "Size of editor text. Default 14 px. Does not change preview size."
+      },
+      "lineWrapping": {
+        "label": "Line wrapping",
+        "description": "Wrap long lines in the editor. On by default. Large-file overrides can force wrap separately."
+      },
+      "lineNumbers": {
+        "label": "Line numbers",
+        "description": "Show a line-number gutter in the editor. On by default. Large-file overrides can hide it."
+      },
+      "tabSize": {
+        "label": "Tab size",
+        "description": "Columns per tab stop (2, 4, or 8). Default 2. Also sets the width of space-based indents."
+      },
+      "indentWithTabs": {
+        "label": "Indent with tabs",
+        "description": "Insert Tab characters when indenting. Off by default — the editor uses spaces. Tab size still applies."
+      },
+      "highlightActiveLine": {
+        "label": "Highlight active line",
+        "description": "Highlight the line with the cursor. On by default. Large-file overrides can turn this off."
+      },
+      "largeFileOverrides": {
+        "label": "Large files",
+        "description": "When a document is over 100,000 characters, apply these overrides. Defaults: hide line numbers, turn off active-line highlight, and force wrap — all on."
+      },
+      "lfoDisableLineNumbers": {
+        "label": "Disable line numbers for large files",
+        "description": "Hide editor line numbers only when the document is over 100,000 characters. On by default; does not change the normal line-numbers setting."
+      },
+      "lfoDisableActiveLine": {
+        "label": "Disable active-line highlight for large files",
+        "description": "Turn off active-line highlight only when the document is over 100,000 characters. On by default."
+      },
+      "lfoForceWrap": {
+        "label": "Force line wrapping for large files",
+        "description": "Force editor line wrapping only when the document is over 100,000 characters. On by default."
+      },
+      "remoteImagePolicy": {
+        "label": "Remote images",
+        "description": "Ask (the default) shows a blocked placeholder with Unblock this image and Unblock all remote images in this document for this session. Block stays blocked with no unblock actions. Allow loads remote https images. Does not change saved Markdown."
+      },
+      "syncScroll": {
+        "label": "Sync editor and preview scroll",
+        "description": "Keeps editor and preview scroll positions aligned. On by default. Does not merge or rewrite content."
+      },
+      "showFrontMatter": {
+        "label": "Show front matter in preview",
+        "description": "When off, YAML between --- markers is removed from preview rendering so it is not treated as Markdown; there is no separate YAML/TOML preview pane. On by default; the file is unchanged."
+      },
+      "previewLineNumbers": {
+        "label": "Show line numbers in preview",
+        "description": "Off by default. Preview gutter only; does not change editor line numbers."
+      },
+      "previewFontSizePx": {
+        "label": "Preview font size (px)",
+        "description": "Body text size in the Markdown preview. Default 16 px. Does not change the editor."
+      },
+      "previewFontFamily": {
+        "label": "Preview font family",
+        "description": "Typeface for preview body text. Default: System sans-serif. Code blocks stay monospace."
+      },
+      "cleanExternalChange": {
+        "label": "Clean external changes",
+        "description": "When a clean (non-dirty) file changes on disk: auto-reload (default) or ask. Dirty buffers are never discarded automatically."
+      },
+      "autosaveOriginal": {
+        "label": "Autosave to original file",
+        "description": "Off by default. After idle, writes the original file only if it is already saved, dirty, not read-only, and not in conflict; untitled files are not autosaved."
+      },
+      "autosaveIdleMs": {
+        "label": "Autosave idle delay (ms)",
+        "description": "How long the editor must stay idle before an eligible autosave runs. Default 30000 ms (30 seconds). Has no effect while autosave is off."
+      },
+      "preserveLineEndings": {
+        "label": "Preserve line endings",
+        "description": "Keep each file's original LF or CRLF when saving. On by default."
+      },
+      "imageAssetsRelativeDir": {
+        "label": "Image assets folder (relative to document)",
+        "description": "Pasted or dropped images go in a folder next to the document (default assets) so links stay relative. Invalid values (absolute, .., etc.) are reset to assets."
+      },
+      "recoveryEnabled": {
+        "label": "Recovery snapshots",
+        "description": "Keep local crash-recovery copies of unsaved edits. Snapshots are separate from settings and session. On by default."
+      },
+      "recoveryIdleMs": {
+        "label": "Recovery idle delay (ms)",
+        "description": "How long unsaved edits must stay idle before a recovery snapshot is written. Default 2000 ms. Ignored when recovery is off."
+      },
+      "recoveryRetentionDays": {
+        "label": "Recovery retention (days)",
+        "description": "Delete recovery snapshots older than this many days. Default 14. Does not change settings or open documents."
+      },
+      "automaticChecks": {
+        "label": "Automatic update checks",
+        "description": "Check signed releases automatically when online. Off prevents background network checks; About → Check for updates remains available manually. Off by default."
+      },
+      "updateChannel": {
+        "label": "Update channel",
+        "description": "Only the stable channel is available."
+      },
+      "customCss": {
+        "label": "Custom preview CSS",
+        "description": "Local CSS applied only to the Markdown preview. Remote imports, url(), and executable constructs are blocked. Max 64 KiB."
+      }
+    },
+    "customCss": {
+      "disabledNotice": "Custom CSS disabled: unsafe or invalid. Fix the rules or use Reset section.",
+      "errors": {
+        "oversize": "Custom CSS exceeds the 64 KiB size limit.",
+        "import": "@import is not allowed.",
+        "url": "Remote resource functions (url(), image-set(), src()) are not allowed in custom preview CSS.",
+        "expression": "CSS expression() is not allowed.",
+        "behavior": "CSS behavior is not allowed.",
+        "mozBinding": "-moz-binding is not allowed.",
+        "javascript": "javascript: is not allowed in custom CSS.",
+        "globalSelector": "Selectors html, body, :root, and * are not allowed (including inside :is()/:where())."
+      }
+    },
+    "options": {
+      "locale": {
+        "system": "System default",
+        "en": "English",
+        "ru": "Russian",
+        "ar": "Arabic",
+        "es": "Spanish",
+        "fr": "French",
+        "zh": "Chinese (Simplified)"
+      },
+      "previewTheme": {
+        "reading": "Reading",
+        "technical": "Technical"
+      },
+      "reducedMotion": {
+        "system": "System",
+        "on": "On",
+        "off": "Off"
+      },
+      "paneOrder": {
+        "editorPreview": "Editor | Preview",
+        "previewEditor": "Preview | Editor"
+      },
+      "fontFamily": {
+        "systemMono": "System monospace",
+        "platformMono": "Platform monospace"
+      },
+      "previewFontFamily": {
+        "systemSans": "System sans-serif",
+        "serif": "Serif",
+        "systemMono": "System monospace"
+      },
+      "remoteImagePolicy": {
+        "block": "Block",
+        "ask": "Ask",
+        "allow": "Allow"
+      },
+      "cleanExternalChange": {
+        "autoReload": "Auto-reload",
+        "prompt": "Ask me"
+      },
+      "updateChannel": {
+        "stable": "Stable"
+      }
+    },
+    "files": {
+      "clearRecovery": {
+        "label": "Clear all recovery data",
+        "description": "Permanently delete recovery snapshots after confirmation. This does not change settings or open documents.",
+        "confirmTitle": "Clear all recovery data?",
+        "confirmMessage": "All recovery snapshots will be deleted and cannot be undone. Settings and open documents are not changed.",
+        "confirmAction": "Clear recovery data",
+        "success": "Recovery data cleared."
+      }
+    },
+    "privacy": {
+      "helpPrivacy": "Privacy policy",
+      "helpPrivacyDescription": "Open the in-app privacy policy. Does not change settings or send data.",
+      "helpDataSafety": "Data safety and recovery",
+      "helpDataSafetyDescription": "Open the in-app data-safety and recovery article. Does not change settings or recovery data.",
+      "openLogs": {
+        "label": "Open log folder",
+        "description": "Reveal the local diagnostics log directory in your file manager. Does not upload files or change documents.",
+        "success": "Log folder opened."
+      },
+      "clearLogs": {
+        "label": "Clear logs",
+        "description": "After confirmation, delete allowlisted diagnostic logs (app.jsonl and rotated archives). Settings, recovery, and documents are not changed.",
+        "confirmTitle": "Clear diagnostic logs?",
+        "confirmMessage": "Allowlisted log files (app.jsonl and rotated archives) will be deleted. This does not affect your documents, settings, or recovery data.",
+        "confirmAction": "Clear logs",
+        "success": "Cleared {{count}} log file(s)."
+      },
+      "diagnosticsExport": "Export diagnostics…",
+      "diagnosticsExportDescription": "Create a privacy-preserving ZIP with build info, platform, redacted config summary, and optional logs; you choose the save location and nothing is uploaded. Documents, recovery snapshots, and session data are not included.",
+      "diagnosticsExportTitle": "Export diagnostics",
+      "diagnosticsPreviewLoading": "Loading preview…",
+      "diagnosticsIncluded": "Included by default",
+      "diagnosticsExcluded": "Always excluded",
+      "diagnosticsLogFiles": "Log files",
+      "diagnosticsIncludeLogs": "Include logs",
+      "diagnosticsExportConfirm": "Save bundle…",
+      "diagnosticsCancel": "Cancel",
+      "diagnosticsExportSuccess": "Diagnostics bundle saved.",
+      "diagnosticsExportFailed": "Could not export diagnostics.",
+      "diagnosticsDesktopOnly": "Diagnostics actions require the desktop app.",
+      "bundle": {
+        "optionalLogs": "logs/ (optional)",
+        "destination": "Destinations in the app data folder",
+        "contents": "Document contents",
+        "queries": "Search queries",
+        "snippets": "Search results and excerpts",
+        "paths": "Full personal paths",
+        "css": "Custom CSS source",
+        "buffers": "Session buffers"
+      }
+    },
+    "reset": {
+      "section": "Reset section",
+      "sectionDescription": "Restore this section's settings to defaults after confirmation. Session, recovery snapshots, and open documents are not touched.",
+      "all": "Reset all settings",
+      "allDescription": "Restore every setting to defaults after confirmation. Session, recovery snapshots, and open documents are not changed.",
+      "sectionTitle": "Reset {{section}}?",
+      "sectionMessage": "Restore this section to defaults. Other settings stay unchanged. Session and recovery data are not touched.",
+      "allTitle": "Reset all settings?",
+      "allMessage": "Restore every setting to defaults. Session, recovery snapshots, and open documents are not changed.",
+      "confirm": "Reset",
+      "cancel": "Cancel"
+    },
+    "quarantine": {
+      "banner": "Saved settings were invalid and safe defaults are in use. Reset all settings to clear this warning.",
+      "resetAll": "Reset all settings",
+      "resetAllHelpLabel": "Reset all settings (warning banner)",
+      "resetAllDescription": "Invalid saved settings were replaced with safe defaults. Reset all (after confirmation) clears this warning; session and recovery data stay untouched."
+    },
+    "validation": {
+      "rangeHint": "Allowed range: {{min}}–{{max}}.",
+      "clamped": "Value adjusted to {{value}} (allowed {{min}}–{{max}}).",
+      "invalidNumber": "Enter a valid number."
+    },
+    "help": {
+      "close": "Close",
+      "loading": "Loading…",
+      "loadError": "Could not load this article.",
+      "aboutField": "About: {{label}}",
+      "aboutThisSetting": "About this setting"
+    },
+    "errors": {
+      "saveFailed": "Could not save settings.",
+      "resetFailed": "Could not reset settings.",
+      "clearRecoveryFailed": "Could not clear recovery data."
+    }
+  },
+  "editor": {
+    "label": "Markdown source",
+    "imagePaste": {
+      "confirmTitle": "Insert pasted image?",
+      "confirmMessage": "Copy the image into {{relativeDir}}/ next to this document and insert a Markdown image link.",
+      "confirmInsert": "Insert",
+      "confirmCancel": "Cancel",
+      "needsSavedDocument": "Save the document first so images can be stored next to it.",
+      "unsupportedFormat": "That image format is not supported. Use PNG, JPEG, GIF, or WebP.",
+      "tooLarge": "Image is too large (max 16 MiB).",
+      "writeFailed": "Could not save the image file.",
+      "rollbackFailed": "Could not remove the saved image after insert failed. A leftover file may remain in the assets folder.",
+      "onlyFirstImage": "Only the first image was inserted.",
+      "desktopOnly": "Image paste and drop require the desktop app."
+    },
+    "search": {
+      "find": "Find",
+      "replaceWith": "Replace",
+      "next": "Next",
+      "previous": "Previous",
+      "all": "All",
+      "matchCase": "Match case",
+      "regexp": "Regular expression",
+      "wholeWord": "Whole words",
+      "replace": "Replace",
+      "replaceAll": "Replace all",
+      "close": "Close",
+      "currentMatch": "Current match",
+      "onLine": "on line",
+      "replacedOne": "Replaced match on line $",
+      "replacedMany": "Replaced $ matches",
+      "goToLine": "Go to line",
+      "go": "Go"
+    }
+  },
+  "documentFind": {
+    "title": "Find in document",
+    "hint": "Enter text to find",
+    "noResults": "No results",
+    "count": "{{current}} / {{total}}",
+    "countLimited": "{{current}} / {{total}}+ (first {{total}} matches)",
+    "matchCase": "Match case",
+    "previous": "Previous match (Shift+Enter)",
+    "next": "Next match (Enter)",
+    "close": "Close find (Esc)"
+  },
+  "preview": {
+    "title": "Preview",
+    "loading": "Rendering preview…",
+    "error": "Preview could not be rendered.",
+    "paneVisibility": {
+      "label": "Pane visibility",
+      "editor": "Source pane",
+      "preview": "Preview pane",
+      "lastPaneRequired": "At least one pane must stay visible"
+    },
+    "split": {
+      "resize": "Resize source and preview panes"
+    },
+    "code": {
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyAria": "Copy code to clipboard",
+      "copiedAria": "Code copied to clipboard"
+    },
+    "mermaid": {
+      "loading": "Rendering diagram…",
+      "error": "Diagram could not be rendered.",
+      "label": "mermaid",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyAria": "Copy diagram as image",
+      "copiedAria": "Diagram copied to clipboard",
+      "save": "Save",
+      "saveAria": "Save diagram as SVG",
+      "saveDialogTitle": "Save diagram",
+      "copyFailed": "Could not copy diagram.",
+      "saveFailed": "Could not save diagram."
+    },
+    "media": {
+      "saveFailed": "Could not save media.",
+      "saveNotWired": "Saving media is not available in this build.",
+      "tooLarge": "Media is too large (max 16 MiB).",
+      "invalidExtension": "Choose a destination with a matching image extension.",
+      "unsupportedFormat": "Unsupported media format.",
+      "writeFailed": "Could not write the media file."
+    },
+    "svg": {
+      "invalid": "SVG could not be displayed.",
+      "blocked": "SVG was blocked for security."
+    },
+    "alert": {
+      "note": "Note",
+      "tip": "Tip",
+      "important": "Important",
+      "warning": "Warning",
+      "caution": "Caution"
+    },
+    "link": {
+      "blocked": "Blocked link"
+    },
+    "image": {
+      "remoteBlocked": "Remote image blocked by policy",
+      "unblockThis": "Unblock this image",
+      "unblockThisAria": "Unblock this image",
+      "unblockAll": "Unblock all remote images in this document",
+      "unblockAllAria": "Unblock all remote images in this document",
+      "missing": "Image unavailable",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyAria": "Copy image",
+      "copiedAria": "Image copied to clipboard",
+      "save": "Save",
+      "saveAria": "Save image",
+      "saveDialogTitle": "Save image",
+      "copyFailed": "Could not copy image.",
+      "saveFailed": "Could not save image."
+    },
+    "editing": {
+      "blockLabel": "Edit rendered text",
+      "useSource": "Select text within a single paragraph, heading, list item or table cell. Nothing was changed.",
+      "openSource": "Open source",
+      "dismiss": "Dismiss",
+      "append": "Add paragraph",
+      "startWriting": "Start writing",
+      "newParagraph": "New paragraph",
+      "largeDocument": "Edit this large document in Source. Preview remains available."
+    }
+  },
+  "notifications": {
+    "dismiss": "Dismiss"
+  },
+  "export": {
+    "html": {
+      "title": "Export as HTML",
+      "pageTitle": "Page title",
+      "theme": "Theme",
+      "themeReading": "Reading",
+      "themeTechnical": "Technical",
+      "assetMode": "Images",
+      "assetPortable": "Portable",
+      "assetLinked": "Linked",
+      "assetOmit": "Omit",
+      "includeFrontMatter": "Include front matter",
+      "includeSourceFilename": "Include source filename",
+      "includeExportDate": "Include export date",
+      "includeCustomCss": "Include custom CSS",
+      "cancel": "Cancel",
+      "export": "Export",
+      "exporting": "Exporting…",
+      "success": "HTML export completed.",
+      "successWithWarnings": "HTML exported with {{count}} warning(s): {{detail}}",
+      "imageOmitted": "Image omitted",
+      "errors": {
+        "invalidExtension": "Choose an .html or .htm destination.",
+        "sameAsSource": "Cannot overwrite the open Markdown file with an HTML export.",
+        "desktopOnly": "HTML export requires the desktop app."
+      },
+      "warnings": {
+        "imageOmittedNoDocumentPath": "An image was omitted (no document path).",
+        "imageOmittedUnsupportedType": "An image was omitted (unsupported type).",
+        "imageOmittedUnauthorized": "An image was omitted (unauthorized or unresolved).",
+        "imageOmittedTooLarge": "An image was omitted (too large).",
+        "imageOmittedBudgetExceeded": "An image was omitted (embed size budget).",
+        "imageOmittedCopyLimit": "An image was omitted (copy limit).",
+        "remoteImageOmitted": "A remote image was omitted.",
+        "remoteImageOmittedAskPolicy": "A remote image was omitted (ask policy).",
+        "customCssExcluded": "Custom CSS was excluded (failed validation).",
+        "mermaidRenderFailed": "A Mermaid diagram could not be rendered.",
+        "codeHighlightUnavailable": "Code highlighting was unavailable.",
+        "assetCopyFailed": "An asset copy failed.",
+        "katexFontsUnavailable": "KaTeX fonts fell back to system fonts."
+      }
+    }
+  },
+  "print": {
+    "title": "Print",
+    "pageTitle": "Page title",
+    "theme": "Theme",
+    "themeReading": "Reading",
+    "themeTechnical": "Technical",
+    "pageSize": "Page size",
+    "pageSizeA4": "A4",
+    "pageSizeLetter": "Letter",
+    "pageSizeLegal": "Legal",
+    "margins": "Margins",
+    "marginsDefault": "Default (20 mm)",
+    "marginsNarrow": "Narrow (10 mm)",
+    "marginsModerate": "Moderate (15 mm)",
+    "marginsWide": "Wide (25 mm)",
+    "includeFrontMatter": "Include front matter",
+    "includeSourceFilename": "Include source filename",
+    "includePrintDate": "Include print date",
+    "includeCustomCss": "Include custom CSS",
+    "saveAsPdfHint": "Choose “Save as PDF” in the system print dialog to create a PDF.",
+    "cancel": "Cancel",
+    "print": "Print…",
+    "preparing": "Preparing…",
+    "warningsTitle": "Prepared with {{count}} warning(s):",
+    "footer": {
+      "source": "Source:",
+      "printedAt": "Printed:"
+    },
+    "errors": {
+      "prepareFailed": "The document could not be prepared for printing.",
+      "printUnavailable": "This window could not open a print dialog. Export the document as HTML and print it from your browser instead."
+    }
+  },
+  "nativeMenu": {
+    "file": "File",
+    "edit": "Edit",
+    "view": "View",
+    "navigate": "Navigate",
+    "window": "Window",
+    "help": "Help",
+    "selectAll": "Select All",
+    "services": "Services",
+    "hide": "Hide Markdown Workspace",
+    "hideOthers": "Hide Others",
+    "showAll": "Show All",
+    "quit": "Quit Markdown Workspace",
+    "fullscreen": "Toggle Full Screen",
+    "bringAllToFront": "Bring All to Front",
+    "exit": "Exit"
+  },
+  "nativeDialog": {
+    "markdownFiles": "Markdown files",
+    "confirmFolder": "Add ‘{{name}}’ to this workspace?",
+    "selectedFolder": "the selected folder",
+    "allFiles": "All files"
+  }
+}

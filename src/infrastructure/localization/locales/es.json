@@ -1,0 +1,1209 @@
+{
+  "shell": {
+    "activityRail": {
+      "label": "Actividad",
+      "explorer": "Explorador",
+      "search": "Buscar",
+      "settings": "Ajustes",
+      "aboutMe": "Sobre mí"
+    },
+    "sidebar": {
+      "title": "Explorador",
+      "empty": "No hay ningún espacio de trabajo abierto.",
+      "recent": "Archivos recientes",
+      "roots": "Carpetas raíz",
+      "rootsEmpty": "Aún no has añadido carpetas.",
+      "addFolder": "Añadir carpeta",
+      "removeRoot": "Quitar {{name}}",
+      "removeRootAction": "Quitar",
+      "moveRootUp": "Subir {{name}}",
+      "moveRootDown": "Bajar {{name}}",
+      "rootUnavailable": "No disponible",
+      "resize": "Ajustar el ancho del panel lateral",
+      "autoSize": "Ajustar secciones al contenido",
+      "resizeSection": "Ajustar la altura de la sección {{name}}",
+      "resizeHint": "Arrastra para ajustar la altura o usa las flechas arriba y abajo (con Mayús para avanzar más), Inicio o Fin. Haz doble clic o pulsa Intro para ajustar todas las secciones al contenido.",
+      "fileActions": "Acciones de archivo",
+      "hide": "Ocultar panel lateral",
+      "show": "Mostrar panel lateral"
+    },
+    "fileTree": {
+      "title": "Archivos",
+      "label": "Árbol de archivos del espacio de trabajo",
+      "filter": "Filtrar archivos",
+      "filterPlaceholder": "Filtrar por nombre…",
+      "empty": "No hay archivos que mostrar.",
+      "loading": "Cargando…",
+      "error": "No se pudo cargar la carpeta",
+      "loadMore": "Cargar más…",
+      "rootLabel": "Carpeta raíz {{name}}",
+      "folderLabel": "Carpeta {{name}}",
+      "fileLabel": "Archivo {{name}}",
+      "contextMenu": "Acciones de archivo",
+      "newFile": "Nuevo archivo",
+      "newFolder": "Nueva carpeta",
+      "revealInFileManager": "Mostrar en el gestor de archivos",
+      "rename": "Cambiar nombre",
+      "move": "Mover…",
+      "duplicate": "Duplicar",
+      "trash": "Mover a la papelera",
+      "movePrompt": "Elige la carpeta de destino",
+      "trashConfirmTitle": "¿Mover a la papelera?",
+      "trashConfirmMessage": "¿Quieres mover «{{name}}» a la papelera?",
+      "trashConfirmAction": "Mover a la papelera",
+      "trashConfirmCancel": "Cancelar",
+      "renamePrompt": "Nuevo nombre",
+      "renameConfirm": "Cambiar nombre",
+      "linkedFile": "Enlace al archivo {{name}}",
+      "linkedFolder": "Enlace a la carpeta {{name}}. Abre la carpeta original para explorarla."
+    },
+    "outline": {
+      "title": "Esquema",
+      "label": "Esquema del documento",
+      "empty": "Este documento no tiene encabezados.",
+      "noDocument": "Abre un documento para ver su esquema."
+    },
+    "diagnostics": {
+      "title": "Diagnóstico",
+      "label": "Diagnóstico de enlaces",
+      "sourceLabel": "Diagnóstico del código fuente",
+      "problemsLabel": "Problemas",
+      "expand": "Abrir en un panel flotante",
+      "collapse": "Acoplar al panel lateral",
+      "expandAria": "Abrir el diagnóstico en un panel flotante",
+      "collapseAria": "Cerrar panel flotante",
+      "empty": "Sin problemas.",
+      "noDocument": "Abre un documento para ver los problemas.",
+      "scanning": "Buscando problemas…",
+      "paused": "El análisis está en pausa por el tamaño del documento.",
+      "scanNow": "Analizar ahora",
+      "error": "No se pudo completar el diagnóstico.",
+      "previewError": "Error al generar la vista previa",
+      "line": "Lín. {{line}}",
+      "severityError": "Error",
+      "severityWarning": "Aviso",
+      "severityInfo": "Info",
+      "apply": "Aplicar",
+      "applyAria": "Aplicar la corrección «{{title}}»",
+      "applyFailed": "No se pudo aplicar la corrección. Es posible que el texto haya cambiado.",
+      "rowAria": "{{severity}}. {{kind}}. {{detail}}. Línea {{line}}",
+      "kindMissing": "No se encuentra",
+      "kindOutsideScope": "Fuera del ámbito autorizado",
+      "kindCaseMismatch": "Diferencias de mayúsculas",
+      "kindUnresolvedAnchor": "Ancla no encontrada",
+      "kindInvalidEncoding": "Codificación no válida",
+      "kindMissingReference": "Falta la referencia",
+      "kindMissingImageRef": "Falta la referencia de la imagen",
+      "kindLinkMissingParen": "Falta ) en el enlace",
+      "kindLinkMissingBracket": "Falta ] en el enlace",
+      "kindImageMissingParen": "Falta ) en la imagen",
+      "kindImageMissingBracket": "Falta ] en la imagen",
+      "kindUnterminatedTitle": "Título sin cerrar",
+      "kindInvalidAutolink": "Enlace automático no válido",
+      "kindBlockedScheme": "Esquema bloqueado",
+      "kindUnsafeUrl": "URL no segura",
+      "kindSuspiciousRemote": "Destino remoto sospechoso",
+      "kindUnclosedFence": "Bloque de código sin cerrar",
+      "kindUnclosedComment": "Comentario sin cerrar",
+      "kindUnclosedMath": "Fórmula sin cerrar",
+      "kindHeadingJump": "Salto de nivel de encabezado",
+      "kindDuplicateHeading": "Encabezado duplicado",
+      "kindTrailingWhitespace": "Espacios al final de la línea",
+      "kindListIndent": "Sangría de la lista",
+      "kindListNumbering": "Numeración de la lista",
+      "kindUnmatchedBold": "Negrita sin pareja",
+      "kindUnmatchedItalic": "Cursiva sin pareja",
+      "kindUnclosedInlineCode": "Código en línea sin cerrar",
+      "kindEmptyHeading": "Encabezado vacío",
+      "kindMismatchedHtmlTag": "Etiquetas HTML que no coinciden",
+      "kindStructureOther": "Estructura",
+      "kindOther": "Problema con el enlace",
+      "kindEmphasis": "Marcas de énfasis sin pareja",
+      "kindTableDelimiter": "Separador de tabla no válido",
+      "kindTableColumns": "Número desigual de columnas",
+      "kindQuote": "Cita interrumpida",
+      "kindDetails": "Bloque de detalles sin cerrar",
+      "kindFootnote": "Falta la nota al pie",
+      "kindDuplicateDefinition": "Definición duplicada",
+      "kindHeadingSpace": "Falta un espacio en el encabezado",
+      "unchecked": "Enlaces locales sin verificar ({{count}})",
+      "fix": {
+        "scope": "Añade la carpeta que contiene los archivos enlazados para verificarlos.",
+        "missing": "Comprueba el nombre del archivo y la ruta relativa o restaura el archivo que falta.",
+        "case": "Usa las mismas mayúsculas y minúsculas que en el nombre del archivo del disco.",
+        "anchor": "Usa el ancla de un encabezado existente.",
+        "encoding": "Escribe dos dígitos hexadecimales después de cada signo de porcentaje.",
+        "reference": "Añade la definición de referencia correspondiente o corrige la etiqueta.",
+        "paren": "Inserta un paréntesis de cierre.",
+        "bracket": "Inserta un corchete de cierre.",
+        "title": "Cierra las comillas del título del enlace.",
+        "autolink": "Sustituye los espacios de la URL por %20.",
+        "unsafe": "Quita el enlace o usa una dirección HTTPS de confianza.",
+        "remote": "Sustituye la dirección .invalid por una URL real.",
+        "fence": "Cerrar bloque de código",
+        "block": "Cierra el bloque al final del documento.",
+        "heading": "Usa el siguiente nivel de encabezado.",
+        "duplicate": "Asigna un nombre único a este encabezado.",
+        "whitespace": "Quita los espacios sobrantes y conserva los saltos de línea.",
+        "indent": "Alinea el elemento de la lista anidada.",
+        "number": "Continúa la numeración en orden.",
+        "space": "Inserta un espacio después de las marcas de encabezado.",
+        "inline": "Cierra las marcas de formato al final de la línea.",
+        "emphasis": "Usa las mismas marcas a ambos lados del texto o antepón una barra invertida a cada marca que quieras mostrar literalmente.",
+        "code": "Usa el mismo número de acentos graves a ambos lados del código.",
+        "separator": "Incluye un separador como | --- | --- | debajo del encabezado.",
+        "columns": "Usa el mismo número de celdas que en la fila de encabezado.",
+        "quote": "Inicia la línea con > para continuar la cita.",
+        "html": "Empareja las etiquetas de apertura y cierre respetando el orden de anidación.",
+        "footnote": "Añade una definición de nota al pie con la misma etiqueta.",
+        "definition": "Cambia el nombre de la definición duplicada o elimínala.",
+        "empty": "Añade un título o quita las marcas de encabezado."
+      }
+    },
+    "search": {
+      "title": "Buscar",
+      "label": "Buscar en el espacio de trabajo",
+      "query": "Texto de búsqueda",
+      "queryPlaceholder": "Buscar en el espacio de trabajo…",
+      "options": "Opciones de búsqueda",
+      "caseSensitive": "Distinguir mayúsculas",
+      "wholeWord": "Palabras completas",
+      "regex": "Expresión regular",
+      "glob": "Patrón de archivo",
+      "globPlaceholder": "*.md",
+      "cancel": "Cancelar",
+      "loading": "Buscando…",
+      "error": "Error de búsqueda.",
+      "noResults": "No hay coincidencias.",
+      "prompt": "Escribe para buscar en los archivos del espacio de trabajo.",
+      "results": "Resultados de búsqueda",
+      "resultCount": "Coincidencias encontradas ({{count}})",
+      "truncated": "Se muestran las primeras {{limit}} coincidencias.",
+      "line": "Línea {{line}}"
+    },
+    "quickOpen": {
+      "title": "Apertura rápida",
+      "label": "Abrir archivo rápidamente",
+      "placeholder": "Escribe un nombre de archivo…",
+      "loading": "Indexando los archivos del espacio de trabajo…",
+      "error": "No se pudieron indexar los archivos del espacio de trabajo.",
+      "noResults": "No hay archivos que coincidan.",
+      "truncated": "Solo se muestra parte de la lista de archivos.",
+      "results": "Resultados de apertura rápida",
+      "close": "Cerrar la apertura rápida"
+    },
+    "commandPalette": {
+      "title": "Paleta de comandos",
+      "label": "Ejecutar un comando",
+      "placeholder": "Escribe un comando…",
+      "noResults": "No hay comandos que coincidan.",
+      "results": "Resultados de comandos",
+      "close": "Cerrar la paleta de comandos",
+      "categories": {
+        "file": "Archivo",
+        "edit": "Editar",
+        "view": "Ver",
+        "navigate": "Navegar",
+        "format": "Formato",
+        "search": "Buscar",
+        "window": "Ventana",
+        "help": "Ayuda",
+        "app": "Aplicación"
+      }
+    },
+    "tabs": {
+      "label": "Pestañas de documentos",
+      "placeholder": "No hay documentos abiertos",
+      "close": "Cerrar {{name}}",
+      "conflict": "{{name}} — conflicto",
+      "missing": "{{name}} — no se encuentra"
+    },
+    "toolbar": {
+      "title": "Barra de herramientas",
+      "new": "Nuevo",
+      "open": "Abrir",
+      "save": "Guardar",
+      "formatting": "Formato",
+      "history": "Historial",
+      "insertAlert": "Insertar alerta",
+      "formatGroup": {
+        "emphasis": "Énfasis",
+        "headings": "Encabezados",
+        "lists": "Listas",
+        "insert": "Insertar",
+        "blocks": "Bloques",
+        "suite": "Más"
+      },
+      "showUnsavedChanges": "Mostrar cambios sin guardar",
+      "bold": "Negrita",
+      "italic": "Cursiva",
+      "code": "Código en línea",
+      "h1": "Encabezado 1",
+      "h2": "Encabezado 2",
+      "list": "Lista con viñetas",
+      "link": "Enlace"
+    },
+    "content": {
+      "emptyTitle": "Te damos la bienvenida a Markdown Workspace",
+      "emptyDescription": "Abre un archivo o una carpeta para empezar.",
+      "loading": "Cargando documentos…",
+      "readOnly": "Este archivo es de solo lectura. Usa «Guardar como» para crear una copia editable."
+    },
+    "statusBar": {
+      "label": "Estado",
+      "ready": "Listo",
+      "saved": "Guardado",
+      "dirty": "Modificado",
+      "readOnly": "Solo lectura",
+      "conflict": "Conflicto",
+      "missing": "No se encuentra",
+      "lineCol": "Lín. {{line}}, col. {{col}}",
+      "counts": "Palabras {{words}} · Caracteres {{chars}}",
+      "countsWithSelection": "Palabras {{words}} · Caracteres {{chars}} · Selección {{selection}}",
+      "encoding": "{{encoding}} · {{newline}}",
+      "theme": "Tema {{theme}}",
+      "problems": "Problemas ({{count}})",
+      "paneBoth": "Ambos",
+      "paneEditor": "Código fuente",
+      "panePreview": "Vista previa",
+      "largeFile": "Archivo grande",
+      "previewError": "Error de vista previa",
+      "recoveryPending": "Recuperación pendiente",
+      "recoveryProtected": "Copia de recuperación al día",
+      "recoveryUnavailable": "Recuperación no disponible",
+      "unsavedHighlightTruncated": "Solo se muestran algunas marcas de cambios sin guardar"
+    },
+    "closePrompt": {
+      "title": "¿Guardar los cambios?",
+      "unsaved": "Este documento tiene cambios sin guardar.",
+      "conflict": "Este documento tiene un conflicto sin resolver.",
+      "save": "Guardar",
+      "review": "Revisar conflicto",
+      "discard": "No guardar",
+      "cancel": "Cancelar"
+    }
+  },
+  "help": {
+    "hub": {
+      "title": "Ayuda",
+      "close": "Cerrar la ayuda",
+      "navLabel": "Secciones de ayuda",
+      "sections": {
+        "home": "Temas",
+        "shortcuts": "Atajos"
+      },
+      "topics": {
+        "gettingStarted": "Primeros pasos",
+        "gettingStartedDesc": "Abre un archivo, elige cómo ver los paneles, guarda tu trabajo, abre una carpeta y gestiona los cambios externos.",
+        "shortcuts": "Atajos de teclado",
+        "shortcutsDesc": "Busca comandos y consulta sus atajos para esta plataforma.",
+        "privacy": "Privacidad",
+        "privacyDesc": "Descubre qué datos se guardan localmente y cuáles nunca salen de tu equipo.",
+        "dataSafety": "Seguridad y recuperación de datos",
+        "dataSafetyDesc": "Guardado atómico, conflictos y recuperación tras un cierre inesperado."
+      },
+      "shortcutSearch": "Buscar atajos",
+      "shortcutSearchPlaceholder": "Filtrar por nombre o tecla…",
+      "shortcutNoResults": "No hay atajos que coincidan.",
+      "shortcutCount": "Atajos ({{count}})"
+    },
+    "onboarding": {
+      "title": "Te damos la bienvenida a Markdown Workspace",
+      "dismiss": "Cerrar",
+      "skip": "Omitir",
+      "back": "Atrás",
+      "next": "Siguiente",
+      "done": "Empezar",
+      "stepOf": "Paso {{current}} de {{total}}",
+      "steps": {
+        "openFile": {
+          "title": "Abre un archivo Markdown",
+          "body": "Selecciona Archivo → Abrir o pulsa el botón Abrir de la barra de herramientas para cargar un archivo .md. Se abrirá en la vista previa, donde puedes editar el texto directamente. Abre el panel Código fuente para ver el Markdown original."
+        },
+        "switchModes": {
+          "title": "Elige cómo ver los paneles",
+          "body": "Elige «Mostrar solo la vista previa», «Mostrar ambos paneles» o «Mostrar solo el código fuente» (⌘1 / ⌘2 / ⌘3). Escribe en la vista previa y consulta el Markdown original en el panel Código fuente."
+        },
+        "save": {
+          "title": "Guarda tu trabajo",
+          "body": "Al guardar, la aplicación comprueba la huella del archivo y lo reemplaza en una sola operación para evitar sobrescribir cambios imprevistos en el disco."
+        },
+        "openFolder": {
+          "title": "Abre una carpeta",
+          "body": "Añade una carpeta al espacio de trabajo para explorar su contenido desde el panel lateral."
+        },
+        "externalChanges": {
+          "title": "Cambios externos",
+          "body": "Si un archivo cambia en el disco y no tienes cambios pendientes, se puede volver a cargar automáticamente. Si has hecho cambios, se conservarán y podrás resolver los conflictos."
+        }
+      }
+    }
+  },
+  "about": {
+    "title": "Acerca de",
+    "close": "Cerrar",
+    "sections": {
+      "application": "Aplicación"
+    },
+    "productName": "Markdown Workspace",
+    "loading": "Cargando información de compilación…",
+    "loadError": "No se pudo cargar la información de compilación.",
+    "desktopOnly": "La sección «Acerca de» solo está disponible en la aplicación de escritorio.",
+    "unknown": "Desconocido",
+    "copyright": "Copyright 2026 Aleksandr Safiullin.",
+    "thirdPartyStub": "Consulta los componentes de código abierto que utiliza Markdown Workspace en «Avisos de terceros».",
+    "thirdPartyOpenFailed": "No se pudieron abrir los avisos de terceros.",
+    "author": {
+      "dialogTitle": "Sobre mí",
+      "profileLabel": "Perfil de Aleksandr Safiullin",
+      "contactTitle": "Hablemos",
+      "invitation": "¿Tienes algún comentario o idea? Escríbeme, sigue mi trabajo o pásate a saludar.",
+      "appsTitle": "Mis apps para iPhone",
+      "appStore": "App Store · iPhone",
+      "linksLabel": "Enlaces del autor",
+      "openFailed": "No se pudo abrir el enlace del autor.",
+      "links": {
+        "github": "GitHub",
+        "linkedin": "LinkedIn",
+        "website": "Sitio web",
+        "travelTracker": "Travel & Residency Tracker",
+        "grindpay": "GrindPay: Salary & Expenses"
+      },
+      "bio": "Soy el desarrollador de Markdown Workspace. También creo aplicaciones para iPhone."
+    },
+    "copySuccess": "Se ha copiado la información de compilación al portapapeles.",
+    "copyFailed": "No se pudo copiar la información de compilación.",
+    "fields": {
+      "version": "Versión",
+      "gitCommit": "Commit de Git",
+      "buildTimeUtc": "Fecha y hora de compilación (UTC)",
+      "targetTriple": "Destino",
+      "updateChannel": "Canal de actualizaciones",
+      "updateStatus": "Estado de la actualización"
+    },
+    "actions": {
+      "copyBuildInfo": "Copiar datos de compilación",
+      "openThirdPartyNotices": "Avisos de terceros…",
+      "openPrivacy": "Privacidad y diagnóstico…",
+      "checkUpdates": "Buscar actualizaciones",
+      "installUpdate": "Instalar y reiniciar",
+      "deferUpdate": "Posponer"
+    },
+    "updater": {
+      "manualBeta": "Para actualizar la versión beta, descarga y ejecuta el instalador más reciente.",
+      "availableTitle": "Ya está disponible la versión {version}",
+      "noNotes": "No hay notas de la versión.",
+      "status": {
+        "idle": "Aún no se ha comprobado",
+        "checking": "Buscando actualizaciones…",
+        "upToDate": "Tienes la última versión.",
+        "available": "Actualización {version} disponible",
+        "installing": "Descargando e instalando…",
+        "deferred": "Actualización pospuesta."
+      },
+      "errors": {
+        "disabled": "La búsqueda de actualizaciones está desactivada en Ajustes → Actualizaciones.",
+        "browserOnly": "Solo puedes buscar actualizaciones en la aplicación de escritorio.",
+        "offline": "No se pudo contactar con el servidor de actualizaciones. Comprueba tu conexión.",
+        "network": "Un error de red impidió buscar actualizaciones.",
+        "signature": "Se rechazó la actualización porque no se pudo verificar la firma. La instalación actual sigue intacta.",
+        "malformed": "Se rechazó la actualización por un error de formato en el manifiesto. La instalación actual sigue intacta.",
+        "platformMismatch": "No hay actualizaciones compatibles con esta plataforma o arquitectura.",
+        "dirtyBlocked": "Guarda o descarta los cambios pendientes antes de instalar la actualización.",
+        "cancelled": "Actualización cancelada.",
+        "unknown": "No se pudieron buscar actualizaciones."
+      }
+    }
+  },
+  "errors": {
+    "startupTitle": "No se pudo iniciar Markdown Workspace",
+    "startupDescription": "La aplicación falló al iniciarse. Consulta los detalles a continuación.",
+    "boundaryTitle": "Algo salió mal",
+    "boundaryDescription": "Se produjo un error inesperado en la interfaz.",
+    "reload": "Volver a cargar la aplicación",
+    "settingsQuarantined": "Se han restablecido los ajustes porque el archivo guardado no era válido.",
+    "workspaceDuplicateRoot": "Esta carpeta ya está en el espacio de trabajo.",
+    "workspaceNestedRoot": "Esta carpeta contiene otra carpeta raíz del espacio de trabajo o está dentro de ella.",
+    "workspaceInvalidReorder": "No se pudieron reordenar las carpetas raíz.",
+    "workspaceInvalidRootId": "El identificador de la carpeta raíz no es válido.",
+    "workspaceDuplicateRootId": "Ya existe una carpeta raíz con este identificador.",
+    "pathAlreadyExists": "Ese nombre ya está en uso en esta carpeta.",
+    "crossRootMove": "Solo puedes mover elementos dentro de la misma carpeta raíz.",
+    "fileOperationFailed": "No se pudo completar la operación con el archivo.",
+    "dialogDesktopOnly": "Los cuadros de diálogo de archivos requieren la aplicación de escritorio.",
+    "webOpenTooLarge": "El archivo es demasiado grande para abrirlo en el navegador (máximo 32 MB).",
+    "webDirectoryPickerUnsupported": "Este navegador no permite abrir carpetas. Prueba con Chrome, Edge o la aplicación de escritorio.",
+    "permissionDenied": "No tienes permiso para modificar esta ubicación.",
+    "fileNotFound": "No se encontró el archivo o la carpeta.",
+    "invalidPath": "La ruta no es válida.",
+    "outsideAuthorizedScope": "Esa ubicación está fuera del espacio de trabajo autorizado.",
+    "unknown": "Algo salió mal.",
+    "readFailed": "No se pudo leer el archivo.",
+    "writeFailed": "No se pudo escribir en el archivo.",
+    "invalidSettings": "Los ajustes no son válidos.",
+    "invalidArgument": "Los argumentos de la solicitud no son válidos.",
+    "watchFailed": "No se pudieron supervisar los cambios del archivo.",
+    "diskChanged": "El archivo ha cambiado en el disco.",
+    "recoveryUnavailable": "El almacenamiento de recuperación tras cierres inesperados no está disponible.",
+    "exportFailed": "No se pudo completar la exportación a HTML.",
+    "unsupportedEncoding": "La codificación del archivo no es compatible o el texto no es UTF-8 válido.",
+    "atomicReplaceFailed": "No se pudo guardar el archivo de forma segura. Inténtalo de nuevo.",
+    "searchFailed": "No se pudo completar la búsqueda."
+  },
+  "startupArgs": {
+    "openFailed": "No se pudo abrir el archivo indicado al iniciar la aplicación.",
+    "pathMissing": "No se encontró la ruta de inicio.",
+    "unsupportedPath": "La ruta de inicio no corresponde a un archivo Markdown ni a una carpeta.",
+    "handshakeFailed": "No se pudieron recibir los argumentos de inicio del entorno de escritorio.",
+    "workspaceRestoreFailed": "No se pudieron restaurar las carpetas del espacio de trabajo. Se usarán las rutas de inicio siempre que sea posible."
+  },
+  "commands": {
+    "unavailable": "«{{label}}» aún no está disponible.",
+    "fileNew": "Nuevo archivo",
+    "fileOpen": "Abrir…",
+    "fileOpenFolder": "Abrir carpeta…",
+    "fileSave": "Guardar",
+    "fileSaveAs": "Guardar como…",
+    "fileSaveAll": "Guardar todo",
+    "fileExportHtml": "Exportar como HTML…",
+    "filePrint": "Imprimir…",
+    "fileClose": "Cerrar",
+    "fileReopenClosedTab": "Volver a abrir la pestaña cerrada",
+    "fileRevealInOs": "Mostrar en el gestor de archivos",
+    "saveAllSkippedConflicts": "Documentos omitidos por conflictos ({{count}}).",
+    "reopenClosedTabMissing": "Ese archivo ya no está disponible.",
+    "editUndo": "Deshacer",
+    "editRedo": "Rehacer",
+    "editCut": "Cortar",
+    "editCopy": "Copiar",
+    "editPaste": "Pegar",
+    "editFind": "Buscar…",
+    "searchWorkspace": "Buscar en el espacio de trabajo",
+    "quickOpen": "Apertura rápida",
+    "viewToggleSidebar": "Mostrar u ocultar el panel lateral",
+    "viewSettings": "Ajustes",
+    "viewToggleEditor": "Mostrar u ocultar el código fuente",
+    "viewTogglePreview": "Mostrar u ocultar la vista previa",
+    "viewToggleUnsavedHighlight": "Mostrar cambios sin guardar",
+    "viewPanesPreviewOnly": "Mostrar solo la vista previa",
+    "viewPanesBoth": "Mostrar ambos paneles",
+    "viewPanesEditorOnly": "Mostrar solo el código fuente",
+    "viewThemeLight": "Tema claro",
+    "viewThemeDark": "Tema oscuro",
+    "viewThemeSystem": "Tema del sistema",
+    "editorToggleLineWrap": "Activar o desactivar el ajuste de línea",
+    "editorToggleLineNumbers": "Números de línea del código fuente",
+    "editorToggleActiveLineHighlight": "Activar o desactivar el resaltado de la línea actual",
+    "navigateBack": "Atrás",
+    "navigateForward": "Adelante",
+    "formatBold": "Negrita",
+    "formatItalic": "Cursiva",
+    "formatStrikethrough": "Tachado",
+    "formatInlineCode": "Código en línea",
+    "formatFencedCode": "Bloque de código",
+    "formatLink": "Insertar enlace",
+    "formatImage": "Insertar imagen",
+    "formatBlockquote": "Cita en bloque",
+    "formatOrderedList": "Lista numerada",
+    "formatUnorderedList": "Lista con viñetas",
+    "formatTaskList": "Lista de tareas",
+    "formatHeading1": "Encabezado 1",
+    "formatHeading2": "Encabezado 2",
+    "formatHeading3": "Encabezado 3",
+    "formatHorizontalRule": "Línea horizontal",
+    "formatTable": "Insertar tabla",
+    "formatInlineMath": "Fórmula en línea",
+    "formatDisplayMath": "Fórmula en bloque",
+    "formatMermaidFence": "Diagrama de Mermaid",
+    "formatFootnote": "Insertar nota al pie",
+    "formatHtmlDetails": "Insertar sección desplegable",
+    "formatSuperscript": "Superíndice",
+    "formatSubscript": "Subíndice",
+    "formatAlertNote": "Insertar nota",
+    "formatAlertTip": "Insertar consejo",
+    "formatAlertImportant": "Insertar aviso importante",
+    "formatAlertWarning": "Insertar advertencia",
+    "formatAlertCaution": "Insertar aviso de precaución",
+    "windowMinimize": "Minimizar",
+    "windowZoom": "Zoom",
+    "workRevealInTree": "Mostrar en el árbol de archivos",
+    "helpAbout": "Acerca de Markdown Workspace",
+    "helpDocumentation": "Documentación",
+    "helpGettingStarted": "Primeros pasos",
+    "commandPalette": "Paleta de comandos",
+    "reasons": {
+      "noActiveDocument": "No hay ningún documento activo",
+      "conflict": "Resuelve el conflicto primero",
+      "readOnly": "El documento es de solo lectura",
+      "nothingBack": "No hay ubicaciones anteriores",
+      "nothingForward": "No hay ubicaciones siguientes",
+      "notAvailableYet": "Aún no disponible",
+      "desktopShellRequired": "Solo disponible en la aplicación de escritorio",
+      "editorFocusRequired": "Selecciona un área de escritura",
+      "editorNotVisible": "Muestra el código fuente para buscar",
+      "formatEditorNotVisible": "Abre el código fuente para dar formato a este documento grande",
+      "lastPaneRequired": "Debe quedar al menos un panel visible",
+      "nothingToSave": "No hay cambios que guardar",
+      "nothingToReopen": "No hay pestañas cerradas que volver a abrir",
+      "nothingToUndo": "No hay nada que deshacer",
+      "nothingToRedo": "No hay nada que rehacer",
+      "noPathInWorkspace": "El archivo activo no está en ninguna carpeta del espacio de trabajo"
+    },
+    "previewToggleLineNumbers": "Números de línea de la vista previa"
+  },
+  "navigate": {
+    "targetMissing": "Esa ubicación ya no está disponible."
+  },
+  "files": {
+    "externalReloaded": "Se ha vuelto a cargar el archivo desde el disco.",
+    "externalReloadFailed": "No se pudo volver a cargar el archivo desde el disco.",
+    "externalAckFailed": "Se ha vuelto a cargar el archivo, pero no se pudo actualizar el registro de cambios externos.",
+    "externalConflict": "El archivo ha cambiado en el disco y tienes cambios sin guardar.",
+    "externalReloadPrompt": "El archivo ha cambiado en el disco. ¿Quieres volver a cargarlo o conservar la versión actual?",
+    "externalReloadAction": "Volver a cargar",
+    "externalKeepAction": "Conservar la actual",
+    "externalDeleted": "El archivo se ha eliminado del disco. Su contenido se conserva como documento sin guardar.",
+    "externalMoved": "El archivo se ha movido en el disco. Se ha actualizado la ruta de la pestaña.",
+    "externalRecreateFailed": "No se pudo volver a crear el archivo en el disco.",
+    "externalRecreateIsDirectory": "No se puede volver a crear el archivo porque ya existe una carpeta en esa ruta.",
+    "autosave": {
+      "failedNotification": "No se pudo guardar «{{name}}» automáticamente. El guardado automático de este archivo está en pausa hasta que lo guardes correctamente o desactives y vuelvas a activar la función.",
+      "diskChangedNotification": "«{{name}}» ha cambiado en el disco. El guardado automático está en pausa. Resuelve el conflicto."
+    },
+    "missing": {
+      "banner": "No se encuentra el archivo en el disco. Su contenido se conserva como documento sin guardar.",
+      "recreate": "Volver a crear",
+      "saveAs": "Guardar como…",
+      "close": "Cerrar"
+    },
+    "conflict": {
+      "banner": "El archivo ha cambiado en el disco y tienes cambios sin guardar. Resuelve el conflicto antes de guardar.",
+      "panelLabel": "Comparación de versiones en conflicto",
+      "base": "Base",
+      "local": "Local",
+      "disk": "Disco",
+      "pairLocalDisk": "Local y disco",
+      "pairLocalBase": "Local y base",
+      "pairDiskBase": "Disco y base",
+      "diskUpdated": "Se ha actualizado la versión del disco.",
+      "truncated": "Solo se muestran las primeras 20 000 líneas.",
+      "actionKeepLocal": "Conservar la local",
+      "actionAcceptDisk": "Aceptar la del disco",
+      "actionSaveElsewhere": "Guardar en otra ubicación…",
+      "actionOpenMerge": "Abrir editor de combinación",
+      "confirmKeepLocalTitle": "¿Sobrescribir el archivo del disco?",
+      "confirmKeepLocalMessage": "Se sobrescribirá el archivo del disco con tus cambios locales. Se perderá la versión del disco.",
+      "confirmKeepLocalAction": "Sobrescribir con la local",
+      "confirmAcceptDiskTitle": "¿Descartar los cambios locales?",
+      "confirmAcceptDiskMessage": "Se descartarán tus cambios locales y se cargará la versión del disco. Perderás los cambios locales.",
+      "confirmAcceptDiskAction": "Aceptar la del disco",
+      "confirmSaveElsewhereTitle": "¿Guardar en otro archivo?",
+      "confirmSaveElsewhereMessage": "Se guardarán tus cambios locales en otro archivo. Esta pestaña pasará a usar la nueva ruta y el archivo original del disco quedará intacto.",
+      "confirmSaveElsewhereAction": "Elegir ubicación…",
+      "diskChangedBeforeCommit": "La versión del disco ha vuelto a cambiar. Revisa el conflicto actualizado antes de sobrescribir el archivo.",
+      "overwriteFailed": "No se pudo sobrescribir el archivo del disco.",
+      "overwriteFailedDiskChanged": "No se pudo sobrescribir el archivo porque ha vuelto a cambiar en el disco.",
+      "saveElsewhereFailed": "No se pudo guardar el archivo en la ubicación elegida.",
+      "saveElsewhereSamePath": "Elige otra ruta. Para sobrescribir el archivo original, usa «Conservar la local».",
+      "mergeEditorLabel": "Editor de combinación",
+      "mergeBack": "Volver a la comparación",
+      "mergeApply": "Aplicar al documento",
+      "mergeAutoSummary": "Se combinaron los cambios que no se superponían en {{regions}} zonas.",
+      "mergeConflictsSummary": "Zonas con conflictos por resolver ({{count}}).",
+      "mergeTooLarge": "El documento es demasiado grande para combinarlo. Usa la comparación o resuelve el conflicto en otra aplicación.",
+      "mergeStale": "La versión del disco ha cambiado. Se ha vuelto a calcular la combinación.",
+      "mergeDiscardConfirm": "¿Descartar los cambios de la combinación y volver a la comparación?",
+      "mergeHunkStatus": "Conflicto {{current}} de {{total}}",
+      "mergeUseLocal": "Usar la local",
+      "mergeUseDisk": "Usar la del disco",
+      "mergeUseBase": "Usar la base",
+      "mergeUseBoth": "Usar ambas",
+      "mergeOutputLabel": "Resultado de la combinación"
+    },
+    "recovery": {
+      "unavailableBanner": "Tus cambios no están protegidos ante cierres inesperados. Aún puedes guardarlos manualmente.",
+      "unavailableNotification": "Error en el almacenamiento de recuperación tras cierres inesperados. Aún puedes guardar tus archivos manualmente.",
+      "startup": {
+        "title": "Recuperar trabajo sin guardar ({{count}})",
+        "lead": "Se encontraron estas copias de una sesión anterior. Restaura, guarda o descarta cada una antes de continuar.",
+        "empty": "No quedan copias pendientes de revisar. Continúa para abrir tu espacio de trabajo.",
+        "untitled": "Sin título",
+        "generation": {
+          "current": "Actual",
+          "previous": "Anterior"
+        },
+        "restore": "Restaurar",
+        "saveAs": "Guardar como…",
+        "discard": "Descartar",
+        "continue": "Continuar",
+        "discardConfirmTitle": "¿Descartar definitivamente el trabajo recuperado?",
+        "discardConfirmMessage": "Se eliminará esta copia y no podrás recuperarla.",
+        "discardConfirmAction": "Descartar definitivamente",
+        "corrupt": "Esta copia está dañada o no está disponible. Puedes descartarla.",
+        "readFailed": "No se pudo leer esta copia.",
+        "restoreFailed": "No se pudo restaurar esta copia. Se ha conservado para que puedas volver a intentarlo.",
+        "saveAsFailed": "No se pudo guardar esta copia en el disco.",
+        "deleteFailed": "No se pudo eliminar esta copia.",
+        "pathUnavailable": "La ruta del archivo original no está disponible. Se ha restaurado como «Sin título»."
+      }
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "theme": {
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Oscuro"
+    },
+    "search": {
+      "label": "Buscar ajustes",
+      "placeholder": "Filtrar ajustes…",
+      "noResults": "No hay ajustes que coincidan."
+    },
+    "categories": {
+      "label": "Categorías de ajustes",
+      "general": "General",
+      "appearance": "Apariencia",
+      "editor": "Editor",
+      "preview": "Vista previa",
+      "files": "Archivos y recuperación",
+      "privacy": "Privacidad",
+      "updates": "Actualizaciones",
+      "advanced": "Avanzados"
+    },
+    "groups": {
+      "language": "Idioma",
+      "languageHelper": "Elige el idioma de la interfaz o usa el del sistema operativo.",
+      "appearance": "Tema y movimiento",
+      "appearanceHelper": "Personaliza la apariencia de la aplicación y de la vista previa.",
+      "editor": "Editor",
+      "editorHelper": "Valores predeterminados del editor de Markdown.",
+      "preview": "Vista previa",
+      "previewHelper": "Cómo se muestra el contenido local en la vista previa de Markdown.",
+      "externalChanges": "Cambios externos",
+      "externalChangesHelper": "Qué hacer cuando cambia un archivo en el disco.",
+      "imageAssets": "Imágenes",
+      "imageAssetsHelper": "Dónde se guardan las imágenes pegadas o arrastradas con respecto al documento abierto.",
+      "autosave": "Guardado automático",
+      "autosaveHelper": "Guarda los cambios en el archivo original tras un periodo de inactividad si activas esta opción.",
+      "recovery": "Recuperación",
+      "recoveryHelper": "Las copias de recuperación se guardan por separado de los ajustes.",
+      "privacy": "Privacidad y ayuda",
+      "privacyHelper": "Opciones predeterminadas de uso local e información sobre privacidad.",
+      "updates": "Actualizaciones de software",
+      "updatesHelper": "Búsqueda opcional de versiones firmadas.",
+      "advanced": "Avanzados",
+      "advancedHelper": "Opciones experimentales o para usuarios avanzados."
+    },
+    "fields": {
+      "locale": {
+        "label": "Idioma",
+        "description": "Elige el idioma de la interfaz. «Idioma del sistema» usa el idioma del dispositivo si está disponible o, en su defecto, el inglés. Los documentos se conservan intactos."
+      },
+      "appTheme": {
+        "label": "Tema de la aplicación",
+        "description": "Usa el tema claro, el oscuro o el del sistema (predeterminado) para la interfaz. La vista previa tiene su propio tema."
+      },
+      "previewTheme": {
+        "label": "Tema de la vista previa",
+        "description": "Elige el estilo de la vista previa de Markdown. El predeterminado es «Lectura». El tema «Técnico» es más compacto. Es independiente del tema de la aplicación."
+      },
+      "reducedMotion": {
+        "label": "Reducir movimiento",
+        "description": "Limita las animaciones prescindibles. La opción predeterminada, «Sistema», sigue las preferencias del sistema operativo."
+      },
+      "paneOrder": {
+        "label": "Orden de los paneles",
+        "description": "Orden en que aparecen el editor y la vista previa cuando ambos están visibles. El orden predeterminado es «Editor | Vista previa»."
+      },
+      "fontFamily": {
+        "label": "Tipo de letra",
+        "description": "Fuente monoespaciada del editor de Markdown. Se usa la del sistema de forma predeterminada. La fuente de la vista previa se ajusta por separado."
+      },
+      "fontSizePx": {
+        "label": "Tamaño de letra (px)",
+        "description": "Tamaño del texto del editor. El valor predeterminado es 14 px. No afecta a la vista previa."
+      },
+      "lineWrapping": {
+        "label": "Ajuste de línea",
+        "description": "Ajusta las líneas largas al ancho del editor. Se activa de forma predeterminada. Puedes forzar el ajuste por separado en archivos grandes."
+      },
+      "lineNumbers": {
+        "label": "Números de línea",
+        "description": "Muestra los números de línea en el margen del editor. Se activa de forma predeterminada. Puedes ocultarlos en archivos grandes."
+      },
+      "tabSize": {
+        "label": "Tamaño de tabulación",
+        "description": "Columnas por tabulación (2, 4 u 8). El valor predeterminado es 2. También determina el ancho de la sangría con espacios."
+      },
+      "indentWithTabs": {
+        "label": "Sangría con tabuladores",
+        "description": "Inserta tabuladores para aplicar sangría. De forma predeterminada se usan espacios. En ambos casos se respeta el tamaño de tabulación."
+      },
+      "highlightActiveLine": {
+        "label": "Resaltar la línea actual",
+        "description": "Resalta la línea en la que está el cursor. Se activa de forma predeterminada. Puedes desactivarlo en archivos grandes."
+      },
+      "largeFileOverrides": {
+        "label": "Archivos grandes",
+        "description": "Estos ajustes se aplican a documentos de más de 100 000 caracteres. De forma predeterminada se ocultan los números de línea, se desactiva el resaltado de la línea actual y se fuerza el ajuste de línea."
+      },
+      "lfoDisableLineNumbers": {
+        "label": "Ocultar números de línea en archivos grandes",
+        "description": "Oculta los números de línea del editor solo en documentos de más de 100 000 caracteres. Se activa de forma predeterminada y no cambia el ajuste general."
+      },
+      "lfoDisableActiveLine": {
+        "label": "Desactivar el resaltado de la línea actual en archivos grandes",
+        "description": "Desactiva el resaltado de la línea actual solo en documentos de más de 100 000 caracteres. Se activa de forma predeterminada."
+      },
+      "lfoForceWrap": {
+        "label": "Forzar el ajuste de línea en archivos grandes",
+        "description": "Fuerza el ajuste de línea del editor solo en documentos de más de 100 000 caracteres. Se activa de forma predeterminada."
+      },
+      "remoteImagePolicy": {
+        "label": "Imágenes remotas",
+        "description": "«Preguntar» (opción predeterminada) muestra un marcador que permite desbloquear una imagen o todas las del documento durante la sesión. «Bloquear» impide desbloquearlas. «Permitir» carga imágenes remotas por HTTPS. El archivo Markdown no cambia."
+      },
+      "syncScroll": {
+        "label": "Sincronizar el desplazamiento del editor y la vista previa",
+        "description": "Mantiene alineadas las posiciones de ambos paneles al desplazarte. Se activa de forma predeterminada. No combina ni modifica el contenido."
+      },
+      "showFrontMatter": {
+        "label": "Mostrar metadatos iniciales en la vista previa",
+        "description": "Si desactivas esta opción, se omite el YAML entre marcas --- para que no se interprete como Markdown. No hay un panel aparte para YAML o TOML. Se activa de forma predeterminada. El archivo no cambia."
+      },
+      "previewLineNumbers": {
+        "label": "Mostrar números de línea en la vista previa",
+        "description": "Se desactiva de forma predeterminada. Solo afecta al margen de la vista previa y no cambia los números de línea del editor."
+      },
+      "previewFontSizePx": {
+        "label": "Tamaño de letra de la vista previa (px)",
+        "description": "Tamaño del texto principal de la vista previa de Markdown. El valor predeterminado es 16 px. No afecta al editor."
+      },
+      "previewFontFamily": {
+        "label": "Tipo de letra de la vista previa",
+        "description": "Fuente del texto principal de la vista previa. Se usa la fuente sin serifa del sistema de forma predeterminada. Los bloques de código conservan la fuente monoespaciada."
+      },
+      "cleanExternalChange": {
+        "label": "Cambios externos sin ediciones pendientes",
+        "description": "Si el archivo cambia en el disco y no tienes cambios pendientes, se puede volver a cargar automáticamente (opción predeterminada) o pedirte confirmación. Los cambios sin guardar nunca se descartan automáticamente."
+      },
+      "autosaveOriginal": {
+        "label": "Guardar automáticamente en el archivo original",
+        "description": "Se desactiva de forma predeterminada. Tras un periodo de inactividad, guarda los cambios solo si el archivo ya existe, admite escritura y no tiene conflictos. Los documentos sin título quedan excluidos."
+      },
+      "autosaveIdleMs": {
+        "label": "Espera para el guardado automático (ms)",
+        "description": "Tiempo de inactividad antes de guardar automáticamente si se cumplen las condiciones. El valor predeterminado es 30 000 ms (30 segundos). No se aplica si el guardado automático está desactivado."
+      },
+      "preserveLineEndings": {
+        "label": "Conservar finales de línea",
+        "description": "Conserva los finales de línea originales de cada archivo (LF o CRLF) al guardar. Se activa de forma predeterminada."
+      },
+      "imageAssetsRelativeDir": {
+        "label": "Carpeta de imágenes (ruta relativa al documento)",
+        "description": "Las imágenes pegadas o arrastradas se guardan en una carpeta junto al documento para mantener los enlaces relativos. El valor predeterminado es assets. Las rutas no válidas (absolutas, con .., etc.) se restablecen a assets."
+      },
+      "recoveryEnabled": {
+        "label": "Copias de recuperación",
+        "description": "Guarda copias locales de los cambios pendientes para recuperarlos tras un cierre inesperado. Se almacenan por separado de los ajustes y la sesión. Se activa de forma predeterminada."
+      },
+      "recoveryIdleMs": {
+        "label": "Espera para crear una copia de recuperación (ms)",
+        "description": "Tiempo de inactividad tras el último cambio sin guardar antes de crear una copia de recuperación. El valor predeterminado es 2000 ms. No se aplica si la recuperación está desactivada."
+      },
+      "recoveryRetentionDays": {
+        "label": "Conservación de copias de recuperación (días)",
+        "description": "Elimina las copias de recuperación que superen esta antigüedad. El valor predeterminado es 14 días. No afecta a los ajustes ni a los documentos abiertos."
+      },
+      "automaticChecks": {
+        "label": "Buscar actualizaciones automáticamente",
+        "description": "Busca versiones firmadas cuando hay conexión. Si se desactiva, no se hacen consultas en segundo plano, pero puedes usar «Acerca de → Buscar actualizaciones». Se desactiva de forma predeterminada."
+      },
+      "updateChannel": {
+        "label": "Canal de actualizaciones",
+        "description": "Solo está disponible el canal estable."
+      },
+      "customCss": {
+        "label": "CSS personalizado de la vista previa",
+        "description": "CSS local que se aplica solo a la vista previa de Markdown. Se bloquean las importaciones remotas, url() y el código ejecutable. El límite es de 64 KiB."
+      }
+    },
+    "customCss": {
+      "disabledNotice": "Se ha desactivado el CSS personalizado por ser inseguro o no válido. Corrige las reglas o usa «Restablecer sección».",
+      "errors": {
+        "oversize": "El CSS personalizado supera el límite de 64 KiB.",
+        "import": "No se permite @import.",
+        "url": "No se permiten funciones de recursos remotos (url(), image-set(), src()) en el CSS personalizado de la vista previa.",
+        "expression": "No se permite expression() en CSS.",
+        "behavior": "No se permite la propiedad behavior en CSS.",
+        "mozBinding": "No se permite -moz-binding.",
+        "javascript": "No se permite javascript: en el CSS personalizado.",
+        "globalSelector": "No se permiten los selectores html, body, :root y *, ni siquiera dentro de :is() o :where()."
+      }
+    },
+    "options": {
+      "locale": {
+        "system": "Idioma del sistema",
+        "en": "Inglés",
+        "ru": "Ruso",
+        "ar": "Árabe",
+        "es": "Español",
+        "fr": "Francés",
+        "zh": "Chino (simplificado)"
+      },
+      "previewTheme": {
+        "reading": "Lectura",
+        "technical": "Técnico"
+      },
+      "reducedMotion": {
+        "system": "Sistema",
+        "on": "Activado",
+        "off": "Desactivado"
+      },
+      "paneOrder": {
+        "editorPreview": "Editor | Vista previa",
+        "previewEditor": "Vista previa | Editor"
+      },
+      "fontFamily": {
+        "systemMono": "Monoespaciada del sistema",
+        "platformMono": "Monoespaciada de la plataforma"
+      },
+      "previewFontFamily": {
+        "systemSans": "Sin serifa del sistema",
+        "serif": "Con serifa",
+        "systemMono": "Monoespaciada del sistema"
+      },
+      "remoteImagePolicy": {
+        "block": "Bloquear",
+        "ask": "Preguntar",
+        "allow": "Permitir"
+      },
+      "cleanExternalChange": {
+        "autoReload": "Volver a cargar automáticamente",
+        "prompt": "Preguntarme"
+      },
+      "updateChannel": {
+        "stable": "Estable"
+      }
+    },
+    "files": {
+      "clearRecovery": {
+        "label": "Borrar todos los datos de recuperación",
+        "description": "Elimina de forma permanente las copias de recuperación tras pedir confirmación. No cambia los ajustes ni los documentos abiertos.",
+        "confirmTitle": "¿Borrar todos los datos de recuperación?",
+        "confirmMessage": "Se eliminarán todas las copias de recuperación. Esta acción es irreversible. Los ajustes y los documentos abiertos no cambiarán.",
+        "confirmAction": "Borrar datos de recuperación",
+        "success": "Datos de recuperación borrados."
+      }
+    },
+    "privacy": {
+      "helpPrivacy": "Política de privacidad",
+      "helpPrivacyDescription": "Abre la política de privacidad en la aplicación. No cambia los ajustes ni envía datos.",
+      "helpDataSafety": "Seguridad y recuperación de datos",
+      "helpDataSafetyDescription": "Abre el artículo sobre seguridad y recuperación de datos en la aplicación. No modifica los ajustes ni los datos de recuperación.",
+      "openLogs": {
+        "label": "Abrir carpeta de registros",
+        "description": "Muestra la carpeta local de registros de diagnóstico en el gestor de archivos. No sube archivos ni modifica documentos.",
+        "success": "Carpeta de registros abierta."
+      },
+      "clearLogs": {
+        "label": "Borrar registros",
+        "description": "Tras pedir confirmación, elimina solo los registros de diagnóstico autorizados (app.jsonl y los archivos rotados). No modifica los ajustes, los datos de recuperación ni los documentos.",
+        "confirmTitle": "¿Borrar los registros de diagnóstico?",
+        "confirmMessage": "Se eliminarán los registros autorizados (app.jsonl y los archivos rotados). No se modificarán los documentos, los ajustes ni los datos de recuperación.",
+        "confirmAction": "Borrar registros",
+        "success": "Archivos de registro eliminados ({{count}})."
+      },
+      "diagnosticsExport": "Exportar diagnóstico…",
+      "diagnosticsExportDescription": "Crea un ZIP con datos de compilación, plataforma, un resumen de los ajustes sin información sensible y, si lo deseas, registros. Tú eliges dónde guardarlo. No se sube nada ni se incluyen documentos, copias de recuperación o datos de sesión.",
+      "diagnosticsExportTitle": "Exportar diagnóstico",
+      "diagnosticsPreviewLoading": "Cargando vista previa…",
+      "diagnosticsIncluded": "Se incluye por defecto",
+      "diagnosticsExcluded": "Se excluye siempre",
+      "diagnosticsLogFiles": "Archivos de registro",
+      "diagnosticsIncludeLogs": "Incluir registros",
+      "diagnosticsExportConfirm": "Guardar paquete…",
+      "diagnosticsCancel": "Cancelar",
+      "diagnosticsExportSuccess": "Paquete de diagnóstico guardado.",
+      "diagnosticsExportFailed": "No se pudo exportar el diagnóstico.",
+      "diagnosticsDesktopOnly": "Las acciones de diagnóstico requieren la aplicación de escritorio.",
+      "bundle": {
+        "optionalLogs": "logs/ (opcional)",
+        "destination": "Destinos dentro de la carpeta de datos de la aplicación",
+        "contents": "Contenido de los documentos",
+        "queries": "Consultas de búsqueda",
+        "snippets": "Resultados de búsqueda y fragmentos de texto",
+        "paths": "Rutas personales completas",
+        "css": "Código CSS personalizado",
+        "buffers": "Búferes de la sesión"
+      }
+    },
+    "reset": {
+      "section": "Restablecer sección",
+      "sectionDescription": "Restaura los valores predeterminados de esta sección tras pedir confirmación. No afecta a la sesión, las copias de recuperación ni los documentos abiertos.",
+      "all": "Restablecer todos los ajustes",
+      "allDescription": "Restaura todos los valores predeterminados tras pedir confirmación. No afecta a la sesión, las copias de recuperación ni los documentos abiertos.",
+      "sectionTitle": "¿Restablecer «{{section}}»?",
+      "sectionMessage": "Esta sección volverá a sus valores predeterminados. Los demás ajustes, la sesión y los datos de recuperación se conservarán.",
+      "allTitle": "¿Restablecer todos los ajustes?",
+      "allMessage": "Todos los ajustes volverán a sus valores predeterminados. La sesión, las copias de recuperación y los documentos abiertos se conservarán.",
+      "confirm": "Restablecer",
+      "cancel": "Cancelar"
+    },
+    "quarantine": {
+      "banner": "Los ajustes guardados no eran válidos. Se están usando valores predeterminados seguros. Restablece todos los ajustes para quitar este aviso.",
+      "resetAll": "Restablecer todos los ajustes",
+      "resetAllHelpLabel": "Restablecer todos los ajustes (aviso)",
+      "resetAllDescription": "Se han sustituido los ajustes no válidos por valores predeterminados seguros. Si confirmas que quieres restablecerlos todos, se quitará este aviso. La sesión y los datos de recuperación se conservarán."
+    },
+    "validation": {
+      "rangeHint": "Intervalo permitido de {{min}} a {{max}}.",
+      "clamped": "Valor ajustado a {{value}} (intervalo permitido de {{min}} a {{max}}).",
+      "invalidNumber": "Introduce un número válido."
+    },
+    "help": {
+      "close": "Cerrar",
+      "loading": "Cargando…",
+      "loadError": "No se pudo cargar este artículo.",
+      "aboutField": "Información sobre «{{label}}»",
+      "aboutThisSetting": "Acerca de este ajuste"
+    },
+    "errors": {
+      "saveFailed": "No se pudieron guardar los ajustes.",
+      "resetFailed": "No se pudieron restablecer los ajustes.",
+      "clearRecoveryFailed": "No se pudieron borrar los datos de recuperación."
+    }
+  },
+  "editor": {
+    "label": "Código fuente Markdown",
+    "imagePaste": {
+      "confirmTitle": "¿Insertar la imagen pegada?",
+      "confirmMessage": "Se copiará la imagen en la carpeta {{relativeDir}}/ junto a este documento y se insertará un enlace de imagen en Markdown.",
+      "confirmInsert": "Insertar",
+      "confirmCancel": "Cancelar",
+      "needsSavedDocument": "Guarda el documento primero para poder almacenar las imágenes junto a él.",
+      "unsupportedFormat": "Ese formato de imagen no es compatible. Usa PNG, JPEG, GIF o WebP.",
+      "tooLarge": "La imagen es demasiado grande (máximo 16 MiB).",
+      "writeFailed": "No se pudo guardar el archivo de imagen.",
+      "rollbackFailed": "No se pudo borrar la imagen guardada tras fallar la inserción. Puede que quede un archivo en la carpeta de imágenes.",
+      "onlyFirstImage": "Solo se ha insertado la primera imagen.",
+      "desktopOnly": "Para pegar o arrastrar imágenes necesitas la aplicación de escritorio."
+    },
+    "search": {
+      "find": "Buscar",
+      "replaceWith": "Reemplazar por",
+      "next": "Siguiente",
+      "previous": "Anterior",
+      "all": "Todo",
+      "matchCase": "Distinguir mayúsculas",
+      "regexp": "Expresión regular",
+      "wholeWord": "Palabras completas",
+      "replace": "Reemplazar",
+      "replaceAll": "Reemplazar todo",
+      "close": "Cerrar",
+      "currentMatch": "Coincidencia actual",
+      "onLine": "en la línea",
+      "replacedOne": "Coincidencia reemplazada en la línea $",
+      "replacedMany": "Se reemplazaron $ coincidencias",
+      "goToLine": "Ir a la línea",
+      "go": "Ir"
+    }
+  },
+  "documentFind": {
+    "title": "Buscar en el documento",
+    "hint": "Escribe el texto que quieres buscar",
+    "noResults": "Sin resultados",
+    "count": "{{current}} / {{total}}",
+    "countLimited": "{{current}} / {{total}}+ (primeras {{total}} coincidencias)",
+    "matchCase": "Distinguir mayúsculas",
+    "previous": "Coincidencia anterior (Mayús+Intro)",
+    "next": "Siguiente coincidencia (Intro)",
+    "close": "Cerrar búsqueda (Esc)"
+  },
+  "preview": {
+    "title": "Vista previa",
+    "loading": "Generando vista previa…",
+    "error": "No se pudo generar la vista previa.",
+    "paneVisibility": {
+      "label": "Visibilidad de los paneles",
+      "editor": "Panel de código fuente",
+      "preview": "Panel de vista previa",
+      "lastPaneRequired": "Debe quedar al menos un panel visible"
+    },
+    "split": {
+      "resize": "Ajustar el tamaño de los paneles de código fuente y vista previa"
+    },
+    "code": {
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "copyAria": "Copiar código al portapapeles",
+      "copiedAria": "Código copiado al portapapeles"
+    },
+    "mermaid": {
+      "loading": "Generando diagrama…",
+      "error": "No se pudo generar el diagrama.",
+      "label": "mermaid",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "copyAria": "Copiar diagrama como imagen",
+      "copiedAria": "Diagrama copiado al portapapeles",
+      "save": "Guardar",
+      "saveAria": "Guardar diagrama como SVG",
+      "saveDialogTitle": "Guardar diagrama",
+      "copyFailed": "No se pudo copiar el diagrama.",
+      "saveFailed": "No se pudo guardar el diagrama."
+    },
+    "media": {
+      "saveFailed": "No se pudo guardar el contenido multimedia.",
+      "saveNotWired": "Esta versión no permite guardar contenido multimedia.",
+      "tooLarge": "El archivo multimedia es demasiado grande (máximo 16 MiB).",
+      "invalidExtension": "Elige un destino con la extensión de imagen correspondiente.",
+      "unsupportedFormat": "Formato multimedia no compatible.",
+      "writeFailed": "No se pudo escribir el archivo multimedia."
+    },
+    "svg": {
+      "invalid": "No se pudo mostrar el SVG.",
+      "blocked": "Se ha bloqueado el SVG por seguridad."
+    },
+    "alert": {
+      "note": "Nota",
+      "tip": "Consejo",
+      "important": "Importante",
+      "warning": "Advertencia",
+      "caution": "Precaución"
+    },
+    "link": {
+      "blocked": "Enlace bloqueado"
+    },
+    "image": {
+      "remoteBlocked": "Imagen remota bloqueada por los ajustes",
+      "unblockThis": "Desbloquear esta imagen",
+      "unblockThisAria": "Desbloquear esta imagen",
+      "unblockAll": "Desbloquear todas las imágenes remotas del documento",
+      "unblockAllAria": "Desbloquear todas las imágenes remotas del documento",
+      "missing": "Imagen no disponible",
+      "copy": "Copiar",
+      "copied": "Copiada",
+      "copyAria": "Copiar imagen",
+      "copiedAria": "Imagen copiada al portapapeles",
+      "save": "Guardar",
+      "saveAria": "Guardar imagen",
+      "saveDialogTitle": "Guardar imagen",
+      "copyFailed": "No se pudo copiar la imagen.",
+      "saveFailed": "No se pudo guardar la imagen."
+    },
+    "editing": {
+      "blockLabel": "Editar texto con formato",
+      "useSource": "Selecciona texto dentro de un solo párrafo, encabezado, elemento de lista o celda de tabla. No se ha modificado nada.",
+      "openSource": "Abrir código fuente",
+      "dismiss": "Cerrar",
+      "append": "Añadir párrafo",
+      "startWriting": "Empezar a escribir",
+      "newParagraph": "Nuevo párrafo",
+      "largeDocument": "Por su tamaño, este documento se edita en el panel Código fuente. La vista previa sigue disponible."
+    }
+  },
+  "notifications": {
+    "dismiss": "Cerrar"
+  },
+  "export": {
+    "html": {
+      "title": "Exportar como HTML",
+      "pageTitle": "Título de la página",
+      "theme": "Tema",
+      "themeReading": "Lectura",
+      "themeTechnical": "Técnico",
+      "assetMode": "Imágenes",
+      "assetPortable": "Incorporadas",
+      "assetLinked": "Enlazadas",
+      "assetOmit": "Omitir",
+      "includeFrontMatter": "Incluir metadatos iniciales",
+      "includeSourceFilename": "Incluir el nombre del archivo original",
+      "includeExportDate": "Incluir fecha de exportación",
+      "includeCustomCss": "Incluir CSS personalizado",
+      "cancel": "Cancelar",
+      "export": "Exportar",
+      "exporting": "Exportando…",
+      "success": "Exportación a HTML completada.",
+      "successWithWarnings": "Se ha exportado el HTML con avisos ({{count}}). {{detail}}",
+      "imageOmitted": "Imagen omitida",
+      "errors": {
+        "invalidExtension": "Elige un archivo de destino con extensión .html o .htm.",
+        "sameAsSource": "La exportación a HTML no puede sobrescribir el archivo Markdown abierto.",
+        "desktopOnly": "La exportación a HTML requiere la aplicación de escritorio."
+      },
+      "warnings": {
+        "imageOmittedNoDocumentPath": "Se omitió una imagen porque el documento no tiene ruta.",
+        "imageOmittedUnsupportedType": "Se omitió una imagen por su formato no compatible.",
+        "imageOmittedUnauthorized": "Se omitió una imagen porque no se pudo localizar o no se tiene permiso para acceder a ella.",
+        "imageOmittedTooLarge": "Se omitió una imagen por su tamaño excesivo.",
+        "imageOmittedBudgetExceeded": "Se omitió una imagen al alcanzar el límite de tamaño de los recursos incrustados.",
+        "imageOmittedCopyLimit": "Se omitió una imagen al alcanzar el límite de copias.",
+        "remoteImageOmitted": "Se omitió una imagen remota.",
+        "remoteImageOmittedAskPolicy": "Se omitió una imagen remota al estar activada la opción «Preguntar».",
+        "customCssExcluded": "Se excluyó el CSS personalizado porque no superó la validación.",
+        "mermaidRenderFailed": "No se pudo generar un diagrama de Mermaid.",
+        "codeHighlightUnavailable": "El resaltado de código no estaba disponible.",
+        "assetCopyFailed": "No se pudo copiar un recurso.",
+        "katexFontsUnavailable": "Se usaron fuentes del sistema en lugar de las de KaTeX."
+      }
+    }
+  },
+  "print": {
+    "title": "Imprimir",
+    "pageTitle": "Título de la página",
+    "theme": "Tema",
+    "themeReading": "Lectura",
+    "themeTechnical": "Técnico",
+    "pageSize": "Tamaño de página",
+    "pageSizeA4": "A4",
+    "pageSizeLetter": "Carta",
+    "pageSizeLegal": "Legal",
+    "margins": "Márgenes",
+    "marginsDefault": "Predeterminados (20 mm)",
+    "marginsNarrow": "Estrechos (10 mm)",
+    "marginsModerate": "Moderados (15 mm)",
+    "marginsWide": "Anchos (25 mm)",
+    "includeFrontMatter": "Incluir metadatos iniciales",
+    "includeSourceFilename": "Incluir el nombre del archivo original",
+    "includePrintDate": "Incluir fecha de impresión",
+    "includeCustomCss": "Incluir CSS personalizado",
+    "saveAsPdfHint": "Elige «Guardar como PDF» en el cuadro de impresión del sistema para crear un PDF.",
+    "cancel": "Cancelar",
+    "print": "Imprimir…",
+    "preparing": "Preparando…",
+    "warningsTitle": "Documento preparado con avisos ({{count}})",
+    "footer": {
+      "source": "Origen:",
+      "printedAt": "Impreso:"
+    },
+    "errors": {
+      "prepareFailed": "No se pudo preparar el documento para imprimir.",
+      "printUnavailable": "Esta ventana no pudo abrir el cuadro de impresión. Exporta el documento a HTML e imprímelo desde tu navegador."
+    }
+  },
+  "nativeMenu": {
+    "file": "Archivo",
+    "edit": "Editar",
+    "view": "Ver",
+    "navigate": "Navegar",
+    "window": "Ventana",
+    "help": "Ayuda",
+    "selectAll": "Seleccionar todo",
+    "services": "Servicios",
+    "hide": "Ocultar Markdown Workspace",
+    "hideOthers": "Ocultar el resto",
+    "showAll": "Mostrar todo",
+    "quit": "Salir de Markdown Workspace",
+    "fullscreen": "Activar o desactivar la pantalla completa",
+    "bringAllToFront": "Traer todo al frente",
+    "exit": "Salir"
+  },
+  "nativeDialog": {
+    "markdownFiles": "Archivos Markdown",
+    "confirmFolder": "¿Añadir «{{name}}» a este espacio de trabajo?",
+    "selectedFolder": "la carpeta seleccionada",
+    "allFiles": "Todos los archivos"
+  }
+}

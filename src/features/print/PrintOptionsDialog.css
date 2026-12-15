@@ -1,0 +1,119 @@
+/*
+ * Print options chrome. Lives under `#root`; `.mw-print-chrome` (see
+ * `src/styles/print.css`) owns the overlay positioning and the `@media print` hide.
+ */
+
+/*
+ * The dialog owns the whole overlay area, not just the panel: `.mw-print-chrome` is
+ * `pointer-events: none` so that only its children capture input, and a shrink-to-fit
+ * child would let clicks reach the untrusted document underneath while the modal is
+ * open (P8-02 review M7).
+ */
+.print-options {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, #000 40%, transparent);
+}
+
+.print-options__panel {
+  position: relative;
+  width: min(26rem, calc(100vw - 2rem));
+  max-height: min(90vh, 40rem);
+  overflow: auto;
+  background: var(--color-bg-elevated, #fff);
+  color: var(--color-fg-primary, #111);
+  border: 1px solid var(--color-border, #d4d4d8);
+  border-radius: 8px;
+  box-shadow: 0 12px 40px color-mix(in srgb, #000 20%, transparent);
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.print-options__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.print-options__header h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.print-options__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.print-options__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+}
+
+.print-options__field input,
+.print-options__field select {
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--color-border, #d4d4d8);
+  border-radius: 6px;
+  background: var(--color-bg-primary, #fff);
+  color: inherit;
+}
+
+.print-options__field input:focus,
+.print-options__field select:focus {
+  outline: 2px solid var(--color-focus, #2563eb);
+  outline-offset: 1px;
+}
+
+.print-options__check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.print-options__hint {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--color-fg-secondary, #52525b);
+}
+
+.print-options__error {
+  margin: 0;
+  font-size: 0.8125rem;
+  border: 1px solid var(--color-danger-border, #b91c1c);
+  border-radius: 6px;
+  padding: 0.5rem 0.65rem;
+  background: color-mix(in srgb, var(--color-danger-border, #b91c1c) 8%, transparent);
+}
+
+.print-options__warnings {
+  font-size: 0.8125rem;
+  border: 1px solid var(--color-warning-border, #d97706);
+  border-radius: 6px;
+  padding: 0.5rem 0.65rem;
+  background: color-mix(in srgb, var(--color-warning-border, #d97706) 8%, transparent);
+}
+
+.print-options__warnings-title {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+}
+
+.print-options__warnings ul {
+  margin: 0;
+  padding-inline-start: 1.1rem;
+}
+
+.print-options__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}

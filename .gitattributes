@@ -1,0 +1,17 @@
+# Auto detect text files and normalize line endings
+* text=auto eol=lf
+
+# Explicit binary files
+*.png binary
+*.ico binary
+*.icns binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+*.dmg binary
+*.exe binary
+*.msi binary
+
+# Lockfiles and generated — do not normalize
+pnpm-lock.yaml -text
+Cargo.lock -text

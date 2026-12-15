@@ -1,0 +1,15 @@
+{
+  "text": "hello\nworld\n",
+  "encoding": "utf-8",
+  "lineEnding": "lf",
+  "hadFinalNewline": true,
+  "fingerprint": {
+    "byteLength": 12,
+    "modifiedAtMs": 1700000000000,
+    "contentHash": "abc123def456"
+  },
+  "canonicalPath": "/tmp/example.md",
+  "displayPath": "example.md",
+  "softSizeWarning": false,
+  "isReadOnly": false
+}

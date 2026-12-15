@@ -1,0 +1,25 @@
+.pane-visibility-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  padding: 1px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--color-fg-primary) 5%, var(--color-bg-subtle));
+}
+
+.pane-visibility-control__button.ui-icon-button {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--color-fg-secondary);
+}
+
+.pane-visibility-control__button.ui-icon-button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 1px;
+  z-index: 1;
+}
+
+.pane-visibility-control:dir(rtl) svg {
+  transform: scaleX(-1);
+}

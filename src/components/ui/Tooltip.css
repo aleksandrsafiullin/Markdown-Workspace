@@ -1,0 +1,67 @@
+.ui-tooltip {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.ui-tooltip__trigger {
+  display: inline-flex;
+}
+
+.ui-tooltip__content {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  overflow-wrap: anywhere;
+  /* max-content escapes shrink-to-fit against the narrow trigger containing block. */
+  width: max-content;
+  max-width: min(16rem, calc(100vw - 2rem));
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-fg-primary);
+  color: var(--color-bg-elevated);
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: normal;
+  text-align: center;
+  pointer-events: none;
+  box-shadow: var(--shadow-elevated, 0 4px 12px rgb(0 0 0 / 18%));
+}
+
+.ui-tooltip__content::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: var(--tooltip-arrow, 50%);
+  margin-left: -4px;
+  border: 4px solid transparent;
+  border-bottom-color: var(--color-fg-primary);
+}
+
+/* SETTIPS W2 (A): always-mounted describedby target; not role="tooltip". */
+.ui-tooltip__description {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ui-tooltip__content--help {
+  width: max-content;
+  max-width: min(32rem, calc(100vw - 2rem));
+  text-align: start;
+}
+
+.ui-tooltip__content[data-side="top"]::after {
+  bottom: auto;
+  top: 100%;
+  border-bottom-color: transparent;
+  border-top-color: var(--color-fg-primary);
+}

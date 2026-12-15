@@ -1,0 +1,117 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Markdown Workspace",
+  "version": "0.1.0-beta.1",
+  "identifier": "pro.safiullin.markdownworkspace",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Markdown Workspace",
+        "width": 960,
+        "height": 640,
+        "minWidth": 800,
+        "minHeight": 600,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "DeveloperTool",
+    "shortDescription": "Local-first desktop Markdown editor — Markdown Workspace",
+    "longDescription": "Markdown Workspace is a local-first desktop Markdown editor and reader for macOS and Windows. Edit and preview Markdown safely without accounts or cloud lock-in.",
+    "copyright": "Copyright 2026 Aleksandr Safiullin",
+    "license": "Apache-2.0",
+    "licenseFile": "../LICENSE",
+    "publisher": "Aleksandr Safiullin",
+    "homepage": "https://github.com/aleksandrsafiullin/Markdown-Workspace",
+    "fileAssociations": [
+      {
+        "ext": [
+          "md",
+          "markdown"
+        ],
+        "name": "Markdown Document",
+        "description": "Markdown Document",
+        "mimeType": "text/markdown",
+        "role": "Editor",
+        "rank": "Default"
+      }
+    ],
+    "macOS": {
+      "minimumSystemVersion": "13.0",
+      "hardenedRuntime": true,
+      "entitlements": "./Entitlements.plist",
+      "signingIdentity": "-",
+      "dmg": {
+        "background": "./dmg/workspace.png",
+        "windowPosition": {
+          "x": 180,
+          "y": 140
+        },
+        "windowSize": {
+          "width": 680,
+          "height": 470
+        },
+        "appPosition": {
+          "x": 166,
+          "y": 196
+        },
+        "applicationFolderPosition": {
+          "x": 514,
+          "y": 196
+        }
+      }
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "digestAlgorithm": "sha256",
+      "timestampUrl": "http://timestamp.digicert.com",
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "languages": [
+          "English",
+          "Russian",
+          "Arabic",
+          "French",
+          "Spanish",
+          "SimpChinese"
+        ]
+      }
+    },
+    "createUpdaterArtifacts": true,
+    "useLocalToolsDir": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDgwQTdBNkRBREQ3QURFNUUKUldSZTNucmQycWFuZ0FNc0UwaHYzYUlPZXV5RDNyTVBCVmpHZjlXaDdwWUxFbndvRnJ4S1Q1SEgK",
+      "endpoints": [
+        "https://github.com/aleksandrsafiullin/Markdown-Workspace/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

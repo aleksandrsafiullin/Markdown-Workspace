@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-15T08:52:48.740Z",
+  "format": "CycloneDX-1.5",
+  "npmComponentCount": 307,
+  "cargoComponentCount": 556,
+  "outputs": [
+    "artifacts/sbom/cyclonedx-npm.json",
+    "artifacts/sbom/cyclonedx-cargo.json",
+    "artifacts/sbom/cyclonedx-merged.json"
+  ]
+}

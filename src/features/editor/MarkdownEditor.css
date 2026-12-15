@@ -1,0 +1,161 @@
+.markdown-editor {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.markdown-editor .cm-editor {
+  height: 100%;
+  /* Font family/size applied via CodeMirror theme compartment (FR-EDIT-007). */
+  font-family: var(--font-family-mono, ui-monospace, monospace);
+  font-size: var(--editor-font-size, 14px);
+}
+
+.markdown-editor .cm-scroller {
+  overflow: auto;
+}
+
+.markdown-editor .cm-content {
+  padding: 0.75rem 0;
+}
+
+.markdown-editor .cm-gutters {
+  background: var(--color-bg-subtle);
+  color: var(--color-fg-secondary);
+  border: none;
+}
+.markdown-editor .cm-scroller:dir(ltr) .cm-gutters {
+  border-right: 1px solid var(--color-border-subtle);
+}
+.markdown-editor .cm-scroller:dir(rtl) .cm-gutters {
+  border-left: 1px solid var(--color-border-subtle);
+}
+.markdown-editor .cm-editor {
+  --editor-blue: #2056a7;
+  --editor-green: #116143;
+  --editor-purple: #77358f;
+  --editor-red: #9a242c;
+  color: var(--color-fg-primary);
+  background: var(--color-bg-canvas);
+}
+[data-theme="dark"] .markdown-editor .cm-editor {
+  --editor-blue: #90caff;
+  --editor-green: #82dfb3;
+  --editor-purple: #d6a5fc;
+  --editor-red: #ffaca6;
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="system"] .markdown-editor .cm-editor {
+    --editor-blue: #90caff;
+    --editor-green: #82dfb3;
+    --editor-purple: #d6a5fc;
+    --editor-red: #ffaca6;
+  }
+}
+.markdown-editor .cm-editor .cm-cursor {
+  border-left-color: var(--color-fg-primary);
+}
+.markdown-editor .cm-editor .cm-panels,
+.markdown-editor .cm-editor .cm-panel button,
+.markdown-editor .cm-editor .cm-panel input {
+  background: var(--color-bg-elevated);
+  color: var(--color-fg-primary);
+  border-color: var(--color-border-strong);
+}
+.markdown-editor .cm-editor .cm-activeLine,
+.markdown-editor .cm-editor .cm-activeLineGutter {
+  background: var(--color-bg-hover);
+}
+.markdown-editor .cm-editor .cm-selectionBackground,
+.markdown-editor .cm-editor.cm-focused .cm-selectionLayer .cm-selectionBackground {
+  background: color-mix(in srgb, var(--color-accent) 30%, transparent);
+}
+.markdown-editor .cm-editor .cm-selectionMatch,
+.markdown-editor .cm-editor .cm-searchMatch {
+  background: color-mix(in srgb, var(--color-accent) 23%, transparent);
+}
+.markdown-editor .cm-editor .cm-searchMatch-selected {
+  outline: 1px solid var(--color-accent);
+}
+
+/* SYNC-04: left-edge cue until next navigate; do not fill the line (selection stays readable). */
+.markdown-editor .cm-sync-source-line {
+  background-color: transparent;
+  box-shadow: inset 3px 0 0 var(--color-accent, #4c8bf5);
+}
+
+html[data-reduced-motion="true"] .markdown-editor .cm-sync-source-line {
+  transition: none;
+}
+
+/* UCHG-02: unsaved add/delete chrome (tokens for light/dark; no animated flash). */
+.markdown-editor {
+  --color-unsaved-add: #16a34a;
+  --color-unsaved-del: var(--color-danger-border, #dc2626);
+}
+
+.markdown-editor .cm-unsaved-add {
+  background-color: color-mix(in srgb, var(--color-unsaved-add) 12%, transparent);
+  box-shadow: inset 3px 0 0 var(--color-unsaved-add);
+}
+
+.markdown-editor .cm-unsaved-add-mark {
+  background-color: color-mix(in srgb, var(--color-unsaved-add) 12%, transparent);
+}
+
+.markdown-editor .cm-unsaved-change-gutter {
+  width: 4px;
+  min-width: 4px;
+}
+
+.markdown-editor .cm-unsaved-del {
+  width: 4px;
+  min-height: 100%;
+  background-color: var(--color-unsaved-del);
+}
+
+.markdown-editor .cm-unsaved-del-inline {
+  text-decoration: line-through;
+  background-color: color-mix(in srgb, var(--color-unsaved-del) 12%, transparent);
+  color: var(--color-unsaved-del);
+  white-space: pre-wrap;
+  user-select: none;
+}
+
+.markdown-editor .cm-unsaved-del-block {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-decoration: line-through;
+  background-color: color-mix(in srgb, var(--color-unsaved-del) 12%, transparent);
+  color: var(--color-unsaved-del);
+  user-select: none;
+}
+
+.markdown-editor .cm-unsaved-del-block-row {
+  white-space: pre-wrap;
+  min-height: 1em;
+}
+
+html[data-reduced-motion="true"] .markdown-editor .cm-unsaved-add,
+html[data-reduced-motion="true"] .markdown-editor .cm-unsaved-add-mark,
+html[data-reduced-motion="true"] .markdown-editor .cm-unsaved-del,
+html[data-reduced-motion="true"] .markdown-editor .cm-unsaved-del-inline,
+html[data-reduced-motion="true"] .markdown-editor .cm-unsaved-del-block {
+  transition: none;
+}
+
+.markdown-editor .cm-search.cm-panel {
+  padding-inline: 0.4rem 2rem;
+  overflow-wrap: anywhere;
+}
+.markdown-editor .cm-search.cm-panel input[type="text"] {
+  max-inline-size: 100%;
+  box-sizing: border-box;
+}
+.markdown-editor .cm-search.cm-panel button[name="close"] {
+  inset-inline: auto 0.25rem;
+}

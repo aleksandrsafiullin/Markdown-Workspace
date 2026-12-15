@@ -1,0 +1,4 @@
+# A developer package can be built without the private updater signing key.
+# The release pipeline uses tauri.conf.json and its own signing checks.
+[bundle]
+createUpdaterArtifacts = false

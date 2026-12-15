@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local secrets (updater private keys, etc.) — never commit
+.secrets/
+*.key
+!*.key.pub
+*.p12
+*.pfx
+*.p8
+certificate/
+AuthKey_*.p8
+
+node_modules
+dist
+dist-ssr
+*.local
+.tmp
+.tmp/public-export-staging/
+.tmp-media-evidence
+.tmp-suite-browser
+.pnpm-store
+.playwright-cli
+
+# Generated large-file fixtures (P10-04) — regenerate with scripts/generate-large-md-fixtures.mjs
+test/fixtures/large/
+
+# Generated SBOMs (regenerate with `pnpm sbom`; summary committed under docs/legal/)
+artifacts/sbom/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

@@ -1,0 +1,130 @@
+.recovery-startup {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--color-bg, #fafafa);
+  z-index: 1100;
+  color: var(--color-fg-primary);
+  grid-template-columns: minmax(0, 1fr);
+  padding: 1rem;
+}
+
+.recovery-startup__panel {
+  width: min(52rem, 100%);
+  box-sizing: border-box;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.5rem;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e4e4e7);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 12%);
+}
+
+.recovery-startup__lead,
+.recovery-startup__empty {
+  color: var(--color-muted, #52525b);
+  margin: 0.5rem 0 1rem;
+}
+
+.recovery-startup__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.recovery-startup__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border, #e4e4e7);
+  border-radius: 0.375rem;
+}
+
+.recovery-startup__row-title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  unicode-bidi: plaintext;
+}
+
+.recovery-startup__row-meta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.35rem;
+  color: var(--color-muted, #52525b);
+  font-size: 0.875rem;
+}
+
+.recovery-startup__badge {
+  display: inline-block;
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.25rem;
+  background: var(--color-bg-muted, #f4f4f5);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.recovery-startup__row-error {
+  margin: 0.5rem 0 0;
+  color: var(--color-danger, #b91c1c);
+  font-size: 0.875rem;
+}
+
+.recovery-startup__row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.recovery-startup__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+}
+
+.recovery-startup__confirm {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 40%);
+  z-index: 30;
+  padding: 1rem;
+}
+
+.recovery-startup__confirm-panel {
+  width: min(40rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e4e4e7);
+}
+
+.recovery-startup__confirm-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.recovery-startup__row-main {
+  min-inline-size: 0;
+  flex: 1 1 18rem;
+}
+.recovery-startup__confirm-panel .ui-button--primary {
+  color: var(--color-fg-danger);
+  background: var(--color-bg-subtle);
+  border-color: var(--color-danger-border);
+}

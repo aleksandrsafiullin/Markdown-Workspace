@@ -1,0 +1,50 @@
+# This file is the policy mirror for optional `cargo deny check`.
+# Primary CI gate is `pnpm audit:licenses` (Node) — see docs/policies/license-policy.md.
+
+[graph]
+targets = []
+all-features = true
+
+[licenses]
+version = 2
+confidence-threshold = 0.8
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "ISC",
+  "0BSD",
+  "Unlicense",
+  "CC0-1.0",
+  "MIT-0",
+  "Zlib",
+  "MPL-2.0",
+  "Unicode-3.0",
+  "BlueOak-1.0.0",
+  "BSL-1.0",
+  "CDLA-Permissive-2.0",
+]
+exceptions = []
+
+[[licenses.clarify]]
+name = "markdown-workspace"
+expression = "LicenseRef-All-Rights-Reserved"
+license-files = []
+
+[advisories]
+version = 2
+yanked = "warn"
+# Critical/high advisory fail when cargo-deny is installed locally / in release CI.
+vulnerability = "deny"
+unmaintained = "warn"
+notice = "warn"
+
+[bans]
+multiple-versions = "warn"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "warn"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

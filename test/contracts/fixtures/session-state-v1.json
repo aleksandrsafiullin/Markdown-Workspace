@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "documents": [
+    {
+      "documentId": "doc-1",
+      "canonicalPath": "/tmp/readme.md",
+      "displayName": "readme.md",
+      "viewMode": "split",
+      "isActive": true
+    }
+  ],
+  "activeDocumentId": "doc-1"
+}

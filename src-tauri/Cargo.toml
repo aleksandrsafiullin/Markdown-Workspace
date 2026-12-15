@@ -1,0 +1,59 @@
+[package]
+name = "markdown-workspace"
+version = "0.1.0-beta.1"
+description = "Local-first desktop Markdown editor — Markdown Workspace"
+authors = ["Aleksandr Safiullin"]
+license = "Apache-2.0"
+edition = "2021"
+homepage = "https://github.com/aleksandrsafiullin/Markdown-Workspace"
+repository = "https://github.com/aleksandrsafiullin/Markdown-Workspace"
+
+[lib]
+name = "markdown_workspace_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["image-png"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+base64 = "0.22"
+open = "5"
+url = "2"
+thiserror = "1"
+uuid = { version = "1", features = ["v4", "serde"] }
+ignore = "0.4"
+globset = "0.4"
+regex = "1"
+quick-xml = "0.41"
+trash = "5"
+notify = "6"
+zip = { version = "9.0.5", default-features = false, features = ["deflate"] }
+tauri-plugin-clipboard-manager = "2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+
+[target.'cfg(any(target_os = "macos", windows, target_os = "linux"))'.dependencies]
+tauri-plugin-process = "2.3.1"
+tauri-plugin-updater = "2.14.1"
+
+# On macOS 27 the host loader can reject stripped procedural macro dylibs
+# (E0463 for zerofrom_derive). Keep host build tools loadable during release builds.
+[profile.release.build-override]
+strip = "none"

@@ -1,0 +1,106 @@
+.file-tree-context-menu,
+.file-tree-rename-dialog__panel {
+  box-sizing: border-box;
+  background: var(--color-bg-elevated);
+  color: var(--color-fg-primary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  overflow-wrap: anywhere;
+  font-size: var(--font-size-sm);
+  text-align: start;
+}
+
+.file-tree-context-menu {
+  position: fixed;
+  z-index: 910;
+  inline-size: max-content;
+  min-inline-size: min(10rem, calc(100vw - 16px));
+  max-inline-size: min(24rem, calc(100vw - 16px));
+  max-block-size: calc(100vh - 16px);
+  overflow: auto;
+  padding: var(--space-1);
+}
+
+.file-tree-context-menu button {
+  display: block;
+  inline-size: 100%;
+  padding: 0.4rem var(--space-3);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  overflow-wrap: anywhere;
+  text-align: start;
+  cursor: pointer;
+}
+
+.file-tree-context-menu button:hover,
+.file-tree-context-menu button:focus-visible {
+  background: var(--color-bg-hover);
+}
+
+.file-tree-context-menu button:focus-visible,
+.file-tree-rename-dialog input:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: -2px;
+}
+
+.file-tree-context-menu .file-tree-context-menu__danger,
+.file-tree-rename-dialog .file-tree-context-menu__danger {
+  color: color-mix(in srgb, var(--color-danger-border) 85%, var(--color-fg-primary));
+}
+
+.file-tree-rename-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 920;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 35%);
+}
+
+.file-tree-rename-dialog__panel {
+  inline-size: min(26rem, calc(100vw - 2rem));
+  max-block-size: calc(100vh - 2rem);
+  padding: var(--space-4) var(--space-5);
+  overflow: auto;
+}
+
+.file-tree-rename-dialog h2 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-lg);
+}
+
+.file-tree-rename-dialog p,
+.file-tree-rename-dialog label {
+  margin: 0;
+  color: var(--color-fg-secondary);
+}
+
+.file-tree-rename-dialog input {
+  box-sizing: border-box;
+  inline-size: 100%;
+  margin-block-start: var(--space-1);
+  padding: var(--space-2);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-canvas);
+  color: var(--color-fg-primary);
+  font: inherit;
+}
+
+.file-tree-rename-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
+}
+
+.file-tree-rename-dialog__actions button {
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
