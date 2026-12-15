@@ -1,4 +1,5 @@
 use std::path::Path;
+#[cfg(any(target_os = "macos", target_os = "windows"))]
 use std::process::Command;
 
 use tauri::State;
@@ -61,7 +62,7 @@ fn reveal_path(canonical: &Path) -> Result<(), AppError> {
         // Best-effort: open parent directory (GA targets are macOS + Windows).
         let parent = canonical
             .parent()
-            .filter(|p| p.as_os_str().len() > 0)
+            .filter(|p| !p.as_os_str().is_empty())
             .unwrap_or(canonical);
         open::that(parent).map_err(|_| AppError::Internal("reveal-failed".into()))
     }
@@ -69,7 +70,8 @@ fn reveal_path(canonical: &Path) -> Result<(), AppError> {
 
 #[cfg(test)]
 mod tests {
-    use super::*;
+    #[cfg(target_os = "macos")]
+    use super::Command;
     use std::path::PathBuf;
 
     #[test]

@@ -325,6 +325,15 @@ fn collect_sorted_entries(
         if !is_dir && !metadata.is_file() {
             continue;
         }
+        // Linux can stat a file even when nobody has read permission. Check the
+        // authorized target's mode without opening each file during enumeration.
+        #[cfg(target_os = "linux")]
+        {
+            use std::os::unix::fs::PermissionsExt;
+            if metadata.is_file() && metadata.permissions().mode() & 0o444 == 0 {
+                continue;
+            }
+        }
         if is_default_ignored(&name, is_dir) {
             continue;
         }
@@ -561,15 +570,15 @@ mod tests {
         assert!(!response.cancelled);
     }
 
-    // Linux enforces mode bits against the owner; macOS may still stat 000-mode entries.
     #[cfg(target_os = "linux")]
     #[test]
     fn skips_permission_denied_child_entries() {
-        use std::os::unix::fs::PermissionsExt;
+        use std::os::unix::fs::{symlink, PermissionsExt};
 
         let root = temp_dir("perm-denied");
         let hidden = root.join("secret.md");
         fs::write(&hidden, "secret").expect("hidden");
+        symlink(&hidden, root.join("alias.md")).expect("alias");
         fs::write(root.join("visible.md"), "ok").expect("visible");
         fs::set_permissions(&hidden, fs::Permissions::from_mode(0o000)).expect("chmod");
 

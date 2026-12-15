@@ -175,7 +175,7 @@ f82b889f5caa4a7d98207e0ceafbc45e503261f485af6815c38121eea297e232  924  src-tauri
 429b48ce606621537f71514b0068fbed7f2220b8f0aa56f486348d47f110be2c  1446  src-tauri/src/commands/preview_media.rs
 b2e6314dcb7062c61e597fe9acf680803a00a7e8e5363422be98d8352c45e94e  1256  src-tauri/src/commands/quick_open.rs
 207194f9474a7064fae1b815df725520700c6fec041620805e251ff60f8af2f8  2977  src-tauri/src/commands/recovery.rs
-9538398a162e1c643c5a3de56dd1d74da11212e0f2cea49a52a2e90075bc4d20  3177  src-tauri/src/commands/reveal.rs
+1ce43e8ff1294cc63ae508e019ce16df38cc80a46b776b793f26f20c3a59cb0a  3273  src-tauri/src/commands/reveal.rs
 d74645dad3c6d611e02208b184d7b9fcbce3d5e91b06aea40dfdf03f19c90b3e  1202  src-tauri/src/commands/search.rs
 0f9b4e24d2f75310aa0b5e85e0338cffb23c4586962ffcb9154ce13c528e018e  1381  src-tauri/src/commands/session.rs
 0c42aacdaeb85b31eb345abaff75efd3acb4cf0bb85f7e63a39c93f79354b443  5400  src-tauri/src/commands/settings.rs
@@ -203,7 +203,7 @@ d9f4d3fb6a619cbaf7e81e38b8854c87853ec874dc03a8b0a7156b6ec823ec1c  27434  src-tau
 3f1a5fe02f909f0bc672c57ad880b5a7e986cfb7560b76b15285b75226f4c66a  3655  src-tauri/src/services/build_env.rs
 c5858a4b6fe4d350b3bb4aa4fb1c4d4e76cf9f41185f3b89fe7ce30cd8b8eeed  24053  src-tauri/src/services/diagnostics_bundle.rs
 f88547badbeac7fc65f27c54bfd511c10a1f57d0d8a61cd32db2d530f3fad272  16425  src-tauri/src/services/diagnostics_log.rs
-1aef02d9f5aca1271f1e758dd3bc5a488e4901a8b47b176ebb5d0ee173c449e5  24912  src-tauri/src/services/directory_enumeration.rs
+44512256065bcc0f57f82f3a4b1e24f502280e05b1351e8d85f5a0a895909a4c  25290  src-tauri/src/services/directory_enumeration.rs
 5c8e283f29d88a8b579126475566caa2ba34807ed73b50e54f4aabbce4ec60c9  12099  src-tauri/src/services/document_io.rs
 36ca090a380d040c7dbea78707ce467b382cbfcb5efbc59122f252f9b93144be  28219  src-tauri/src/services/file_operations.rs
 bb4476b79506976e765f65d0e536edc38f332e7455f1e10a5ef7820d4bef16dd  23390  src-tauri/src/services/fingerprint_reconciler.rs
