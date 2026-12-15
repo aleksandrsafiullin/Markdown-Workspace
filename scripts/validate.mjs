@@ -25,20 +25,16 @@ function record(label, status, detail = "") {
   if (status === "FAIL") failed = true;
 }
 
-function runStep(label, command, args, { allowSkip = false, skipReason = "" } = {}) {
-  const result = spawnSync(command, args, { cwd: root, stdio: "pipe", shell: false, env });
+function runStep(label, command, args) {
+  // Cargo can emit megabytes of progress before its first diagnostic on a cold build.
+  // Stream both channels to the invoking terminal or CI log, keeping the summary small.
+  console.log(`\nRunning ${label}`);
+  const result = spawnSync(command, args, { cwd: root, stdio: "inherit", shell: false, env });
   if (result.status === 0) {
     record(label, "PASS");
     return true;
   }
-  if (allowSkip) {
-    record(label, "SKIP", skipReason || result.stderr?.toString().trim().slice(0, 120));
-    return true;
-  }
-  const err =
-    result.stderr?.toString().trim().slice(0, 200) ||
-    result.stdout?.toString().trim().slice(0, 200) ||
-    `exit ${result.status}`;
+  const err = result.error?.message ?? (result.signal ? `signal ${result.signal}` : `exit ${result.status}`);
   record(label, "FAIL", err);
   return false;
 }
