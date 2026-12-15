@@ -199,7 +199,7 @@ d9aa6933ba5eccaa171fd45bb64f53cd868dbe170abb1b387d2f896ccec18631  7447  src-taur
 1ff0f7f45544bfd76255d5c1689f1f45f6b79172fa6c5e34bf3052d6703b8a25  194  src-tauri/src/main.rs
 9a373a9d7277858215cda906a774a8780eb5582aaa1c4e01c9d3e3896aa8273f  17994  src-tauri/src/menu.rs
 0bc52b3ac234067af99728943a552cdc4995a8b130384f75f37684c2e905752a  3069  src-tauri/src/services/asset_io.rs
-d9f4d3fb6a619cbaf7e81e38b8854c87853ec874dc03a8b0a7156b6ec823ec1c  27434  src-tauri/src/services/atomic_save.rs
+09dd9b4d560d9f43a1dfcbe9cbb91ddeb94b9dfe8fefadd3f903871f8eadabff  33572  src-tauri/src/services/atomic_save.rs
 3f1a5fe02f909f0bc672c57ad880b5a7e986cfb7560b76b15285b75226f4c66a  3655  src-tauri/src/services/build_env.rs
 c5858a4b6fe4d350b3bb4aa4fb1c4d4e76cf9f41185f3b89fe7ce30cd8b8eeed  24053  src-tauri/src/services/diagnostics_bundle.rs
 f88547badbeac7fc65f27c54bfd511c10a1f57d0d8a61cd32db2d530f3fad272  16425  src-tauri/src/services/diagnostics_log.rs
@@ -275,10 +275,10 @@ ca0b84e070fe378e25b6ccf515aaf10cd0ea6b6ec8b73c6e92a4ffe5cf931d89  814  src/appli
 e79b602c45d480671718b6e3c59a26bfb6e65c4681acb52de59b62e6a233c470  17458  src/application/documents/document-service.autosave.test.ts
 b580ba6608351fe9bf60f9b15ef885f59785c65802d97431250414aaeceab995  26535  src/application/documents/document-service.recovery-startup.test.ts
 5379ff7c449e8818a278e50b3a884a5fd38bde309cec05910854f87fdca406ff  64223  src/application/documents/document-service.test.ts
-f1a185931c40fb907c24c67257b08182d510e816c9f057b66463f822931da133  79266  src/application/documents/document-service.ts
+a0a61a111114f9da74c858bb250a14e882e3263c6a3692110c3468e645cdd7ba  79904  src/application/documents/document-service.ts
 d0f0ac69e30283b68bc7ba8624ce429d429704b63d266dbf6515d0008a6f14b1  1019  src/application/documents/document-store.open-dialog.test.ts
 1bce4c08b15c62127450d0b196046517befceee378717f49b6fc4a17ec3e8339  14448  src/application/documents/document-store.ts
-83740f241063cd2e271cdcc6f741d20ac07e6ecb083c9fd269c068557ae0a7f1  12336  src/application/documents/external-path-lifecycle.test.ts
+8096b13dcc02558c8d10419565e3a17a63688913e80e335459ee4599d1ede9f9  13865  src/application/documents/external-path-lifecycle.test.ts
 25e2b410b32b45b3320062eee28692348da5f76011ebf5851b680c7c350413be  10396  src/application/documents/external-path-lifecycle.ts
 aa968515861e50e89a7cb9daf9fe3b37e3f8005ec1e89f6b893d717266547a1f  25233  src/application/documents/external-reload.test.ts
 9200183ec792db7c9b693c176e03ead1c84ca65bfcdba1546de55e1cc275bba5  16902  src/application/documents/external-reload.ts
@@ -672,8 +672,8 @@ f616bcdab69d20d21b6a1fb612b78fb53d9107d0c820f0f51b348b73129c40c7  4825  src/feat
 f2da6cb6a66877499bafd74be2c13df6d690f28397a9d104ff89ec55b9e7a6f6  3264  src/features/search/preview-find.test.ts
 2299baa71969ed7d87884782efa72a40117a8db402b3db2069784580738346af  6140  src/features/search/preview-find.ts
 593a4c16d99a16370d3569e5a0d4bff573d1a5538baa3aba4a97dc7aecf0b7e1  2139  src/features/search/PreviewFindBar.css
-162bea11202eeaedcd4faaf9f3e32a9ced446318344ce257aa8d608ecd8b129f  6892  src/features/search/PreviewFindBar.test.tsx
-6d01b82c7fe7c0ea1fcf862630f7af3ce652038c14602f6221a3b9b977a5bc48  8940  src/features/search/PreviewFindBar.tsx
+9be6c06558318d4742d3cc19fe5fef9f863cf270768a350ed120188f2f02ec97  8009  src/features/search/PreviewFindBar.test.tsx
+f9c041d3b132d5ebb2d72083086f551fa5c94fcdf24021351fc819478294703d  8963  src/features/search/PreviewFindBar.tsx
 9f9a7085d6f5312b36cbdd300e63105dbb06fdd58fe1832f0055f488cf056dfb  5881  src/features/search/SearchPanel.css
 5508ba4b2798c46c4820e957280c810f8a0bdbbcb04d90ec11c1fdfeb9752b31  8646  src/features/search/SearchPanel.test.tsx
 87769fa9a41d1a7c6c7a6540acce6129251d3a275d1bfc809856a134f117b7e0  11222  src/features/search/SearchPanel.tsx

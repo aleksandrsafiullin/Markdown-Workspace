@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { ArrowDown, ArrowUp, Search, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -46,7 +46,7 @@ export function PreviewFindBar({
   const [activeIndex, setActiveIndex] = useState(0);
   const [rects, setRects] = useState<PreviewFindRect[]>([]);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     inputRef.current?.focus();
     inputRef.current?.select();
   }, [focusRequest]);

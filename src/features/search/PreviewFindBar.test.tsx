@@ -1,4 +1,5 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { useLayoutEffect } from "react";
 import { I18nextProvider } from "react-i18next";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { initI18n, i18n } from "../../infrastructure/localization/init-i18n";
@@ -70,6 +71,42 @@ function mount(initialQuery = "", html = "<p>Alpha <strong>alpha</strong> ALPHA<
 }
 
 describe("PreviewFindBar", () => {
+  it("focuses and selects the query before paint on open and repeated Find", () => {
+    const preview = document.createElement("section");
+    preview.tabIndex = -1;
+    document.body.append(preview);
+    const observed: (number | null)[][] = [];
+    function FindHost({ request }: { request: number }) {
+      useLayoutEffect(() => {
+        const input = document.activeElement;
+        observed.push(
+          input instanceof HTMLInputElement
+            ? [input.selectionStart, input.selectionEnd]
+            : [],
+        );
+      }, [request]);
+      return (
+        <I18nextProvider i18n={i18n}>
+          <PreviewFindBar
+            scrollRoot={preview}
+            initialQuery="alpha"
+            focusRequest={request}
+            onClose={vi.fn()}
+          />
+        </I18nextProvider>
+      );
+    }
+    preview.focus();
+    const { rerender } = render(<FindHost request={0} />);
+    expect(observed).toEqual([[0, 5]]);
+    preview.focus();
+    rerender(<FindHost request={1} />);
+    expect(observed).toEqual([
+      [0, 5],
+      [0, 5],
+    ]);
+  });
+
   it("focuses Find, highlights without modifying content, and wraps both directions", async () => {
     const { scrollRoot, onClose, unmount } = mount();
     const body = scrollRoot.querySelector("article")!;

@@ -4,6 +4,7 @@ import { EXTERNAL_RELOAD_COALESCE_MS } from "./external-reload";
 import { FakeDocumentIoPort } from "../../test/fakes/fake-document-io";
 import { FakeDialogPort } from "../../test/fakes/fake-dialog-port";
 import { FakeSessionPort } from "../../test/fakes/fake-session-port";
+import { TauriInvokeError } from "../../infrastructure/tauri/invoke";
 import { createNotificationCoordinator } from "../notifications/notification-coordinator";
 import type { FileWatchReconciledEvent } from "../../domain/watch/file-watch-reconcile";
 import type { DiskFingerprint } from "../../domain/document/types";
@@ -247,6 +248,48 @@ describe("ExternalPathLifecycleController (P6-07)", () => {
     const session = service.getCollection().documents.find((d) => d.id === docId)!;
     expect(session.externalChange.kind).toBe("conflict");
     expect(session.text).toBe("local-toctou");
+  });
+
+  it("keeps a newer edit while Recreate is checking the missing file", async () => {
+    const { service, io, emit, docId } = await openAndStart();
+    emit(makeEvent());
+    await flushCoalesce();
+    deleteFakeFile(io, path);
+    const save = vi.spyOn(io, "saveAtomic");
+    const pending = service.recreateDeletedDocument(docId);
+    service.applyChange(docId, "newer");
+    expect(await pending).toBe(false);
+    expect(save).not.toHaveBeenCalled();
+    expect(service.getActiveDocument()).toMatchObject({
+      text: "newer",
+      isDirty: true,
+      externalChange: { kind: "deleted" },
+    });
+  });
+
+  it("preserves both versions when the native recreate loses the final race", async () => {
+    const { service, io, emit, docId } = await openAndStart();
+    service.applyChange(docId, "local");
+    emit(makeEvent());
+    await flushCoalesce();
+    deleteFakeFile(io, path);
+    io.saveAtomic = async () => {
+      io.seed(path, {
+        ...sampleFile,
+        text: "external",
+        fingerprint: { ...baseFp, contentHash: "new-file" },
+      });
+      throw new TauriInvokeError({
+        code: "DISK_CHANGED",
+        messageKey: "errors.diskChanged",
+        retryable: true,
+      });
+    };
+    expect(await service.recreateDeletedDocument(docId)).toBe(false);
+    expect(service.getActiveDocument()).toMatchObject({
+      text: "local",
+      externalChange: { kind: "conflict", localText: "local", diskText: "external" },
+    });
   });
 
   it("Missing reappear equal clears Missing", async () => {

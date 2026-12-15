@@ -1,15 +1,21 @@
 use std::fs::{self, File, OpenOptions};
 use std::io::{self, Write};
 use std::path::Path;
+use std::sync::Mutex;
 
 use crate::domain::document::{
     LineEnding, SaveDocumentRequest, SaveDocumentResponse, SupportedEncoding,
 };
 use crate::domain::errors::AppError;
 use crate::services::document_io::{
-    fingerprint_file, fingerprints_equal, read_bytes_from_path, serialize_text, HARD_MAX_BYTES,
+    fingerprint_file, fingerprint_from_bytes, fingerprints_equal, serialize_text, HARD_MAX_BYTES,
 };
 use crate::services::path_auth::{DocumentSaveBaseline, DocumentSaveLease, ResolvedPath};
+
+// Serialize the final version check, publication and receipt across Save and
+// Save As. Two requests must never both commit against the same old bytes.
+// Encoding and temporary-file I/O stay outside this process-local lock.
+static DOCUMENT_COMMIT: Mutex<()> = Mutex::new(());
 
 #[derive(Debug, Clone, Copy)]
 pub enum AtomicSaveFailStage {
@@ -25,6 +31,8 @@ pub struct AtomicSaveTestHooks {
     pub before_save_as_commit: Option<fn(&Path)>,
     #[cfg(test)]
     pub before_save_as_publish: Option<fn(&Path)>,
+    #[cfg(test)]
+    pub after_publish: Option<fn(&Path)>,
 }
 
 pub fn save_document_atomic(
@@ -32,64 +40,23 @@ pub fn save_document_atomic(
     request: &SaveDocumentRequest,
     hooks: &AtomicSaveTestHooks,
 ) -> Result<SaveDocumentResponse, AppError> {
-    if let Some(expected) = &request.expected_fingerprint {
-        if resolved.canonical.exists() {
-            let current = read_bytes_from_path(&resolved.canonical)?;
-            if !fingerprints_equal(expected, &current.fingerprint) {
-                return Err(AppError::DiskChanged);
-            }
-        }
-    }
-
-    let parent = resolved
-        .canonical
-        .parent()
-        .ok_or(AppError::InvalidPath)?
-        .to_path_buf();
-    fs::create_dir_all(&parent).map_err(|_| AppError::WriteFailed)?;
-
+    let baseline = request
+        .expected_fingerprint
+        .clone()
+        .map_or(DocumentSaveBaseline::Absent, DocumentSaveBaseline::Existing);
     let bytes = serialize_text(
         &request.text,
         &request.encoding,
         &request.line_ending,
         request.had_final_newline,
     )?;
-
-    // SEC-P6-007: mirror read bound — refuse unbounded write payloads.
-    if bytes.len() as u64 > HARD_MAX_BYTES {
-        return Err(AppError::WriteFailed);
+    // Recreate may only publish a new file. A name that reappeared belongs to
+    // another writer, even if both metadata checks in the UI saw it missing.
+    if matches!(baseline, DocumentSaveBaseline::Absent) {
+        let parent = resolved.canonical.parent().ok_or(AppError::InvalidPath)?;
+        fs::create_dir_all(parent).map_err(|_| AppError::WriteFailed)?;
     }
-
-    let temp_path = parent.join(format!(".mw-save-{}.tmp", unique_stamp()));
-    write_temp_file(&temp_path, &bytes, hooks)?;
-
-    if matches!(hooks.fail_stage, Some(AtomicSaveFailStage::BeforeRename)) {
-        let _ = fs::remove_file(&temp_path);
-        return Err(AppError::AtomicReplaceFailed);
-    }
-
-    if resolved.canonical.exists() {
-        if let Some(expected) = &request.expected_fingerprint {
-            let current = read_bytes_from_path(&resolved.canonical)?;
-            if !fingerprints_equal(expected, &current.fingerprint) {
-                let _ = fs::remove_file(&temp_path);
-                return Err(AppError::DiskChanged);
-            }
-        }
-    }
-
-    replace_file(&temp_path, &resolved.canonical)?;
-
-    if matches!(hooks.fail_stage, Some(AtomicSaveFailStage::AfterRename)) {
-        return Err(AppError::AtomicReplaceFailed);
-    }
-
-    let on_disk = read_bytes_from_path(&resolved.canonical)?;
-
-    Ok(SaveDocumentResponse {
-        fingerprint: on_disk.fingerprint,
-        canonical_path: path_to_string(&resolved.canonical),
-    })
+    save_bytes(&resolved.canonical, &baseline, &bytes, hooks)
 }
 
 pub fn save_document_as_atomic(
@@ -100,49 +67,59 @@ pub fn save_document_as_atomic(
     had_final_newline: bool,
     hooks: &AtomicSaveTestHooks,
 ) -> Result<SaveDocumentResponse, AppError> {
-    let destination = &lease.resolved.canonical;
-    validate_save_as_destination(destination, &lease.baseline)?;
     let bytes = serialize_text(text, encoding, line_ending, had_final_newline)?;
+    save_bytes(&lease.resolved.canonical, &lease.baseline, &bytes, hooks)
+}
+
+fn save_bytes(
+    destination: &Path,
+    baseline: &DocumentSaveBaseline,
+    bytes: &[u8],
+    hooks: &AtomicSaveTestHooks,
+) -> Result<SaveDocumentResponse, AppError> {
+    validate_destination(destination, baseline)?;
     if bytes.len() as u64 > HARD_MAX_BYTES {
         return Err(AppError::WriteFailed);
     }
     let parent = destination.parent().ok_or(AppError::InvalidPath)?;
-    let temp_path = parent.join(format!(".mw-save-{}.tmp", unique_stamp()));
+    let temp_path = parent.join(format!(".mw-save-{}.tmp", uuid::Uuid::new_v4()));
     if temp_path == *destination {
         return Err(AppError::WriteFailed);
     }
-    let mut cleanup = SaveAsTempCleanup {
-        path: &temp_path,
-        owned: false,
-    };
-    {
-        let mut file = OpenOptions::new()
-            .write(true)
-            .create_new(true)
-            .open(&temp_path)
-            .map_err(|_| AppError::WriteFailed)?;
-        cleanup.owned = true;
-        file.write_all(&bytes).map_err(|_| AppError::WriteFailed)?;
-        file.flush().map_err(|_| AppError::WriteFailed)?;
-        file.sync_all().map_err(|_| AppError::WriteFailed)?;
-    }
-    if matches!(
-        hooks.fail_stage,
-        Some(AtomicSaveFailStage::AfterTempWrite | AtomicSaveFailStage::BeforeRename)
-    ) {
+    let expected = fingerprint_from_bytes(bytes, bytes.len() as u64, 0);
+    let mut cleanup = write_temp_file(&temp_path, bytes, hooks)?;
+    if matches!(hooks.fail_stage, Some(AtomicSaveFailStage::BeforeRename)) {
         return Err(AppError::AtomicReplaceFailed);
     }
     #[cfg(test)]
     if let Some(before_commit) = hooks.before_save_as_commit {
         before_commit(destination);
     }
-    validate_save_as_destination(destination, &lease.baseline)?;
+    let _commit = DOCUMENT_COMMIT.lock().map_err(|_| AppError::WriteFailed)?;
+    validate_destination(destination, baseline)?;
     #[cfg(test)]
     if let Some(before_publish) = hooks.before_save_as_publish {
         before_publish(destination);
     }
-    match lease.baseline {
-        DocumentSaveBaseline::Existing(_) => replace_file(&temp_path, destination)?,
+    match baseline {
+        DocumentSaveBaseline::Existing(_) => {
+            #[cfg(unix)]
+            {
+                use std::os::unix::fs::PermissionsExt;
+                let original =
+                    fs::symlink_metadata(destination).map_err(|_| AppError::DiskChanged)?;
+                if !original.is_file() {
+                    return Err(AppError::DiskChanged);
+                }
+                let mode = original.permissions().mode();
+                cleanup
+                    .file
+                    .set_permissions(fs::Permissions::from_mode(mode & 0o777))
+                    .map_err(|_| AppError::WriteFailed)?;
+            }
+            replace_file(&temp_path, destination)?;
+            cleanup.owned = false;
+        }
         DocumentSaveBaseline::Absent => {
             // Same-directory linking publishes the complete file atomically and
             // cannot replace a destination created after the last absence check.
@@ -159,16 +136,30 @@ pub fn save_document_as_atomic(
     if matches!(hooks.fail_stage, Some(AtomicSaveFailStage::AfterRename)) {
         return Err(AppError::AtomicReplaceFailed);
     }
+    #[cfg(test)]
+    if let Some(after_publish) = hooks.after_publish {
+        after_publish(destination);
+    }
+    // A watcher must never suppress another writer's bytes as our own save.
+    if !fs::symlink_metadata(destination).is_ok_and(|entry| entry.is_file()) {
+        return Err(AppError::DiskChanged);
+    }
+    let fingerprint = fingerprint_file(destination).map_err(|error| match error {
+        AppError::FileNotFound | AppError::InvalidPath => AppError::DiskChanged,
+        other => other,
+    })?;
+    if fingerprint.byte_length != expected.byte_length
+        || fingerprint.content_hash != expected.content_hash
+    {
+        return Err(AppError::DiskChanged);
+    }
     Ok(SaveDocumentResponse {
-        fingerprint: fingerprint_file(destination)?,
+        fingerprint,
         canonical_path: path_to_string(destination),
     })
 }
 
-fn validate_save_as_destination(
-    path: &Path,
-    baseline: &DocumentSaveBaseline,
-) -> Result<(), AppError> {
+fn validate_destination(path: &Path, baseline: &DocumentSaveBaseline) -> Result<(), AppError> {
     match fs::symlink_metadata(path) {
         Err(error) if error.kind() == io::ErrorKind::NotFound => {
             if matches!(baseline, DocumentSaveBaseline::Absent) {
@@ -201,12 +192,14 @@ fn validate_save_as_destination(
     }
 }
 
-struct SaveAsTempCleanup<'a> {
+struct SaveTempCleanup<'a> {
     path: &'a Path,
     owned: bool,
+    #[cfg(unix)]
+    file: File,
 }
 
-impl Drop for SaveAsTempCleanup<'_> {
+impl Drop for SaveTempCleanup<'_> {
     fn drop(&mut self) {
         if self.owned {
             // Cleanup never removes the destination, including after publication.
@@ -215,12 +208,29 @@ impl Drop for SaveAsTempCleanup<'_> {
     }
 }
 
-fn write_temp_file(path: &Path, bytes: &[u8], hooks: &AtomicSaveTestHooks) -> Result<(), AppError> {
-    let mut file = OpenOptions::new()
-        .write(true)
-        .create_new(true)
-        .open(path)
-        .map_err(|_| AppError::WriteFailed)?;
+fn write_temp_file<'a>(
+    path: &'a Path,
+    bytes: &[u8],
+    hooks: &AtomicSaveTestHooks,
+) -> Result<SaveTempCleanup<'a>, AppError> {
+    let mut options = OpenOptions::new();
+    options.write(true).create_new(true);
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::OpenOptionsExt;
+        options.mode(0o600);
+    }
+    let file = options.open(path).map_err(|_| AppError::WriteFailed)?;
+    let cleanup = SaveTempCleanup {
+        path,
+        owned: true,
+        #[cfg(unix)]
+        file,
+    };
+    #[cfg(unix)]
+    let mut file = &cleanup.file;
+    #[cfg(not(unix))]
+    let mut file = file;
     file.write_all(bytes).map_err(|_| AppError::WriteFailed)?;
     file.flush().map_err(|_| AppError::WriteFailed)?;
     file.sync_all().map_err(|_| AppError::WriteFailed)?;
@@ -228,7 +238,7 @@ fn write_temp_file(path: &Path, bytes: &[u8], hooks: &AtomicSaveTestHooks) -> Re
     if matches!(hooks.fail_stage, Some(AtomicSaveFailStage::AfterTempWrite)) {
         return Err(AppError::AtomicReplaceFailed);
     }
-    Ok(())
+    Ok(cleanup)
 }
 
 fn replace_file(temp_path: &Path, destination: &Path) -> Result<(), AppError> {
@@ -248,12 +258,6 @@ fn sync_parent_directory(path: &Path) -> Result<(), AppError> {
     Ok(())
 }
 
-fn unique_stamp() -> u128 {
-    std::time::SystemTime::now()
-        .duration_since(std::time::UNIX_EPOCH)
-        .map_or(0, |duration| duration.as_nanos())
-}
-
 fn path_to_string(path: &Path) -> String {
     path.to_str()
         .map(str::to_string)
@@ -264,6 +268,7 @@ fn path_to_string(path: &Path) -> String {
 #[allow(clippy::expect_used, clippy::panic)]
 mod tests {
     use super::*;
+    use crate::services::document_io::read_bytes_from_path;
     use crate::services::path_auth::{display_path, PathAuthService};
     use std::fs;
     use std::path::PathBuf;
@@ -317,7 +322,7 @@ mod tests {
         )
     }
 
-    fn assert_no_save_as_temp_files(parent: &Path) {
+    fn assert_no_save_temp_files(parent: &Path) {
         assert!(fs::read_dir(parent).expect("list fixture").all(|entry| {
             !entry
                 .expect("entry")
@@ -361,7 +366,7 @@ mod tests {
             );
             assert!(auth.consume_document_save_lease(&lease_id).is_err());
             assert!(!auth.is_authorized(&destination));
-            assert_no_save_as_temp_files(dir.path());
+            assert_no_save_temp_files(dir.path());
         }
     }
 
@@ -386,7 +391,7 @@ mod tests {
             fs::read(&destination).expect("disk"),
             b"external while writing temp"
         );
-        assert_no_save_as_temp_files(dir.path());
+        assert_no_save_temp_files(dir.path());
     }
 
     #[test]
@@ -406,7 +411,7 @@ mod tests {
             b"external before consumption"
         );
         assert!(auth.consume_document_save_lease(&lease_id).is_err());
-        assert_no_save_as_temp_files(dir.path());
+        assert_no_save_temp_files(dir.path());
     }
 
     #[test]
@@ -424,7 +429,7 @@ mod tests {
             fs::read(&destination).expect("disk"),
             b"external before temp"
         );
-        assert_no_save_as_temp_files(dir.path());
+        assert_no_save_temp_files(dir.path());
     }
 
     #[test]
@@ -447,7 +452,7 @@ mod tests {
             fs::read(&destination).expect("disk"),
             b"external before commit"
         );
-        assert_no_save_as_temp_files(dir.path());
+        assert_no_save_temp_files(dir.path());
     }
 
     #[test]
@@ -471,7 +476,7 @@ mod tests {
             b"external at publication"
         );
         assert!(!auth.is_authorized(&destination));
-        assert_no_save_as_temp_files(dir.path());
+        assert_no_save_temp_files(dir.path());
     }
 
     #[test]
@@ -497,7 +502,7 @@ mod tests {
             );
             assert!(auth.consume_document_save_lease(&lease_id).is_err());
             assert!(!auth.is_authorized(&destination));
-            assert_no_save_as_temp_files(dir.path());
+            assert_no_save_temp_files(dir.path());
         }
     }
 
@@ -519,7 +524,7 @@ mod tests {
             fs::read(&destination).expect("disk"),
             "Новый текст\n".as_bytes()
         );
-        assert_no_save_as_temp_files(dir.path());
+        assert_no_save_temp_files(dir.path());
     }
 
     #[test]
@@ -546,7 +551,7 @@ mod tests {
 
     #[test]
     fn failure_after_temp_write_preserves_original() {
-        let (_root, resolved) = temp_workspace("fail-temp");
+        let (root, resolved) = temp_workspace("fail-temp");
         let before = fs::read_to_string(&resolved.canonical).expect("before");
         let current = read_bytes_from_path(&resolved.canonical).expect("read");
         let request = SaveDocumentRequest {
@@ -564,11 +569,12 @@ mod tests {
         assert!(save_document_atomic(&resolved, &request, &hooks).is_err());
         let after = fs::read_to_string(&resolved.canonical).expect("after");
         assert_eq!(before, after);
+        assert_no_save_temp_files(&root);
     }
 
     #[test]
     fn failure_before_rename_preserves_original() {
-        let (_root, resolved) = temp_workspace("fail-rename");
+        let (root, resolved) = temp_workspace("fail-rename");
         let before = fs::read_to_string(&resolved.canonical).expect("before");
         let current = read_bytes_from_path(&resolved.canonical).expect("read");
         let request = SaveDocumentRequest {
@@ -586,6 +592,7 @@ mod tests {
         assert!(save_document_atomic(&resolved, &request, &hooks).is_err());
         let after = fs::read_to_string(&resolved.canonical).expect("after");
         assert_eq!(before, after);
+        assert_no_save_temp_files(&root);
     }
 
     #[test]
@@ -655,6 +662,127 @@ mod tests {
         assert_eq!(after, "original\n");
     }
 
+    #[test]
+    fn recreate_cannot_replace_a_file_that_reappears_at_publication() {
+        let (root, resolved) = temp_workspace("reappeared");
+        fs::remove_file(&resolved.canonical).expect("missing");
+        let request = SaveDocumentRequest {
+            path: path_to_string(&resolved.canonical),
+            text: "local".into(),
+            expected_fingerprint: None,
+            encoding: SupportedEncoding::Utf8,
+            line_ending: LineEnding::Lf,
+            had_final_newline: false,
+        };
+        let hooks = AtomicSaveTestHooks {
+            before_save_as_publish: Some(|path| fs::write(path, "external").expect("reappear")),
+            ..AtomicSaveTestHooks::default()
+        };
+        assert!(matches!(
+            save_document_atomic(&resolved, &request, &hooks),
+            Err(AppError::DiskChanged)
+        ));
+        assert_eq!(fs::read(&resolved.canonical).expect("disk"), b"external");
+        assert_no_save_temp_files(&root);
+        fs::remove_file(&resolved.canonical).expect("missing again");
+        save_document_atomic(&resolved, &request, &AtomicSaveTestHooks::default())
+            .expect("recreate");
+        assert_eq!(fs::read(&resolved.canonical).expect("disk"), b"local");
+        assert_no_save_temp_files(&root);
+    }
+
+    #[test]
+    fn never_acknowledges_another_writers_bytes() {
+        let (dir, mut auth, lease_id, path) = select_save_as_destination(Some(b"original"));
+        let lease = auth.consume_document_save_lease(&lease_id).expect("lease");
+        let hooks = AtomicSaveTestHooks {
+            after_publish: Some(|path| fs::write(path, "theirs\r\n").expect("edit")),
+            ..AtomicSaveTestHooks::default()
+        };
+        assert!(matches!(
+            save_document_as_atomic(
+                &lease,
+                "ours!!",
+                &SupportedEncoding::Utf8,
+                &LineEnding::Crlf,
+                true,
+                &hooks
+            ),
+            Err(AppError::DiskChanged)
+        ));
+        assert_eq!(fs::read(path).expect("disk"), b"theirs\r\n");
+        assert_no_save_temp_files(dir.path());
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn replacement_preserves_private_permissions() {
+        use std::os::unix::fs::PermissionsExt;
+        let (_dir, mut auth, lease_id, path) = select_save_as_destination(Some(b"private"));
+        fs::set_permissions(&path, fs::Permissions::from_mode(0o600)).expect("private");
+        let lease = auth.consume_document_save_lease(&lease_id).expect("lease");
+        write_selected_document(&lease, &AtomicSaveTestHooks::default()).expect("replace");
+        assert_eq!(
+            fs::metadata(path).expect("mode").permissions().mode() & 0o777,
+            0o600
+        );
+    }
+
+    #[test]
+    fn stale_save_does_not_recreate_a_deleted_document() {
+        let (root, resolved) = temp_workspace("deleted-before-save");
+        let request = SaveDocumentRequest {
+            path: path_to_string(&resolved.canonical),
+            text: "changed".into(),
+            expected_fingerprint: Some(fingerprint_file(&resolved.canonical).expect("original")),
+            encoding: SupportedEncoding::Utf8,
+            line_ending: LineEnding::Lf,
+            had_final_newline: false,
+        };
+        fs::remove_file(&resolved.canonical).expect("external deletion");
+        assert!(matches!(
+            save_document_atomic(&resolved, &request, &AtomicSaveTestHooks::default()),
+            Err(AppError::DiskChanged)
+        ));
+        assert!(!resolved.canonical.exists());
+        assert_no_save_temp_files(&root);
+    }
+
+    #[test]
+    fn save_and_save_as_share_one_version_check() {
+        let (dir, mut auth, lease_id, destination) = select_save_as_destination(Some(b"original"));
+        let lease = auth.consume_document_save_lease(&lease_id).expect("lease");
+        let request = SaveDocumentRequest {
+            path: path_to_string(&destination),
+            text: "ordinary save".into(),
+            expected_fingerprint: Some(fingerprint_file(&destination).expect("original")),
+            encoding: SupportedEncoding::Utf8,
+            line_ending: LineEnding::Lf,
+            had_final_newline: false,
+        };
+        let barrier = std::sync::Barrier::new(2);
+        let (ordinary, save_as) = std::thread::scope(|scope| {
+            let writer = scope.spawn(|| {
+                barrier.wait();
+                save_document_atomic(&lease.resolved, &request, &AtomicSaveTestHooks::default())
+            });
+            barrier.wait();
+            let selected = write_selected_document(&lease, &AtomicSaveTestHooks::default());
+            (writer.join().expect("writer"), selected)
+        });
+        let expected = match (ordinary, save_as) {
+            (Ok(receipt), Err(AppError::DiskChanged)) => (receipt, "ordinary save"),
+            (Err(AppError::DiskChanged), Ok(receipt)) => (receipt, "Новый текст\n"),
+            results => panic!("exactly one save must win: {results:?}"),
+        };
+        assert_eq!(fs::read_to_string(&destination).expect("disk"), expected.1);
+        assert_eq!(
+            fingerprint_file(&destination).expect("disk"),
+            expected.0.fingerprint
+        );
+        assert_no_save_temp_files(dir.path());
+    }
+
     /// P10-02 chaos: two concurrent saves sharing the same expected fingerprint —
     /// exactly one wins; the loser gets `DiskChanged`; destination remains valid UTF-8.
     #[test]
@@ -662,7 +790,7 @@ mod tests {
         use std::sync::{Arc, Barrier};
         use std::thread;
 
-        let (_root, resolved) = temp_workspace("concurrent-fp");
+        let (root, resolved) = temp_workspace("concurrent-fp");
         let current = read_bytes_from_path(&resolved.canonical).expect("read");
         let path = path_to_string(&resolved.canonical);
         let fp = current.fingerprint.clone();
@@ -714,14 +842,17 @@ mod tests {
             wins, 1,
             "exactly one concurrent save should succeed: {result_a:?} / {result_b:?}"
         );
-        assert!(
-            result_a.is_err() || result_b.is_err(),
-            "loser must fail closed (DiskChanged or replace error)"
-        );
+        let (receipt, expected_text) = match (result_a, result_b) {
+            (Ok(receipt), Err(AppError::DiskChanged)) => (receipt, "writer-a\n"),
+            (Err(AppError::DiskChanged), Ok(receipt)) => (receipt, "writer-b\n"),
+            results => panic!("stale save must report a conflict: {results:?}"),
+        };
         let after = fs::read_to_string(&resolved.canonical).expect("after");
-        assert!(
-            after == "writer-a\n" || after == "writer-b\n",
-            "destination must be one complete write, got {after:?}"
+        assert_eq!(after, expected_text);
+        assert_eq!(
+            fingerprint_file(&resolved.canonical).expect("disk"),
+            receipt.fingerprint
         );
+        assert_no_save_temp_files(&root);
     }
 }

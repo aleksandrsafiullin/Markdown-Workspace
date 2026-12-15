@@ -388,12 +388,23 @@ export class DocumentService {
     }
 
     const path = session.location.canonicalPath;
+    const generation = this.bumpGeneration(documentId);
+    const isCurrent = () => {
+      const current = findDocumentById(this.collection, documentId);
+      return (
+        !this.isStale(documentId, generation) &&
+        current?.location?.canonicalPath === path &&
+        isDocumentMissing(current) &&
+        !isDocumentSaveBlocked(current)
+      );
+    };
 
     try {
       const meta = await this.options.io.metadata(path);
+      if (!isCurrent()) return false;
       if (meta.exists) {
         // File reappeared — promote to conflict rather than overwrite.
-        await this.promoteRecreateToConflict(documentId, path);
+        await this.promoteRecreateToConflict(documentId, path, isCurrent);
         return false;
       }
     } catch (error) {
@@ -426,14 +437,14 @@ export class DocumentService {
       return false;
     }
 
-    const generation = this.bumpGeneration(documentId);
     this.saveInFlight += 1;
     try {
       // SEC-P6-004 / TE-P6-001: re-stat immediately before null-fp create (TOCTOU).
       try {
         const metaAgain = await this.options.io.metadata(path);
+        if (!isCurrent()) return false;
         if (metaAgain.exists) {
-          await this.promoteRecreateToConflict(documentId, path);
+          await this.promoteRecreateToConflict(documentId, path, isCurrent);
           return false;
         }
       } catch (error) {
@@ -472,7 +483,7 @@ export class DocumentService {
         lineEnding: session.lineEnding,
         hadFinalNewline: session.hadFinalNewline,
       });
-      if (this.isStale(documentId, generation)) {
+      if (!isCurrent()) {
         return false;
       }
       const saved = reduceDocumentSession(session, {
@@ -486,7 +497,12 @@ export class DocumentService {
       await this.clearRecovery(documentId);
       this.autosaveScheduler.clearSuppression(documentId);
       return true;
-    } catch {
+    } catch (error) {
+      if (!isCurrent()) return false;
+      if (isDiskChangedError(error)) {
+        await this.promoteRecreateToConflict(documentId, path, isCurrent);
+        return false;
+      }
       this.notifyPathLifecycle(
         `external-recreate:${documentId}`,
         "error",
@@ -502,9 +518,11 @@ export class DocumentService {
   private async promoteRecreateToConflict(
     documentId: DocumentId,
     path: string,
+    isCurrent: () => boolean,
   ): Promise<void> {
     try {
       const result = await this.options.io.read(path);
+      if (!isCurrent()) return;
       this.setCollection(
         updateDocument(this.collection, documentId, (current) =>
           reduceDocumentSession(current, {
